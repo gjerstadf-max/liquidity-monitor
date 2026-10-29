@@ -280,6 +280,9 @@ def _refresh_liquidity_interpretation() -> dict[str, object]:
 
     except Exception as exc:
 
+        import traceback
+        traceback.print_exc()
+
         print()
 
         print(
@@ -350,6 +353,9 @@ def daily_refresh() -> None:
         )
 
     except Exception as exc:
+
+        import traceback
+        traceback.print_exc()
 
         print()
 
