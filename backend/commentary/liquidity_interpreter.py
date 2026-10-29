@@ -943,33 +943,15 @@ def _fallback_interpretation(
     )[:4]
 
     return LiquidityInterpretation(
-        headline=
-            result["headline"],
-
-        overall_comment=
-            "\n\n".join(
-                result["overall_comment"]
-            ),
-
-        primary_drivers=
-            result["primary_drivers"],
-
-        counter_evidence=
-            result["counter_evidence"],
-
-        what_to_watch=
-            result["what_to_watch"],
-
-        model=
-            MODEL,
-
-        fallback_used=
-            False,
-
-        proposed_hypotheses=[],
-
-        hypothesis_evaluations=[],
-
+    headline=f"Liquidity conditions: {verdict}",
+    overall_comment=str(summary),
+    primary_drivers=primary_drivers,
+    counter_evidence=normal_factors[:4],
+    what_to_watch=watch_factors[:4],
+    model=MODEL,
+    fallback_used=True,
+    proposed_hypotheses=[],
+    hypothesis_evaluations=[],
 )
 
 
