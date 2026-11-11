@@ -67,6 +67,11 @@ def _refresh_liquidity_interpretation() -> dict[str, object]:
             snapshot.assessment
         )
 
+        treasury_available = (
+            assessment.factor(
+                "treasury_market_activity"
+            ).verdict != "Unavailable"
+        )
         # -----------------------------------------------------
         # EXACT INTERPRETATION CONTEXT
         # -----------------------------------------------------
@@ -91,8 +96,8 @@ def _refresh_liquidity_interpretation() -> dict[str, object]:
 
         freshness_validated = (
             funding_freshness.is_current
-            and
-            system_freshness.is_current
+            and system_freshness.is_current
+            and treasury_available
         )
 
         context[
@@ -156,6 +161,16 @@ def _refresh_liquidity_interpretation() -> dict[str, object]:
             },
         }
 
+        context["evidence_freshness"]["treasury_market_activity"] = {
+           "is_current": treasury_available,
+        "status": (
+            "Available"
+            if treasury_available
+            else "Unavailable"
+        ),
+        "blocking": True,
+        }
+
         # -----------------------------------------------------
         # FRESHNESS GATE
         # -----------------------------------------------------
@@ -172,6 +187,11 @@ def _refresh_liquidity_interpretation() -> dict[str, object]:
             if not system_freshness.is_current:
                 stale_inputs.append(
                     "system_liquidity"
+                )
+
+            if not treasury_available:
+                stale_inputs.append(
+                    "treasury_market_activity"
                 )
 
             print()

@@ -109,6 +109,8 @@ def _new_record(
 def _update_record(
     record: TreasuryAuctionRecord,
     auction: TreasuryAuction,
+    *,
+    fill_missing_only: bool = False,
 ) -> bool:
     """
     Apply newly retrieved auction information.
@@ -129,12 +131,15 @@ def _update_record(
             auction,
             field,
         )
-
         old_value = getattr(
             record,
             field,
         )
 
+        # TreasuryDirect must not overwrite previously populated
+        # fields from FiscalData until source definitions are reconciled.
+        if fill_missing_only and old_value is not None:
+            continue
         # Never erase previously known information
         # because a later source response is incomplete.
         if (
@@ -163,6 +168,8 @@ def _update_record(
 
 def store_treasury_auctions(
     auctions: list[TreasuryAuction],
+    *,
+    fill_missing_only: bool = False,
 ) -> AuctionStoreResult:
     """
     Insert or update Treasury auction records.
@@ -229,11 +236,9 @@ def store_treasury_auctions(
 
             changed = (
                 _update_record(
-                    record=
-                        record,
-
-                    auction=
-                        auction,
+                    record=record,
+                    auction=auction,
+                    fill_missing_only=fill_missing_only,
                 )
             )
 

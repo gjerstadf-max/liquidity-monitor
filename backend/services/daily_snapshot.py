@@ -17,6 +17,7 @@ from backend.assessments.models import (
 
 from backend.commentary.interpretation_storage import (
     load_latest_liquidity_interpretation,
+    load_latest_interpretation_context,
 )
 
 from backend.commentary.morning_brief import (
@@ -187,8 +188,54 @@ def _empty_liquidity_interpretation(
 # STORED LIQUIDITY INTERPRETATION
 # =============================================================
 
+def _interpretation_matches_assessment(
+    saved_context,
+    assessment,
+) -> bool:
+    if not isinstance(saved_context, dict):
+        return False
+
+    framework = saved_context.get("framework")
+
+    if not isinstance(framework, dict):
+        return False
+
+    if framework.get("overall_verdict") != assessment.overall_verdict:
+        return False
+
+    if framework.get("overall_confidence") != assessment.confidence:
+        return False
+
+    categories = {
+        "normal_factors": "Normal",
+        "watch_factors": "Watch",
+        "elevated_factors": "Elevated",
+        "stressed_factors": "Stressed",
+    }
+
+    saved_verdicts = {}
+
+    for field, verdict in categories.items():
+        keys = framework.get(field)
+
+        if not isinstance(keys, list):
+            return False
+
+        for key in keys:
+            if not isinstance(key, str) or key in saved_verdicts:
+                return False
+
+            saved_verdicts[key] = verdict
+
+    current_verdicts = {
+        factor.key: factor.assessment.verdict
+        for factor in assessment.factors
+    }
+
+    return saved_verdicts == current_verdicts
 
 def _load_liquidity_interpretation(
+    assessment,
 ) -> dict[str, Any]:
     """
     Load the newest successfully stored liquidity
@@ -208,7 +255,18 @@ def _load_liquidity_interpretation(
             return (
                 _empty_liquidity_interpretation()
             )
+        saved_context = load_latest_interpretation_context()
 
+        if not _interpretation_matches_assessment(
+            saved_context,
+            assessment,
+        ):
+            return _empty_liquidity_interpretation(
+                status=(
+                    "Stored AI interpretation does not match "
+                    "current factor assessments"
+                )
+            )
         return interpretation
 
     except Exception as exc:
@@ -414,7 +472,7 @@ def build_daily_snapshot(
     # =========================================================
 
     liquidity_interpretation = (
-        _load_liquidity_interpretation()
+        _load_liquidity_interpretation(assessment)
     )
 
     # =========================================================

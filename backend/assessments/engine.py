@@ -59,6 +59,15 @@ def _overall_verdict(
         in assessments
     ]
 
+    allowed = {"Normal", "Watch", "Elevated", "Stressed", "Unavailable"}
+    unknown = set(verdicts) - allowed
+    if unknown:
+        raise ValueError(f"Unexpected factor verdicts: {sorted(unknown)}")
+
+    # Unavailable must never count as Normal or as evidence of stress.
+    if not verdicts or all(v == "Unavailable" for v in verdicts):
+        return "Unavailable"
+
     stressed_count = verdicts.count(
         "Stressed"
     )
@@ -138,6 +147,12 @@ def _overall_confidence(
         3: "High",
     }
 
+    # Missing coverage reduces confidence, even if other factors are High.
+    if not assessments or any(
+        item.verdict == "Unavailable" for item in assessments
+    ):
+        return "Low"
+
     weakest = min(
         confidence_rank.get(
             assessment.confidence,
@@ -181,6 +196,22 @@ def _overall_summary(
     # ---------------------------------------------------------
     # NORMAL
     # ---------------------------------------------------------
+
+    # Do not allow an unavailable Treasury factor to be described as
+    # orderly or stressed merely because it is not equal to "Normal".
+    if treasury_market_activity.verdict == "Unavailable":
+        if overall_verdict == "Unavailable":
+            return (
+                "Liquidity conditions cannot be assessed because "
+                "required factor data are unavailable."
+            )
+        return (
+            f"Available liquidity indicators suggest {overall_verdict.lower()} "
+            "conditions, but the Treasury Market Activity factor is "
+            "unavailable due to stale or incomplete auction data. "
+            "Overall confidence is reduced; no Treasury-market stress "
+            "conclusion is drawn from the missing data."
+        )
 
     if overall_verdict == "Normal":
 

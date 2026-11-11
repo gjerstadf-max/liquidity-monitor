@@ -3,9 +3,13 @@ from __future__ import annotations
 from collections.abc import Callable
 from dataclasses import dataclass
 
-from backend.collectors.treasury_fiscaldata import (
-    fetch_treasury_bill_auctions,
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
+
+from backend.collectors.treasury_direct import (
+    fetch_treasury_direct_bill_auctions,
 )
+from backend.metrics.treasury_market_activity import REGULAR_BILL_TERMS
 from backend.database.seed import (
     seed_database,
 )
@@ -98,34 +102,55 @@ StructuredRefresher = Callable[
 
 def refresh_treasury_auctions(
 ) -> StructuredRefreshResult:
-    """
-    Refresh recent Treasury bill auction records.
-
-    Announced future auctions are retained so the same
-    records can later be enriched when auction results
-    become available.
-    """
+    """Refresh recent TreasuryDirect auction results with coverage checks."""
 
     print()
     print(
-        "Treasury FiscalData — "
+        "TreasuryDirect — "
         "Bill Auctions"
     )
     print(
         "-" * 72
     )
 
-    auctions = (
-        fetch_treasury_bill_auctions(
-            count=100,
-            completed_only=False,
-        )
-    )
+    auctions = fetch_treasury_direct_bill_auctions(days=120)
 
-    result = (
-        store_treasury_auctions(
-            auctions
+    # Fail closed if the API is reachable but recent auction results are
+    # incomplete. This validates the new batch BEFORE writing it.
+    today = datetime.now(ZoneInfo("America/New_York")).date()
+    window_start = today - timedelta(days=27)
+    recent_scorable = [
+        auction for auction in auctions
+        if window_start <= auction.auction_date <= today
+        and auction.security_term in REGULAR_BILL_TERMS
+        and not auction.cash_management_bill
+        and auction.bid_to_cover_ratio is not None
+        and auction.competitive_accepted_dollars is not None
+        and auction.competitive_accepted_dollars > 0
+        and auction.primary_dealer_accepted_dollars is not None
+        and auction.competitive_bidder_reconciles is True
+        and auction.offering_amount_dollars is not None
+        and auction.offering_amount_dollars > 0
+    ]
+    latest_scorable_date = max(
+        (auction.auction_date for auction in recent_scorable),
+        default=None,
+    )
+    if (
+        len(recent_scorable) < 12
+        or latest_scorable_date is None
+        or (today - latest_scorable_date).days > 7
+    ):
+        raise RuntimeError(
+            "TreasuryDirect coverage failed: "
+            f"{len(recent_scorable)} scorable auctions in 28 days; "
+            f"latest={latest_scorable_date}; today={today}. "
+            "Refusing to store an incomplete refresh."
         )
+
+    result = store_treasury_auctions(
+        auctions,
+        fill_missing_only=True,
     )
 
     print(
