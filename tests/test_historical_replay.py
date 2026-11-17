@@ -952,6 +952,18 @@ def test_global_dollar_funding_uses_prior_day_vintage(
         fake_load_vintage_series,
     )
 
+    requested_regular_series = []
+
+    def fake_load_series(symbol):
+        requested_regular_series.append(symbol)
+        return observations
+
+    monkeypatch.setattr(
+        global_dollar,
+        "_load_series",
+        fake_load_series,
+    )
+
     stats = (
         global_dollar
         .global_dollar_funding_statistics(
@@ -959,16 +971,13 @@ def test_global_dollar_funding_uses_prior_day_vintage(
         )
     )
 
-    assert len(requested_vintages) == 2
-
-    assert {
-        symbol
-        for symbol, _
-        in requested_vintages
-    } == {
-        "central_bank_liquidity_swaps",
-        "fima_repo",
-    }
+    assert requested_vintages == [
+        (
+            "central_bank_liquidity_swaps",
+            date(2026, 9, 17),
+        )
+    ]
+    assert requested_regular_series == ["fima_repo"]
 
     assert all(
         vintage_date == date(2026, 9, 17)

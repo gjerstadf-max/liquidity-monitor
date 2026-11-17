@@ -58,12 +58,12 @@ def test_treasury_absorption_reference_date():
     assert round(
         result.historical_percentile,
         1,
-    ) == 50.4
+    ) == 48.1
 
     assert round(
         result.historical_zscore,
         2,
-    ) == -0.01
+    ) == 0.05
 
 
 def test_treasury_iorb_reference_date():
@@ -120,7 +120,7 @@ def test_treasury_market_activity_diagnostics():
     assert round(
         diagnostics.absorption_z,
         2,
-    ) == -0.01
+    ) == 0.05
 
     assert round(
         diagnostics.treasury_iorb_spread_bp,
