@@ -268,7 +268,7 @@ SYSTEM_LIQUIDITY_SERIES = (
             "Federal Reserve Banks"
         ),
         category="Funding",
-        frequency="Daily",
+        frequency="Weekly",
         units="USD Billions",
         provider="fred",
         external_id="WRESBAL",
@@ -281,7 +281,7 @@ SYSTEM_LIQUIDITY_SERIES = (
         symbol="tga",
         name="U.S. Treasury General Account",
         category="Funding",
-        frequency="Daily",
+        frequency="Weekly",
         units="USD Billions",
         provider="fred",
         external_id="WDTGAL",
@@ -305,6 +305,7 @@ SYSTEM_LIQUIDITY_SERIES = (
         transform="dollars_to_billions",
         role="core",
     ),
+
 )
 
 
@@ -435,6 +436,217 @@ TREASURY_INTERMEDIATION_SERIES = (
     ),
 )
 
+# =============================================================
+# TREASURY MARKET ACTIVITY
+# =============================================================
+
+
+TREASURY_MARKET_ACTIVITY_SERIES = (
+
+    SeriesDefinition(
+        symbol="ioer",
+        name=(
+            "Interest Rate on Excess Reserves"
+        ),
+        category="Treasury Market Activity",
+        frequency="Daily",
+        units="Percent",
+        provider="fred",
+        external_id="IOER",
+        source_units="Percent",
+        role="core",
+    ),
+
+    SeriesDefinition(
+        symbol="iorb",
+        name=(
+            "Interest Rate on Reserve "
+            "Balances"
+        ),
+        category="Treasury Market Activity",
+        frequency="Daily",
+        units="Percent",
+        provider="fred",
+        external_id="IORB",
+        source_units="Percent",
+        role="core",
+    ),
+
+    SeriesDefinition(
+        symbol="treasury_3m",
+        name=(
+            "3-Month Treasury "
+            "Constant Maturity Rate"
+        ),
+        category="Treasury Market Activity",
+        frequency="Daily",
+        units="Percent",
+        provider="fred",
+        external_id="DGS3MO",
+        source_units="Percent",
+        role="core",
+    ),
+
+    SeriesDefinition(
+        symbol="fed_repo_operations",
+        name="Federal Reserve Repo Operations Accepted",
+        category="repo_market",
+        frequency="Daily",
+        units="Billions of U.S. Dollars",
+        provider="fred",
+        external_id="RPTTLD",
+        source_units="Billions of U.S. Dollars",
+        role="supporting",
+    ),
+
+)
+
+
+COMMERCIAL_PAPER_SERIES = (
+
+    SeriesDefinition(
+        symbol="cp_aa_nonfinancial_30d",
+        name="30-Day AA Nonfinancial Commercial Paper Rate",
+        category="commercial_paper",
+        frequency="Daily",
+        units="Percent",
+        provider="fred",
+        external_id="RIFSPPNAAD30NB",
+        source_units="Percent",
+        role="core",
+    ),
+
+    SeriesDefinition(
+        symbol="cp_a2p2_nonfinancial_30d",
+        name="30-Day A2/P2 Nonfinancial Commercial Paper Rate",
+        category="commercial_paper",
+        frequency="Daily",
+        units="Percent",
+        provider="fred",
+        external_id="RIFSPPNA2P2D30NB",
+        source_units="Percent",
+        role="core",
+    ),
+
+    SeriesDefinition(
+        symbol="cp_aa_financial_30d",
+        name="30-Day AA Financial Commercial Paper Rate",
+        category="commercial_paper",
+        frequency="Daily",
+        units="Percent",
+        provider="fred",
+        external_id="RIFSPPFAAD30NB",
+        source_units="Percent",
+        role="supporting",
+    ),
+
+    SeriesDefinition(
+        symbol="cp_financial_outstanding",
+        name="Financial Commercial Paper Outstanding",
+        category="commercial_paper",
+        frequency="Weekly",
+        units="Billions of Dollars",
+        provider="fred",
+        external_id="FINCP",
+        source_units="Billions of Dollars",
+        role="supporting",
+    ),
+
+    SeriesDefinition(
+        symbol="cp_nonfinancial_outstanding",
+        name="Nonfinancial Commercial Paper Outstanding",
+        category="commercial_paper",
+        frequency="Weekly",
+        units="Billions of Dollars",
+        provider="fred",
+        external_id="NFINCP",
+        source_units="Billions of Dollars",
+        role="supporting",
+    ),
+
+)
+
+BANK_FUNDING_SERIES = (
+
+    SeriesDefinition(
+        symbol="fed_primary_credit",
+        name="Federal Reserve Primary Credit",
+        category="bank_funding",
+        frequency="Weekly",
+        units="Billions of U.S. Dollars",
+        provider="fred",
+        external_id="WLCFLPCL",
+        source_units="Millions of U.S. Dollars",
+        transform="millions_to_billions",
+        role="core",
+    ),
+
+    SeriesDefinition(
+        symbol="bank_deposits_small",
+        name="Deposits at Small Domestically Chartered Commercial Banks",
+        category="bank_funding",
+        frequency="Weekly",
+        units="Billions of U.S. Dollars",
+        provider="fred",
+        external_id="DPSSCBW027SBOG",
+        source_units="Billions of U.S. Dollars",
+        role="core",
+    ),
+
+    SeriesDefinition(
+        symbol="bank_deposits_large",
+        name="Deposits at Large Domestically Chartered Commercial Banks",
+        category="bank_funding",
+        frequency="Weekly",
+        units="Billions of U.S. Dollars",
+        provider="fred",
+        external_id="DPSLCBW027SBOG",
+        source_units="Billions of U.S. Dollars",
+        role="supporting",
+    ),
+
+    SeriesDefinition(
+        symbol="bank_large_time_deposits_small",
+        name="Large Time Deposits at Small Domestically Chartered Commercial Banks",
+        category="bank_funding",
+        frequency="Weekly",
+        units="Billions of U.S. Dollars",
+        provider="fred",
+        external_id="LTDSCBW027SBOG",
+        source_units="Billions of U.S. Dollars",
+        role="supporting",
+    ),
+
+)
+GLOBAL_DOLLAR_FUNDING_SERIES = (
+
+    SeriesDefinition(
+        symbol="central_bank_liquidity_swaps",
+        name="Federal Reserve Central Bank Liquidity Swaps",
+        category="global_dollar_funding",
+        frequency="Weekly",
+        units="Billions of U.S. Dollars",
+        provider="fred",
+        external_id="SWPT",
+        source_units="Millions of U.S. Dollars",
+        transform="millions_to_billions",
+        role="core",
+    ),
+
+    SeriesDefinition(
+        symbol="fima_repo",
+        name="FIMA Repo Facility",
+        category="global_dollar_funding",
+        frequency="Weekly",
+        units="Billions of U.S. Dollars",
+        provider="fred",
+        external_id="H41RESPPALGTRFNWW",
+        source_units="Millions of U.S. Dollars",
+        transform="millions_to_billions",
+        role="supporting",
+    ),
+
+)
 
 # =============================================================
 # COMPLETE CATALOG
@@ -453,6 +665,14 @@ SERIES_CATALOG: tuple[
     *SYSTEM_LIQUIDITY_SERIES,
 
     *TREASURY_INTERMEDIATION_SERIES,
+
+    *TREASURY_MARKET_ACTIVITY_SERIES,
+
+    *COMMERCIAL_PAPER_SERIES,
+
+    *BANK_FUNDING_SERIES,
+
+    *GLOBAL_DOLLAR_FUNDING_SERIES,
 )
 
 

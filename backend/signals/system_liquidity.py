@@ -4,8 +4,20 @@ from backend.metrics.system_liquidity import (
 )
 from backend.signals.models import Signal
 
+from datetime import date
 
-def evaluate_system_liquidity_signal() -> Signal:
+def evaluate_system_liquidity_signal(
+    as_of_date: date | None = None,
+) -> Signal:
+
+    history = system_liquidity_history_metrics(
+        as_of_date=as_of_date
+    )
+
+    current = system_liquidity_metrics(
+        as_of_date=as_of_date
+    )
+
     """
     Evaluate the preliminary system-liquidity proxy:
 
@@ -22,8 +34,12 @@ def evaluate_system_liquidity_signal() -> Signal:
     conservative.
     """
 
-    history = system_liquidity_history_metrics()
-    current = system_liquidity_metrics()
+    history = system_liquidity_history_metrics(
+        as_of_date=as_of_date
+    )
+    current = system_liquidity_metrics(
+        as_of_date=as_of_date
+    )
 
     percentile = history.percentile_52_week
     zscore = history.zscore_52_week
@@ -61,6 +77,7 @@ def evaluate_system_liquidity_signal() -> Signal:
                 "Liquidity is both historically low and "
                 "continuing to contract."
             ),
+            observation_date=current.observation_date,
         )
 
 
@@ -89,6 +106,7 @@ def evaluate_system_liquidity_signal() -> Signal:
                 "The current level is unusually low relative "
                 "to the past year and remains under pressure."
             ),
+            observation_date=current.observation_date,
         )
 
 
@@ -126,6 +144,7 @@ def evaluate_system_liquidity_signal() -> Signal:
                 "direction and historical position warrant "
                 "monitoring."
             ),
+            observation_date=current.observation_date,
         )
 
 
@@ -152,6 +171,7 @@ def evaluate_system_liquidity_signal() -> Signal:
                 "The recent direction indicates improving "
                 "system liquidity."
             ),
+            observation_date=current.observation_date,
         )
 
 
@@ -174,4 +194,5 @@ def evaluate_system_liquidity_signal() -> Signal:
             "Current conditions do not indicate unusual "
             "system-liquidity pressure."
         ),
+        observation_date=current.observation_date,
     )

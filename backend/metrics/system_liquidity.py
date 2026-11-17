@@ -1,7 +1,10 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-from datetime import date
+
+from datetime import date, datetime, time
+from zoneinfo import ZoneInfo
+
 from decimal import Decimal
 from statistics import mean, pstdev
 
@@ -9,6 +12,10 @@ from sqlalchemy import select
 
 from backend.database.connection import get_session
 from backend.database.models import Indicator, Observation
+
+from backend.services.freshness import (
+    expected_system_liquidity_observation_date,
+)
 
 
 # =============================================================
@@ -214,6 +221,7 @@ def _value_as_of(
 
 def build_system_liquidity_history(
     lookback: int = 52,
+    as_of_date: date | None = None,
 ) -> list[SystemLiquidityPoint]:
     """
     Build weekly system-liquidity proxy history.
@@ -246,6 +254,36 @@ def build_system_liquidity_history(
         tga,
     ) = _load_system_series()
 
+    if as_of_date is not None:
+        replay_morning = datetime.combine(
+            as_of_date,
+            time(hour=9),
+            tzinfo=ZoneInfo(
+                "America/New_York"
+            ),
+        )
+
+        available_observation_date = (
+            expected_system_liquidity_observation_date(
+                now=replay_morning
+            )
+        )
+
+        reserves = [
+            (
+                observation_date,
+                value,
+            )
+            for (
+                observation_date,
+                value,
+            )
+            in reserves
+            if (
+                observation_date
+                <= available_observation_date
+            )
+    ]
 
     if not reserves:
         raise RuntimeError(
@@ -321,7 +359,9 @@ def build_system_liquidity_history(
 # =============================================================
 
 
-def system_liquidity_metrics() -> SystemLiquidityMetrics:
+def system_liquidity_metrics(
+    as_of_date: date | None = None,
+) -> SystemLiquidityMetrics:
     """
     Current system-liquidity decomposition.
 
@@ -336,7 +376,8 @@ def system_liquidity_metrics() -> SystemLiquidityMetrics:
     """
 
     history = build_system_liquidity_history(
-        lookback=5
+        lookback=5,
+        as_of_date=as_of_date,
     )
 
 
@@ -447,6 +488,7 @@ def system_liquidity_metrics() -> SystemLiquidityMetrics:
 
 def system_liquidity_history_metrics(
     lookback: int = 52,
+    as_of_date: date | None = None,
 ) -> SystemLiquidityHistoryMetrics:
     """
     Calculate historical context for the weekly
@@ -470,7 +512,8 @@ def system_liquidity_history_metrics(
 
 
     history = build_system_liquidity_history(
-        lookback=lookback
+        lookback=lookback,
+        as_of_date=as_of_date
     )
 
 

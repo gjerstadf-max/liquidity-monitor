@@ -6,12 +6,40 @@ from backend.services.daily_snapshot import (
 from backend.services.funding_history import (
     get_funding_history,
 )
-
+from backend.services.refresh_run_store import (
+    get_production_refresh_health,
+)
 
 router = APIRouter(
     prefix="/api",
     tags=["Liquidity Monitor"],
 )
+
+def _assessment_factors(
+    assessment,
+) -> dict[str, dict[str, str]]:
+    """
+    Serialize all registered factor assessments.
+
+    Factor keys come from the assessment registry.
+    Individual factor economics remain outside the API.
+    """
+
+    return {
+        factor.key: {
+            "verdict":
+                factor.assessment.verdict,
+
+            "confidence":
+                factor.assessment.confidence,
+
+            "summary":
+                factor.assessment.summary,
+        }
+
+        for factor
+        in assessment.factors
+    }
 
 
 # =============================================================
@@ -26,15 +54,6 @@ def get_snapshot():
         include_news=True
     )
 
-    system_assessment = (
-        snapshot.assessment.system_liquidity
-    )
-
-    if system_assessment is None:
-        raise RuntimeError(
-            "System Liquidity assessment is missing."
-        )
-
     return {
         # -----------------------------------------------------
         # GENERATED
@@ -48,99 +67,19 @@ def get_snapshot():
         # -----------------------------------------------------
 
         "assessment": {
-            "overall_verdict":
-                snapshot.assessment.overall_verdict,
+          "overall_verdict":
+            snapshot.assessment.overall_verdict,
 
-            "confidence":
-                snapshot.assessment.confidence,
+        "confidence":
+            snapshot.assessment.confidence,
 
-            "summary":
-                snapshot.assessment.summary,
+        "summary":
+            snapshot.assessment.summary,
 
-            # -------------------------------------------------
-            # FUNDING
-            # -------------------------------------------------
-
-            "funding": {
-                "verdict":
-                    snapshot.assessment
-                    .funding
-                    .verdict,
-
-                "confidence":
-                    snapshot.assessment
-                    .funding
-                    .confidence,
-
-                "summary":
-                    snapshot.assessment
-                    .funding
-                    .summary,
-            },
-
-            # -------------------------------------------------
-            # SYSTEM LIQUIDITY
-            # -------------------------------------------------
-
-            "system_liquidity": {
-                "verdict":
-                    snapshot.assessment
-                    .system_liquidity
-                    .verdict,
-
-                "confidence":
-                    snapshot.assessment
-                    .system_liquidity
-                    .confidence,
-
-                "summary":
-                    snapshot.assessment
-                    .system_liquidity
-                    .summary,
-            },
-
-            # -------------------------------------------------
-            # REPO MARKET PRESSURE
-            # -------------------------------------------------
-
-            "repo_market": {
-                "verdict":
-                    snapshot.assessment
-                    .repo_market
-                    .verdict,
-
-                "confidence":
-                    snapshot.assessment
-                    .repo_market
-                    .confidence,
-
-                "summary":
-                    snapshot.assessment
-                    .repo_market
-                    .summary,
-            },
-
-            # -------------------------------------------------
-            # TREASURY INTERMEDIATION
-            # -------------------------------------------------
-
-            "treasury_intermediation": {
-                "verdict":
-                    snapshot.assessment
-                    .treasury_intermediation
-                    .verdict,
-
-                "confidence":
-                    snapshot.assessment
-                    .treasury_intermediation
-                    .confidence,
-
-                "summary":
-                    snapshot.assessment
-                    .treasury_intermediation
-                    .summary,
-            },
-        },
+        **_assessment_factors(
+            snapshot.assessment
+        ),
+    },
 
         # -----------------------------------------------------
         # FUNDING SNAPSHOT
@@ -396,6 +335,12 @@ def get_snapshot():
             "what_to_watch":
                 snapshot.morning_brief.what_to_watch,
         },
+        # =============================================================
+        # INTELLIGENT LIQUIDITY INTERPRETATION
+        # =============================================================
+
+        "liquidity_interpretation":
+            snapshot.liquidity_interpretation,
 
         # -----------------------------------------------------
         # MARKET NEWS / NARRATIVE
@@ -448,3 +393,13 @@ def funding_history(
 
         for point in history
     ]
+# =============================================================
+# DATA PROVIDER HEALTH
+# Operational status only — independent of liquidity assessments
+# =============================================================
+
+@router.get("/data-health")
+def get_data_health():
+    return {
+        "components": get_production_refresh_health()
+    }

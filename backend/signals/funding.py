@@ -3,8 +3,9 @@ from backend.metrics.funding import (
 )
 from backend.signals.models import Signal
 
+from datetime import date
 
-def evaluate_funding_signal() -> Signal:
+def evaluate_funding_signal(as_of_date: date | None = None) -> Signal:
     """
     Evaluate SOFR-EFFR funding conditions using both:
 
@@ -19,7 +20,7 @@ def evaluate_funding_signal() -> Signal:
     but not automatically as equivalent funding stress.
     """
 
-    stats = funding_spread_statistics()
+    stats = funding_spread_statistics(as_of_date=as_of_date)
 
     spread = float(
         stats.current_spread_bp
@@ -51,6 +52,7 @@ def evaluate_funding_signal() -> Signal:
                 "Secured funding conditions show significant "
                 "relative pressure."
             ),
+        observation_date=stats.observation_date,
         )
 
 
@@ -75,6 +77,7 @@ def evaluate_funding_signal() -> Signal:
                 "The secured funding spread is elevated "
                 "relative to recent conditions."
             ),
+        observation_date=stats.observation_date,
         )
 
 
@@ -100,6 +103,7 @@ def evaluate_funding_signal() -> Signal:
                 "Funding markets remain functional, but the "
                 "secured-unsecured spread warrants monitoring."
             ),
+        observation_date=stats.observation_date,
         )
 
 
@@ -127,6 +131,7 @@ def evaluate_funding_signal() -> Signal:
                 "same type of secured funding pressure as a "
                 "large positive spread."
             ),
+        observation_date=stats.observation_date,
         )
 
 
@@ -148,4 +153,5 @@ def evaluate_funding_signal() -> Signal:
             "remain well aligned with no meaningful evidence "
             "of funding pressure."
         ),
+        observation_date=stats.observation_date,
     )
