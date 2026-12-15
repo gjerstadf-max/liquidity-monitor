@@ -1,0 +1,42 @@
+/* Liquidity Pressure Score v1: scoped styling; no changes to other cards. */
+.pressure-v1 {margin:1.25rem 0 1.75rem; padding:1.3rem 1.45rem; border:1px solid #d8e0e8; border-radius:14px; background:#fff; color:#172a3a; box-shadow:0 2px 10px rgba(30,50,70,.05);}
+.pressure-v1 * {box-sizing:border-box}
+.pressure-v1-top,.pressure-v1-main {display:flex; align-items:center; justify-content:space-between; gap:1.5rem; flex-wrap:wrap}
+.pressure-v1-kicker {color:#59717e; text-transform:uppercase; letter-spacing:.09em; font-size:.72rem; font-weight:700; margin:0 0 .25rem}
+.pressure-v1 h2 {font-size:1.25rem; margin:0 0 .25rem; line-height:1.3}
+.pressure-v1-note {font-size:.86rem; color:#516678; margin:.1rem 0 .6rem}
+.pressure-v1-badge {font-size:.82rem; padding:.35rem .72rem; border-radius:999px; border:1px solid #bfcad3; background:#eef1f4; color:#425363; font-weight:700}
+.pressure-v1-badge[data-classification="Normal"] {background:#eaf4ee; color:#236647; border-color:#bddbc9}
+.pressure-v1-badge[data-classification="Watch"] {background:#fff2dd; color:#87550d; border-color:#e8ca8d}
+.pressure-v1-badge[data-classification="Stressed"] {background:#fae9e7; color:#962d28; border-color:#e4b8b4}
+.pressure-v1-number {font-variant-numeric:tabular-nums; font-size:2.25rem; font-weight:760; line-height:1.15; white-space:nowrap}
+.pressure-v1-denom {font-size:1rem; color:#6b7b87; font-weight:400}
+.pressure-v1-chart {flex:1; min-width:220px; max-width:530px}
+.pressure-v1-scale {position:relative; height:12px; display:flex; border-radius:999px; overflow:visible; background:#eee}
+.pressure-v1-scale-normal {width:15%; background:#71a88e; border-radius:999px 0 0 999px}
+.pressure-v1-scale-watch {width:10%; background:#d4a053}
+.pressure-v1-scale-stressed {width:75%; background:#cb7772; border-radius:0 999px 999px 0}
+.pressure-v1-marker {position:absolute; top:-5px; height:22px; width:4px; border-radius:3px; background:#213c50; box-shadow:0 0 0 2px white; transform:translateX(-50%)}
+.pressure-v1-ticks {display:flex; justify-content:space-between; gap:.5rem; font-size:.72rem; color:#53697a; margin-top:.65rem}
+.pressure-v1-status {font-size:.82rem; color:#425e70; margin:.8rem 0}
+.pressure-v1-alerts {padding:.55rem .75rem; background:#f9f1ea; border:1px solid #e8d9cc; border-radius:7px; font-size:.86rem; margin:.75rem 0}
+.pressure-v1-alerts p {margin:.3rem 0}
+.pressure-v1-details {margin:.85rem 0 .5rem; border-top:1px solid #e0e8ed; padding-top:.8rem}
+.pressure-v1-details summary {cursor:pointer; color:#244e68; font-weight:650; font-size:.88rem}
+.pressure-v1-table-scroll {overflow-x:auto; margin:.7rem 0}
+.pressure-v1-table {width:100%; border-collapse:collapse; font-size:.8rem; font-variant-numeric:tabular-nums}
+.pressure-v1-table th,.pressure-v1-table td {padding:.6rem .55rem; border-bottom:1px solid #e7edf0; text-align:left; vertical-align:top}
+.pressure-v1-table th {color:#526675; font-size:.74rem; white-space:nowrap}
+.pressure-v1-table td:nth-child(2),.pressure-v1-table td:nth-child(3),.pressure-v1-table td:nth-child(4) {white-space:nowrap}
+.pressure-v1-sources {font-size:.72rem; color:#536a7b; line-height:1.4}
+.pressure-v1-disclaimer {font-size:.75rem; line-height:1.5; margin:.8rem 0 0; color:#617582}
+@media (max-width: 680px) {.pressure-v1{padding:1rem}.pressure-v1-main{display:block}.pressure-v1-chart{max-width:none; margin-top:.8rem}.pressure-v1-number{font-size:1.9rem}.pressure-v1-table{font-size:.74rem}}
+@media (prefers-color-scheme: dark) {
+  .pressure-v1 {background:#1a2631; color:#f0f5f8; border-color:#3b5060}
+  .pressure-v1-note,.pressure-v1-status,.pressure-v1-ticks,.pressure-v1-kicker,.pressure-v1-disclaimer,.pressure-v1-sources {color:#b4c6d3}
+  .pressure-v1-details {border-color:#385062}
+  .pressure-v1-details summary {color:#a3d4f1}
+  .pressure-v1-table th,.pressure-v1-table td {border-color:#354b59}
+  .pressure-v1-table th {color:#bdd0dc}
+  .pressure-v1-alerts {background:#3b2b21; border-color:#775b3c}
+}

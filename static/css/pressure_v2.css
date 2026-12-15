@@ -1,0 +1,32 @@
+/* Model D experiment; isolated from v1 panel and all production styles. */
+.pressure-v2{margin:1.25rem 0 2rem;padding:1.5rem;border:1px solid #c5d7e7;border-radius:14px;background:linear-gradient(150deg,#f5f9fd,#eef5fb);color:#19344a;box-shadow:0 2px 13px rgba(28,61,87,.06)}
+.pressure-v2 *{box-sizing:border-box}
+.pressure-v2 h2{margin:.15rem 0 .5rem;font-size:1.4rem;color:#143b5e}
+.pressure-v2 p{margin:.35rem 0 .6rem;line-height:1.5}
+.pressure-v2-head{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}
+.pressure-v2-head>div{max-width:750px}
+.pressure-v2-kicker{color:#526e86;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem}
+.pressure-v2-badge{display:inline-flex;border:1px solid #a3bacd;border-radius:999px;background:#e0ebf3;color:#334d62;min-width:86px;padding:.35rem .8rem;justify-content:center;font-weight:700}
+.pressure-v2-badge[data-status="Normal"]{background:#e0f3e7;color:#19613a;border-color:#82c69e}
+.pressure-v2-badge[data-status="Watch"]{background:#fff0d1;color:#825015;border-color:#dfbd74}
+.pressure-v2-badge[data-status="Stressed"]{background:#fce5e4;color:#973e38;border-color:#dfa09a}
+.pressure-v2-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1rem 0}
+.pressure-v2-metrics>div{background:rgba(255,255,255,.82);border:1px solid #d9e4ed;border-radius:10px;padding:.75rem}
+.pressure-v2-label{font-size:.8rem;color:#627a90;font-weight:600}
+.pressure-v2-big{font-size:2rem;font-weight:750;font-variant-numeric:tabular-nums;color:#183c5d}
+.pressure-v2-big small{font-size:.85rem;font-weight:400;color:#738a9e}
+.pressure-v2-value{font-size:1.28rem;font-weight:650;margin-top:.3rem;font-variant-numeric:tabular-nums}
+.pressure-v2-cash{margin:.8rem 0;padding:1rem;border-radius:10px;background:#fff;border:1px solid #d9e4ed}
+.pressure-v2-cash-title{font-weight:750;font-size:1rem}
+.pressure-v2-unweighted{margin-left:.6rem;font-size:.7rem;font-weight:600;color:#637e95}
+.pressure-v2-cash-values{display:flex;gap:1.5rem;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+.pressure-v2-note,.pressure-v2-footnote{font-size:.8rem;color:#647c90}
+.pressure-v2-alerts{padding:.65rem .8rem;margin:.75rem 0;background:#fdf4e6;border:1px solid #e1c293;border-radius:8px}
+.pressure-v2-alerts p{margin:.3rem 0}
+.pressure-v2 summary{cursor:pointer;font-weight:650;margin:1rem 0 .5rem}
+.pressure-v2-scroll{overflow-x:auto}
+.pressure-v2 table{width:100%;border-collapse:collapse;font-size:.82rem}
+.pressure-v2 th,.pressure-v2 td{text-align:left;padding:.55rem;border-bottom:1px solid #dbe5ed;white-space:nowrap}
+.pressure-v2 th{color:#45637a;font-weight:700}
+@media(max-width:700px){.pressure-v2{padding:1rem}.pressure-v2-metrics{grid-template-columns:1fr}.pressure-v2-head{flex-wrap:wrap}.pressure-v2-cash-values{display:block}.pressure-v2-cash-values span{display:block;margin:.4rem 0}}
+@media(prefers-color-scheme:dark){.pressure-v2{background:#192a38;color:#e3eef5;border-color:#43576a}.pressure-v2 h2,.pressure-v2-big{color:#e3f1fb}.pressure-v2-kicker,.pressure-v2-label,.pressure-v2-note,.pressure-v2-footnote{color:#b3c8d9}.pressure-v2-metrics>div,.pressure-v2-cash{background:#203748;border-color:#4a6274}.pressure-v2 th,.pressure-v2 td{color:#e2e9ef;border-color:#405a6c}.pressure-v2-alerts{background:#3c3324;border-color:#75623d}}

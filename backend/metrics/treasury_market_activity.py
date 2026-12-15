@@ -238,6 +238,9 @@ class TreasuryBillSupplyStatistics:
 
     trailing_52_week_zscore: float
 
+    # Actual latest settlement date in the 28-day supply window.
+    latest_issue_date: date | None = None
+
 
 @dataclass(frozen=True)
 class TreasuryAuctionAbsorptionStatistics:
@@ -270,6 +273,10 @@ class TreasuryAuctionAbsorptionStatistics:
     historical_percentile: float
 
     historical_zscore: float
+
+    # Latest auction that qualified for the absorption calculation.
+
+    latest_scored_auction_date: date | None = None
 
 
 # =============================================================
@@ -1245,6 +1252,20 @@ def treasury_bill_supply_statistics(
             -52:
         ]
     )
+    # Most recent underlying settlement date within the
+    # current supply measurement window.
+    supply_window_start = (
+        as_of_date - timedelta(days=window_days - 1)
+    )
+
+    latest_supply_issue_date = max(
+        (
+            issue_date
+            for issue_date, _, _ in records
+            if supply_window_start <= issue_date <= as_of_date
+        ),
+        default=None,
+    )
 
     return TreasuryBillSupplyStatistics(
         observation_date=
@@ -1324,6 +1345,8 @@ def treasury_bill_supply_statistics(
                 current,
                 trailing_52,
             ),
+
+        latest_issue_date=latest_supply_issue_date
     )
 
 
@@ -1752,6 +1775,24 @@ def treasury_auction_absorption_statistics(
         for _, value
         in history
     ]
+    # Most recent auction actually scored in the
+    # current trailing absorption window.
+    absorption_window_start = (
+        as_of_date - timedelta(days=window_days - 1)
+    )
+
+    latest_scored_auction_date = max(
+        (
+            auction_date
+            for auction_date, _, _ in scored
+            if (
+                absorption_window_start
+                <= auction_date
+                <= auction_cutoff_date
+            )
+        ),
+        default=None,
+    )
 
     return TreasuryAuctionAbsorptionStatistics(
         observation_date=
@@ -1800,6 +1841,8 @@ def treasury_auction_absorption_statistics(
                 current,
                 values,
             ),
+
+        latest_scored_auction_date=latest_scored_auction_date,
     )
 
 

@@ -16,6 +16,10 @@ from backend.collectors.fred import FredResponseError
 
 IORB_START_DATE = date(2021, 7, 29)
 
+# Earliest FIMA ALFRED vintage we have explicitly verified.
+# This is not necessarily the first vintage ALFRED holds.
+FIMA_FIRST_CONFIRMED_VINTAGE = date(2020, 4, 10)
+
 REQUEST_DELAY_SECONDS = 0.75
 MAX_ATTEMPTS = 5
 INITIAL_BACKOFF_SECONDS = 2.0
@@ -44,14 +48,27 @@ def _parse_date(value: str) -> date:
 def _symbols_for_replay_date(
     replay_date: date,
 ) -> tuple[str, ...]:
+
     administered_rate_symbol = (
         "iorb"
         if replay_date >= IORB_START_DATE
         else "ioer"
     )
 
+    vintage_date = replay_date - timedelta(days=1)
+
+    # Request FIMA only for vintages whose availability
+    # we have established. Earlier post-launch dates
+    # remain unresolved until separately verified.
+    fima_symbols = (
+        ("fima_repo",)
+        if vintage_date >= FIMA_FIRST_CONFIRMED_VINTAGE
+        else ()
+    )
+
     return (
         *BASE_REPLAY_VINTAGE_SYMBOLS,
+        *fima_symbols,
         administered_rate_symbol,
     )
 

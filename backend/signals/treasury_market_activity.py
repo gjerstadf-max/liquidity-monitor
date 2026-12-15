@@ -81,6 +81,9 @@ class TreasuryMarketActivityDiagnostics:
     treasury_iorb_percentile: float
     treasury_iorb_z: float
 
+    # Actual dates of the underlying Treasury inputs.
+    latest_supply_issue_date: date | None = None
+    latest_absorption_auction_date: date | None = None
 
 # =============================================================
 # BUILD DIAGNOSTICS
@@ -169,6 +172,11 @@ def build_treasury_market_activity_diagnostics(
 
         treasury_iorb_z=(
             pricing.zscore
+        ),
+
+        latest_supply_issue_date=supply.latest_issue_date,
+        latest_absorption_auction_date=(
+            absorption.latest_scored_auction_date
         ),
     )
 

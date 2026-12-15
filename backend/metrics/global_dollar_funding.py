@@ -16,6 +16,8 @@ from backend.database.models import (
     ObservationVintage,
 )
 
+FIMA_OPERATIONAL_DATE = date(2020, 4, 6)
+
 # =============================================================
 # DATA OBJECT
 # =============================================================
@@ -26,7 +28,7 @@ class GlobalDollarFundingStatistics:
     observation_date: date
 
     swap_date: date
-    fima_date: date
+    fima_date: date | None
 
     swap_usage_billions: Decimal
     fima_repo_billions: Decimal
@@ -142,133 +144,125 @@ def global_dollar_funding_statistics(
     as_of_date: date | None = None,
 ) -> GlobalDollarFundingStatistics:
 
-    is_historical_replay = (
-    as_of_date is not None
-    )
+    is_historical_replay = as_of_date is not None
 
     if is_historical_replay:
-            vintage_date = (
-                as_of_date
-                - timedelta(days=1)
-            )
+        vintage_date = as_of_date - timedelta(days=1)
 
-            swaps = _load_vintage_series(
-                "central_bank_liquidity_swaps",
+        swaps = _load_vintage_series(
+            "central_bank_liquidity_swaps",
+            vintage_date,
+        )
+
+        if as_of_date < FIMA_OPERATIONAL_DATE:
+            # The facility did not yet operate.
+            # No FIMA observation or source date exists.
+            fima = None
+        else:
+            # Require an exact historical vintage.
+            # Never silently substitute today's observations.
+            fima = _load_vintage_series(
+                "fima_repo",
                 vintage_date,
             )
 
-            # H41RESPPALGTRFNWW exists in FRED but is not
-            # archived in ALFRED. Use stored historical
-            # observations for replay.
-            fima = _load_series(
-                "fima_repo"
-            )
-
     else:
-            swaps = _load_series(
-                "central_bank_liquidity_swaps"
-            )
+        swaps = _load_series(
+            "central_bank_liquidity_swaps"
+        )
 
-            fima = _load_series(
-                "fima_repo"
-            )
+        fima = _load_series(
+            "fima_repo"
+        )
 
-            as_of_date = max(
-                swaps[-1][0],
-                fima[-1][0],
-            )
+        as_of_date = max(
+            swaps[-1][0],
+            fima[-1][0],
+        )
 
     swap_index = _index_at_or_before(
-            swaps,
-            as_of_date,
+        swaps,
+        as_of_date,
+    )
+
+    if swap_index is None:
+        raise RuntimeError(
+            "Insufficient central-bank swap data."
         )
 
-    fima_index = _index_at_or_before(
-            fima,
-            vintage_date
-            if is_historical_replay
-            else as_of_date,
-        )
-
-    if (
-            swap_index is None
-            or fima_index is None
-        ):
-            raise RuntimeError(
-                "Insufficient global-dollar "
-                "funding data."
-            )
-
-    swap_date, swap_value = (
-            swaps[swap_index]
-        )
-
-    fima_date, fima_value = (
-            fima[fima_index]
-        )
+    swap_date, swap_value = swaps[swap_index]
 
     swap_previous = (
-            swaps[swap_index - 1][1]
-            if swap_index >= 1
-            else None
+        swaps[swap_index - 1][1]
+        if swap_index >= 1
+        else None
+    )
+
+    swap_window = [
+        value
+        for _, value in swaps[
+            max(0, swap_index - 3):swap_index + 1
+        ]
+    ]
+
+    if fima is None:
+        # Before FIMA became operational.
+        # Zero is used only for the additive scoring
+        # contribution, not as a fabricated observation.
+        fima_date = None
+        fima_value = Decimal("0")
+        fima_previous = None
+        fima_window = [Decimal("0")]
+
+    else:
+        fima_target_date = (
+            vintage_date
+            if is_historical_replay
+            else as_of_date
         )
 
-    fima_previous = (
+        fima_index = _index_at_or_before(
+            fima,
+            fima_target_date,
+        )
+
+        if fima_index is None:
+            raise RuntimeError(
+                "No historically available FIMA observation."
+            )
+
+        fima_date, fima_value = fima[fima_index]
+
+        fima_previous = (
             fima[fima_index - 1][1]
             if fima_index >= 1
             else None
         )
 
-    swap_window = [
-        value
-        for _, value
-        in swaps[
-            max(0, swap_index - 3):
-            swap_index + 1
+        fima_window = [
+            value
+            for _, value in fima[
+                max(0, fima_index - 3):fima_index + 1
+            ]
         ]
-    ]
 
-    fima_window = [
-        value
-        for _, value
-        in fima[
-            max(0, fima_index - 3):
-            fima_index + 1
-        ]
-    ]
-
-    return GlobalDollarFundingStatistics(
-        observation_date=
-            max(
-                swap_date,
-                fima_date,
-            ),
-
-        swap_date=
-            swap_date,
-
-        fima_date=
-            fima_date,
-
-        swap_usage_billions=
-            swap_value,
-
-        fima_repo_billions=
-            fima_value,
-
-        swap_previous_billions=
-            swap_previous,
-
-        fima_previous_billions=
-            fima_previous,
-
-        swap_4w_max_billions=
-            max(swap_window),
-
-        fima_4w_max_billions=
-            max(fima_window),
+    observation_date = (
+        max(swap_date, fima_date)
+        if fima_date is not None
+        else swap_date
     )
 
+    return GlobalDollarFundingStatistics(
+        observation_date=observation_date,
+        swap_date=swap_date,
+        fima_date=fima_date,
+        swap_usage_billions=swap_value,
+        fima_repo_billions=fima_value,
+        swap_previous_billions=swap_previous,
+        fima_previous_billions=fima_previous,
+        swap_4w_max_billions=max(swap_window),
+        fima_4w_max_billions=max(fima_window),
+    )
 
 # =============================================================
 # TERMINAL DISPLAY

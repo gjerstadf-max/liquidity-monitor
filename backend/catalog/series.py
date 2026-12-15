@@ -291,6 +291,19 @@ SYSTEM_LIQUIDITY_SERIES = (
     ),
 
     SeriesDefinition(
+        symbol="tga_weekly_average",
+        name="U.S. Treasury General Account — Weekly Average",
+        category="Funding",
+        frequency="Weekly",
+        units="USD Billions",
+        provider="fred",
+        external_id="WTREGEN",
+        source_units="USD Millions",
+        transform="millions_to_billions",
+        role="core",
+    ),
+
+    SeriesDefinition(
         symbol="on_rrp",
         name=(
             "Overnight Reverse "

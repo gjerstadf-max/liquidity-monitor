@@ -222,6 +222,8 @@ def _value_as_of(
 def build_system_liquidity_history(
     lookback: int = 52,
     as_of_date: date | None = None,
+    *,
+    proxy_variant: str = "legacy",
 ) -> list[SystemLiquidityPoint]:
     """
     Build weekly system-liquidity proxy history.
@@ -242,6 +244,9 @@ def build_system_liquidity_history(
 
     Results are returned newest first.
     """
+
+    if proxy_variant not in ("legacy", "buffer"):
+        raise ValueError("Unknown system liquidity proxy variant")
 
     if lookback < 1:
         raise ValueError(
@@ -326,9 +331,9 @@ def build_system_liquidity_history(
         )
 
         net_liquidity = (
-            reserve_value
-            + rrp_value
-            - tga_value
+            reserve_value + rrp_value
+            if proxy_variant == "buffer"
+            else reserve_value + rrp_value - tga_value
         )
 
         history.append(
@@ -489,6 +494,8 @@ def system_liquidity_metrics(
 def system_liquidity_history_metrics(
     lookback: int = 52,
     as_of_date: date | None = None,
+    *,
+    proxy_variant: str = "legacy",
 ) -> SystemLiquidityHistoryMetrics:
     """
     Calculate historical context for the weekly
@@ -513,7 +520,8 @@ def system_liquidity_history_metrics(
 
     history = build_system_liquidity_history(
         lookback=lookback,
-        as_of_date=as_of_date
+        as_of_date=as_of_date,
+        proxy_variant=proxy_variant,
     )
 
 

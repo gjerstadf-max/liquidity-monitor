@@ -33,3 +33,19 @@ data/
 *.sqlite3
 data/replay_memory.json
 data/replay_hypotheses.json
+
+# Development and installation backups
+*.backup-*
+*.pre-v2-*
+*.pre-wtregen-*
+
+# Intermediate research snapshots
+reports/pressure_monthly_pre_rrp_*.csv
+
+# Backfill execution logs
+reports/monthly_backfill_logs/
+reports/quarterly_backfill_logs/
+
+# Additional environment files
+.env.*
+!.env.example

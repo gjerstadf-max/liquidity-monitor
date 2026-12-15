@@ -1,0 +1,32 @@
+.gcloudignore
+.git/
+.gitignore
+#!include:.gitignore
+
+# Local data and research
+data/
+reports/
+tests/
+.pytest_cache/
+__pycache__/
+
+# Credentials and databases
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+
+# Installation backups
+*.backup-*
+*.pre-v2-*
+*.pre-wtregen-*
+
+# Research and local-only utilities
+scripts/analyze_pressure_calibration.py
+scripts/calibrate_pressure_*.py
+scripts/compare_system_liquidity_variants.py
+scripts/install_pressure_*.py
+scripts/install_wtre_gen_db_v2.py
+scripts/backfill_wtre_gen_v2_local.py
+scripts/update_tga_weekly_average_v2.py

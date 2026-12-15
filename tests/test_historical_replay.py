@@ -975,9 +975,13 @@ def test_global_dollar_funding_uses_prior_day_vintage(
         (
             "central_bank_liquidity_swaps",
             date(2026, 9, 17),
-        )
+        ),
+        (
+            "fima_repo",
+            date(2026, 9, 17)
+        ),
     ]
-    assert requested_regular_series == ["fima_repo"]
+    assert requested_regular_series == []
 
     assert all(
         vintage_date == date(2026, 9, 17)

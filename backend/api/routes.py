@@ -403,3 +403,36 @@ def get_data_health():
     return {
         "components": get_production_refresh_health()
     }
+
+
+# =============================================================
+# LIQUIDITY PRESSURE SCORE v1 — SHADOW / READ ONLY
+# Kept separate from /api/snapshot so a scoring issue cannot
+# prevent the existing dashboard snapshot from loading.
+# =============================================================
+
+@router.get("/pressure/v1")
+def get_liquidity_pressure_v1():
+    """Current eight-factor numerical assessment (research/shadow)."""
+    from datetime import datetime, timezone
+    from backend.scoring.calibration_v1 import assess_pressure_v1
+    from backend.scoring.service import calculate_pressure_score
+
+    report = calculate_pressure_score(strict=False)
+    assessment = assess_pressure_v1(report)
+
+    return {
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "mode": "shadow",
+        "calibration": assessment.to_dict(),
+    }
+
+
+# =============================================================
+# LIQUIDITY PRESSURE SCORE v2 — INDEPENDENT SHADOW API
+# =============================================================
+@router.get("/pressure/v2")
+def get_liquidity_pressure_v2():
+    """Research candidate: reserves + ON RRP, unweighted TGA diagnostic."""
+    from backend.scoring.model_v2 import get_v2_shadow_payload
+    return get_v2_shadow_payload()

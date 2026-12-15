@@ -24,6 +24,8 @@
         href="/static/css/events.css?v=20260822-1"
     >
 
+    <link rel="stylesheet" href="/static/css/pressure_v1.css?v=1">
+  <link rel="stylesheet" href="/static/css/pressure_v2.css?v=1">
 </head>
 
 
@@ -98,6 +100,71 @@
         aria-labelledby="tab-current"
         data-tab-panel="current"
     >
+
+        <!-- PRESSURE_V1_SHADOW_PANEL_BEGIN -->
+        <section id="pressure-v1-shadow" class="pressure-v1" aria-labelledby="pressure-v1-title">
+          <div class="pressure-v1-top">
+            <div>
+              <p class="pressure-v1-kicker">Research indicator · Shadow mode</p>
+              <h2 id="pressure-v1-title">Liquidity Pressure Score</h2>
+              <p class="pressure-v1-note">A separate numerical assessment. Existing production verdicts are unchanged.</p>
+            </div>
+            <span id="pressure-v1-classification" class="pressure-v1-badge" aria-live="polite">Loading</span>
+          </div>
+          <div class="pressure-v1-main">
+            <div class="pressure-v1-number"><span id="pressure-v1-score">—</span><span class="pressure-v1-denom"> / 100</span></div>
+            <div class="pressure-v1-chart">
+              <div class="pressure-v1-scale" aria-hidden="true"><span class="pressure-v1-scale-normal"></span><span class="pressure-v1-scale-watch"></span><span class="pressure-v1-scale-stressed"></span><span id="pressure-v1-marker" class="pressure-v1-marker" hidden></span></div>
+              <div class="pressure-v1-ticks"><span>Normal &lt;15</span><span>Watch 15–25</span><span>Stressed ≥25</span></div>
+            </div>
+          </div>
+          <p id="pressure-v1-status" class="pressure-v1-status" role="status">Loading the numerical assessment…</p>
+          <div id="pressure-v1-alerts" class="pressure-v1-alerts" aria-live="polite" hidden></div>
+          <details class="pressure-v1-details">
+            <summary>Eight-factor breakdown and observation dates</summary>
+            <div class="pressure-v1-table-scroll">
+              <table class="pressure-v1-table">
+                <thead><tr><th scope="col">Factor</th><th scope="col">Weight</th><th scope="col">Severity</th><th scope="col">Weighted points</th><th scope="col">Source observations</th></tr></thead>
+                <tbody id="pressure-v1-factor-rows"><tr><td colspan="5">Loading factor data…</td></tr></tbody>
+              </table>
+            </div>
+          </details>
+          <p class="pressure-v1-disclaimer">Experimental calibration; thresholds reflect historical score percentiles, not crisis probabilities. Not the existing Funding Signal.</p>
+        </section>
+        <!-- PRESSURE_V1_SHADOW_PANEL_END -->
+
+<!-- PRESSURE_V2_SHADOW_PANEL_BEGIN -->
+<section id="pressure-v2-shadow" class="pressure-v2" aria-labelledby="pressure-v2-title">
+  <div class="pressure-v2-head">
+    <div>
+      <p class="pressure-v2-kicker">Research candidate · v2 shadow</p>
+      <h2 id="pressure-v2-title">Liquidity Buffer — Model D</h2>
+      <p>Reserves + ON RRP. The existing eight-factor weights and production verdict remain unchanged.</p>
+    </div>
+    <span id="pressure-v2-badge" class="pressure-v2-badge">Loading</span>
+  </div>
+  <div class="pressure-v2-metrics">
+    <div><div class="pressure-v2-label">v2 pressure score</div><div class="pressure-v2-big"><span id="pressure-v2-score">—</span><small> / 100</small></div></div>
+    <div><div class="pressure-v2-label">vs. v1 score</div><div class="pressure-v2-value" id="pressure-v2-delta">—</div></div>
+    <div><div class="pressure-v2-label">Data coverage</div><div class="pressure-v2-value" id="pressure-v2-coverage">—</div></div>
+  </div>
+  <p id="pressure-v2-status" class="pressure-v2-note" role="status">Loading…</p>
+  <div class="pressure-v2-cash">
+    <div class="pressure-v2-cash-title">Treasury Cash-Flow Pressure <span class="pressure-v2-unweighted">Separate, 0% composite weight</span></div>
+    <p id="pressure-v2-cash-status">Loading…</p>
+    <div class="pressure-v2-cash-values"><span>Joint 4-week: <strong id="pressure-v2-joint4">—</strong></span><span>Joint 13-week: <strong id="pressure-v2-joint13">—</strong></span></div>
+    <p id="pressure-v2-cash-dates" class="pressure-v2-note"></p>
+  </div>
+  <div id="pressure-v2-alerts" class="pressure-v2-alerts" hidden></div>
+  <details><summary>v2 factor scores and observation dates</summary>
+    <div class="pressure-v2-scroll"><table><thead><tr><th>Factor</th><th>Weight</th><th>Severity</th><th>Points</th><th>Observation</th></tr></thead>
+      <tbody id="pressure-v2-factors"><tr><td colspan="5">Loading…</td></tr></tbody></table></div>
+  </details>
+  <p class="pressure-v2-footnote">Experimental shadow model. Provisional thresholds from 94 monthly samples; the historical series are not fully vintage-audited.</p>
+</section>
+<!-- PRESSURE_V2_SHADOW_PANEL_END -->
+
+
 
 
         <!-- ==================================================
@@ -1562,6 +1629,8 @@
 </script>
 
 
+    <script src="/static/js/pressure_v1.js?v=1" defer></script>
+  <script src="/static/js/pressure_v2.js?v=1" defer></script>
 </body>
 
 </html>
