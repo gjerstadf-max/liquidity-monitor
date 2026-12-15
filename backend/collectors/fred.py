@@ -107,6 +107,56 @@ def fetch_fred_series(
     return observations
 
 
+
+def fetch_fred_vintage_units(
+    series_id: str,
+    vintage_date: date,
+) -> str:
+    """Return source units applicable to an ALFRED vintage."""
+
+    api_key = os.getenv("FRED_API_KEY")
+
+    if not api_key:
+        raise RuntimeError("FRED_API_KEY is not set.")
+
+    response = httpx.get(
+        "https://api.stlouisfed.org/fred/series",
+        params={
+            "series_id": series_id,
+            "api_key": api_key,
+            "file_type": "json",
+            "realtime_start": vintage_date.isoformat(),
+            "realtime_end": vintage_date.isoformat(),
+        },
+        timeout=20.0,
+    )
+
+    response.raise_for_status()
+
+    try:
+        rows = response.json().get("seriess", [])
+    except ValueError as exc:
+        raise FredResponseError(
+            "Invalid FRED metadata response."
+        ) from exc
+
+    if len(rows) != 1 or rows[0].get("id") != series_id:
+        raise RuntimeError(
+            f"Missing or unexpected metadata for "
+            f"{series_id} at {vintage_date}."
+        )
+
+    units = rows[0].get("units")
+
+    if not isinstance(units, str) or not units.strip():
+        raise RuntimeError(
+            f"Missing source units for "
+            f"{series_id} at {vintage_date}."
+        )
+
+    return units.strip()
+
+
 def fetch_reserve_balances(
     count: int = 20,
 ) -> list[FredObservation]:

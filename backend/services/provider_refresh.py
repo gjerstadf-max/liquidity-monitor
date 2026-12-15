@@ -241,8 +241,8 @@ def refresh_fred_vintage_series(
     """
     Capture one historical FRED/ALFRED vintage.
 
-    Values are normalized using the same catalog-defined
-    transform as the ordinary production refresh.
+    Values are normalized using source units applicable
+    to the requested historical vintage.
     """
 
     if definition.provider != "fred":
@@ -266,12 +266,29 @@ def refresh_fred_vintage_series(
             f"for vintage {vintage_date}."
         )
 
+    from backend.collectors.fred import (
+        fetch_fred_vintage_units,
+    )
+    from backend.services.fred_vintage_units import (
+        resolve_vintage_transform,
+    )
+
+    source_units = fetch_fred_vintage_units(
+        series_id=definition.external_id,
+        vintage_date=vintage_date,
+    )
+
+    vintage_transform = resolve_vintage_transform(
+        source_units=source_units,
+        target_units=definition.units,
+    )
+
     values = [
         (
             observation.observation_date,
             normalize_value(
                 observation.value,
-                definition.transform,
+                vintage_transform,
             ),
         )
         for observation in observations
