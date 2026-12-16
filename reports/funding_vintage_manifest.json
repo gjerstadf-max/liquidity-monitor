@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-12-16T22:16:34.689277+00:00",
+  "scoring_revision": "3c378d438a45cb16642de5429079d21f812c80cc",
+  "factor": "Funding Conditions",
+  "factor_weight": 0.2,
+  "assessment_count": 95,
+  "first_assessment": "2019-01-11",
+  "last_assessment": "2026-11-13",
+  "statistical_window_observations": 60,
+  "official_rate_observations_reconciled": {
+    "SOFR": 2171,
+    "EFFR": 2183
+  },
+  "prior_day_vintages": 92,
+  "assessment_day_vintages": 92,
+  "verified_vintage_calculations": 184,
+  "archive_unavailable_assessments": [
+    "2019-01-11",
+    "2019-02-08",
+    "2019-03-08"
+  ],
+  "stored_snapshots": 185,
+  "database_integrity": "ok",
+  "calendar_version": "nyfed-reference-rates-2018-2026-v1",
+  "preferred_research_cutoff": "09:15 America/New_York",
+  "information_quality": "publication_adjusted",
+  "intraday_vintage_verified": false,
+  "research_only": true,
+  "production_changed": false,
+  "evidence_database": "funding_vintage_evidence_20261216.db",
+  "evidence_database_sha256": "33a9f7754db2386f4be9da8aa1fc028eb8ce74ab8a506ce557d429cf38cf0759",
+  "report_checksums": {
+    "reports/funding_vintage_monthly.csv": "57a82a2763aa4be3b05303fdea0c32cf5eed09e8255aacd45f0ec0a9af5b0f91",
+    "reports/funding_publication_adjusted_monthly.csv": "442b48ab33a0e002d20b064fef133743efd402f6642c2bafecc598062261a17c"
+  }
+}
