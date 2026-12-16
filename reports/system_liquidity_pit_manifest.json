@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-12-16T19:12:52.355161+00:00",
+  "scoring_revision": "4eef5738b3fd4f35efcdd910e45b90d7ef0cf176",
+  "calibration": "system_liquidity_pit",
+  "assessment_count": 95,
+  "first_assessment": "2019-01-11",
+  "last_assessment": "2026-11-13",
+  "coverage": 1.0,
+  "status_counts": {
+    "all_four_available": 95
+  },
+  "assessment_cutoff": "09:00 America/New_York",
+  "vintage_policy": "previous calendar day",
+  "research_only": true,
+  "system_liquidity_weight": 0.15,
+  "treasury_cash_flow_weight": 0.0,
+  "database_snapshot": "liquidity_pit_baseline_20261216.db",
+  "database_sha256": "5ec10218091c060ada09d88f1451d6a340304363ee98b936a7a84b7849023fba",
+  "calibration_sha256": "23aca544acc5aa4e84a4b5c63c3ec5395e02a52ea6ede9d761d5adc9c084f251",
+  "original_calibration_sha256": "ff192db43f8172be8b44418bfb6a8144fddba281db66d2b87214b4d64bf73a62",
+  "on_rrp_historical_source": "ALFRED RRPONTSYD",
+  "full_composite_vintage_audited": false
+}
