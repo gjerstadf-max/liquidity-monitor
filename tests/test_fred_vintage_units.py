@@ -207,3 +207,20 @@ def test_missing_metadata_prevents_storage(monkeypatch):
             definition=definition,
             vintage_date=date(2019, 9, 17),
         )
+
+
+@pytest.mark.parametrize(
+    "units,raw,expected",
+    [
+        ("Billions of Dollars", "1457", "1457"),
+        ("Millions of Dollars", "1457000", "1457"),
+    ],
+)
+def test_legacy_dollar_unit_labels(units, raw, expected):
+    transform = resolve_vintage_transform(
+        units, "USD Billions"
+    )
+
+    assert provider_refresh.normalize_value(
+        Decimal(raw), transform
+    ) == Decimal(expected)

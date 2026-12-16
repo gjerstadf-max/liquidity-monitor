@@ -458,6 +458,13 @@ def _system_publication_date(
         + timedelta(days=1)
     )
 
+    # Exceptional H.4.1 publication postponement:
+    # National day of mourning for President Carter.
+    # Fed payment systems remained operational.
+    # https://www.federalreserve.gov/newsevents/2025-january.htm
+    if observation_date == date(2025, 1, 8):
+        return date(2025, 1, 10)
+
     return _next_fed_business_day(
         normal_publication_date
     )

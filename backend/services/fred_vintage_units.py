@@ -4,6 +4,8 @@ import re
 
 
 UNIT_ALIASES = {
+    "billionsofdollars": "usd_billions",
+    "millionsofdollars": "usd_millions",
     "usd": "usd_dollars",
     "usddollars": "usd_dollars",
     "dollarsofusd": "usd_dollars",

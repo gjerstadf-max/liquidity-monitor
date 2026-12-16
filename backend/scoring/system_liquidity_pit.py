@@ -27,7 +27,6 @@ def calculate_pit_system_liquidity(
         "reserve_balances",
         "on_rrp",
         "tga",
-        "tga_weekly_average",
     )
 
     data = {
@@ -126,31 +125,49 @@ def calculate_pit_system_liquidity(
         }
 
     reserves = data["reserve_balances"]
-    weekly_tga = data["tga_weekly_average"]
 
     a4 = anchor - timedelta(weeks=4)
     a13 = anchor - timedelta(weeks=13)
 
-    for day in (anchor, a4, a13):
-        if day not in weekly_tga:
-            raise RuntimeError(
-                f"Missing weekly-average TGA: {day}"
+    try:
+        weekly_tga = dict(
+            load_exact_vintage_series(
+                session,
+                "tga_weekly_average",
+                as_of_date,
             )
+        )
 
-    cash_flow = assess_treasury_cash_flow_v2(
-        tga_change_4w_billions=float(
-            weekly_tga[anchor] - weekly_tga[a4]
-        ),
-        reserves_change_4w_billions=float(
-            reserves[anchor] - reserves[a4]
-        ),
-        tga_change_13w_billions=float(
-            weekly_tga[anchor] - weekly_tga[a13]
-        ),
-        reserves_change_13w_billions=float(
-            reserves[anchor] - reserves[a13]
-        ),
-    )
+        for day in (anchor, a4, a13):
+            if day not in weekly_tga:
+                raise RuntimeError(
+                    f"Missing weekly-average TGA: {day}"
+                )
+
+    except RuntimeError as exc:
+        cash_flow_result = {
+            "available": False,
+            "reason": str(exc),
+            "cash_flow_flag": None,
+        }
+
+    else:
+        cash_flow = assess_treasury_cash_flow_v2(
+            tga_change_4w_billions=float(
+                weekly_tga[anchor] - weekly_tga[a4]
+            ),
+            reserves_change_4w_billions=float(
+                reserves[anchor] - reserves[a4]
+            ),
+            tga_change_13w_billions=float(
+                weekly_tga[anchor] - weekly_tga[a13]
+            ),
+            reserves_change_13w_billions=float(
+                reserves[anchor] - reserves[a13]
+            ),
+        )
+
+        cash_flow_result = cash_flow.to_dict()
 
     return {
         "assessment_date": as_of_date.isoformat(),
@@ -161,7 +178,7 @@ def calculate_pit_system_liquidity(
         "observations_used": len(dates),
         "legacy": summarize(legacy),
         "buffer": summarize(buffer),
-        "treasury_cash_flow": cash_flow.to_dict(),
+        "treasury_cash_flow": cash_flow_result,
         "on_rrp_source": "ALFRED RRPONTSYD",
         "research_only": True,
     }

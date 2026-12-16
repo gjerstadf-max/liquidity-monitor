@@ -224,7 +224,6 @@ def test_administered_rate_effective_date(db):
     [
         "reserve_balances",
         "tga",
-        "tga_weekly_average",
     ],
 )
 def test_missing_weekly_input_rejected(db, symbol):
@@ -297,3 +296,42 @@ def test_recent_rrp_matching_allowed(db):
     )
 
     assert result["buffer"]["current_billions"] == 3125
+
+
+@pytest.mark.parametrize("remove_all", [False, True])
+def test_missing_cash_flow_does_not_block_scores(
+    db, remove_all
+):
+    session, ids = db
+
+    baseline = calculate_pit_system_liquidity(
+        session, REPLAY
+    )
+
+    statement = delete(ObservationVintage).where(
+        ObservationVintage.indicator_id
+        == ids["tga_weekly_average"],
+        ObservationVintage.vintage_date
+        == VINTAGE,
+    )
+
+    if not remove_all:
+        statement = statement.where(
+            ObservationVintage.observation_date
+            == ANCHOR - timedelta(weeks=4)
+        )
+
+    session.execute(statement)
+    session.commit()
+
+    result = calculate_pit_system_liquidity(
+        session, REPLAY
+    )
+
+    assert result["legacy"] == baseline["legacy"]
+    assert result["buffer"] == baseline["buffer"]
+
+    cash = result["treasury_cash_flow"]
+
+    assert cash["available"] is False
+    assert cash["cash_flow_flag"] is None
