@@ -1,0 +1,153 @@
+outcome,condition,horizon_weeks,event_date,earliest_signal_date,maximum_lead_calendar_days,preceding_signal_assessments
+bank_watch,Baseline,2,2020-03-20,2020-03-06,14,2
+bank_watch,Baseline,2,2023-03-17,2023-03-03,14,2
+bank_watch,Baseline,4,2020-03-20,2020-02-21,28,4
+bank_watch,Baseline,4,2023-03-17,2023-02-17,28,4
+bank_watch,Baseline,8,2020-03-20,2020-01-24,56,8
+bank_watch,Baseline,8,2023-03-17,2023-01-20,56,8
+bank_watch,Deposit growth deceleration >=0.5pp,8,2023-03-17,2023-01-20,56,1
+bank_watch,Time deposit share up >=0.5pp,2,2023-03-17,2023-03-03,14,2
+bank_watch,Time deposit share up >=0.5pp,4,2023-03-17,2023-02-17,28,4
+bank_watch,Time deposit share up >=0.5pp,8,2023-03-17,2023-02-10,35,5
+bank_material,Baseline,2,2020-03-27,2020-03-13,14,2
+bank_material,Baseline,2,2023-03-17,2023-03-03,14,2
+bank_material,Baseline,4,2020-03-27,2020-02-28,28,4
+bank_material,Baseline,4,2023-03-17,2023-02-17,28,4
+bank_material,Baseline,8,2020-03-27,2020-01-31,56,8
+bank_material,Baseline,8,2023-03-17,2023-01-20,56,8
+bank_material,Deposit growth deceleration >=0.5pp,8,2023-03-17,2023-01-20,56,1
+bank_material,Time deposit share up >=0.5pp,2,2023-03-17,2023-03-03,14,2
+bank_material,Time deposit share up >=0.5pp,4,2023-03-17,2023-02-17,28,4
+bank_material,Time deposit share up >=0.5pp,8,2023-03-17,2023-02-10,35,5
+bank_acceleration,Baseline,2,2020-03-20,2020-03-06,14,2
+bank_acceleration,Baseline,2,2020-03-27,2020-03-13,14,1
+bank_acceleration,Baseline,2,2023-03-17,2023-03-03,14,2
+bank_acceleration,Baseline,2,2023-03-24,2023-03-10,14,1
+bank_acceleration,Baseline,4,2020-03-20,2020-02-21,28,4
+bank_acceleration,Baseline,4,2020-03-27,2020-02-28,28,3
+bank_acceleration,Baseline,4,2020-04-03,2020-03-06,28,2
+bank_acceleration,Baseline,4,2020-04-10,2020-03-13,28,1
+bank_acceleration,Baseline,4,2023-03-17,2023-02-17,28,4
+bank_acceleration,Baseline,4,2023-03-24,2023-02-24,28,3
+bank_acceleration,Baseline,4,2023-03-31,2023-03-03,28,2
+bank_acceleration,Baseline,4,2023-04-07,2023-03-10,28,1
+bank_acceleration,Baseline,8,2020-03-20,2020-01-24,56,8
+bank_acceleration,Baseline,8,2020-03-27,2020-01-31,56,7
+bank_acceleration,Baseline,8,2020-04-03,2020-02-07,56,6
+bank_acceleration,Baseline,8,2020-04-10,2020-02-14,56,5
+bank_acceleration,Baseline,8,2020-04-17,2020-02-21,56,4
+bank_acceleration,Baseline,8,2020-04-24,2020-02-28,56,3
+bank_acceleration,Baseline,8,2020-05-01,2020-03-06,56,2
+bank_acceleration,Baseline,8,2020-05-08,2020-03-13,56,1
+bank_acceleration,Baseline,8,2023-03-17,2023-01-20,56,8
+bank_acceleration,Baseline,8,2023-03-24,2023-01-27,56,7
+bank_acceleration,Baseline,8,2023-03-31,2023-02-03,56,6
+bank_acceleration,Baseline,8,2023-04-07,2023-02-10,56,5
+bank_acceleration,Baseline,8,2023-04-14,2023-02-17,56,4
+bank_acceleration,Baseline,8,2023-04-21,2023-02-24,56,3
+bank_acceleration,Baseline,8,2023-04-28,2023-03-03,56,2
+bank_acceleration,Deposit growth deceleration >=0.5pp,8,2023-03-17,2023-01-20,56,1
+bank_acceleration,Time deposit share up >=0.5pp,2,2023-03-17,2023-03-03,14,2
+bank_acceleration,Time deposit share up >=0.5pp,2,2023-03-24,2023-03-10,14,1
+bank_acceleration,Time deposit share up >=0.5pp,4,2023-03-17,2023-02-17,28,4
+bank_acceleration,Time deposit share up >=0.5pp,4,2023-03-24,2023-02-24,28,3
+bank_acceleration,Time deposit share up >=0.5pp,4,2023-03-31,2023-03-03,28,2
+bank_acceleration,Time deposit share up >=0.5pp,4,2023-04-07,2023-03-10,28,1
+bank_acceleration,Time deposit share up >=0.5pp,8,2023-03-17,2023-02-10,35,5
+bank_acceleration,Time deposit share up >=0.5pp,8,2023-03-24,2023-02-10,42,5
+bank_acceleration,Time deposit share up >=0.5pp,8,2023-03-31,2023-02-10,49,5
+bank_acceleration,Time deposit share up >=0.5pp,8,2023-04-07,2023-02-10,56,5
+bank_acceleration,Time deposit share up >=0.5pp,8,2023-04-14,2023-02-17,56,4
+bank_acceleration,Time deposit share up >=0.5pp,8,2023-04-21,2023-02-24,56,3
+bank_acceleration,Time deposit share up >=0.5pp,8,2023-04-28,2023-03-03,56,2
+overnight_funding,Baseline,2,2019-02-01,2019-01-25,7,1
+overnight_funding,Baseline,2,2019-04-16,2019-04-12,4,1
+overnight_funding,Baseline,2,2019-07-03,2019-06-21,12,2
+overnight_funding,Baseline,2,2019-09-05,2019-08-23,13,2
+overnight_funding,Baseline,2,2019-10-16,2019-10-11,5,1
+overnight_funding,Baseline,2,2019-12-02,2019-11-22,10,2
+overnight_funding,Baseline,2,2020-03-12,2020-02-28,13,1
+overnight_funding,Baseline,2,2023-12-28,2023-12-15,13,2
+overnight_funding,Baseline,2,2024-01-03,2023-12-22,12,1
+overnight_funding,Baseline,2,2024-10-01,2024-09-20,11,2
+overnight_funding,Baseline,2,2024-12-03,2024-11-22,11,2
+overnight_funding,Baseline,2,2025-04-01,2025-03-21,11,2
+overnight_funding,Baseline,2,2025-04-09,2025-03-28,12,1
+overnight_funding,Baseline,2,2025-05-01,2025-04-18,13,2
+overnight_funding,Baseline,2,2025-06-27,2025-06-20,7,1
+overnight_funding,Baseline,2,2025-09-03,2025-08-22,12,2
+overnight_funding,Baseline,2,2025-12-29,2025-12-26,3,1
+overnight_funding,Baseline,2,2026-02-18,2026-02-06,12,2
+overnight_funding,Baseline,2,2026-03-03,2026-02-27,4,1
+overnight_funding,Baseline,4,2019-02-01,2019-01-25,7,1
+overnight_funding,Baseline,4,2019-04-16,2019-03-29,18,2
+overnight_funding,Baseline,4,2019-05-01,2019-04-12,19,1
+overnight_funding,Baseline,4,2019-07-03,2019-06-14,19,3
+overnight_funding,Baseline,4,2019-07-16,2019-06-21,25,2
+overnight_funding,Baseline,4,2019-09-05,2019-08-09,27,4
+overnight_funding,Baseline,4,2019-09-13,2019-08-23,21,2
+overnight_funding,Baseline,4,2019-09-25,2019-08-30,26,1
+overnight_funding,Baseline,4,2019-10-16,2019-10-11,5,1
+overnight_funding,Baseline,4,2019-12-02,2019-11-08,24,4
+overnight_funding,Baseline,4,2020-03-12,2020-02-14,27,3
+overnight_funding,Baseline,4,2023-12-28,2023-12-01,27,3
+overnight_funding,Baseline,4,2024-01-03,2023-12-15,19,2
+overnight_funding,Baseline,4,2024-10-01,2024-09-06,25,4
+overnight_funding,Baseline,4,2024-12-03,2024-11-08,25,4
+overnight_funding,Baseline,4,2024-12-26,2024-11-29,27,1
+overnight_funding,Baseline,4,2025-04-01,2025-03-14,18,3
+overnight_funding,Baseline,4,2025-04-09,2025-03-14,26,3
+overnight_funding,Baseline,4,2025-05-01,2025-04-18,13,2
+overnight_funding,Baseline,4,2025-06-27,2025-06-06,21,3
+overnight_funding,Baseline,4,2025-09-03,2025-08-08,26,4
+overnight_funding,Baseline,4,2025-09-19,2025-08-29,21,1
+overnight_funding,Baseline,4,2025-12-29,2025-12-26,3,1
+overnight_funding,Baseline,4,2026-02-18,2026-01-23,26,4
+overnight_funding,Baseline,4,2026-03-03,2026-02-06,25,3
+overnight_funding,Baseline,8,2019-02-01,2019-01-25,7,1
+overnight_funding,Baseline,8,2019-04-16,2019-02-22,53,5
+overnight_funding,Baseline,8,2019-05-01,2019-03-08,54,4
+overnight_funding,Baseline,8,2019-07-03,2019-05-10,54,6
+overnight_funding,Baseline,8,2019-07-16,2019-05-24,53,5
+overnight_funding,Baseline,8,2019-09-05,2019-07-26,41,5
+overnight_funding,Baseline,8,2019-09-13,2019-07-26,49,5
+overnight_funding,Baseline,8,2019-09-25,2019-08-09,47,4
+overnight_funding,Baseline,8,2019-10-16,2019-08-23,54,3
+overnight_funding,Baseline,8,2019-12-02,2019-10-11,52,6
+overnight_funding,Baseline,8,2020-03-12,2020-01-17,55,7
+overnight_funding,Baseline,8,2023-12-28,2023-11-03,55,6
+overnight_funding,Baseline,8,2024-01-03,2023-11-10,54,5
+overnight_funding,Baseline,8,2024-10-01,2024-08-09,53,8
+overnight_funding,Baseline,8,2024-12-03,2024-10-11,53,7
+overnight_funding,Baseline,8,2024-12-26,2024-11-08,48,4
+overnight_funding,Baseline,8,2025-01-02,2024-11-08,55,4
+overnight_funding,Baseline,8,2025-04-01,2025-02-07,53,7
+overnight_funding,Baseline,8,2025-04-09,2025-02-14,54,6
+overnight_funding,Baseline,8,2025-05-01,2025-03-14,48,5
+overnight_funding,Baseline,8,2025-06-27,2025-05-09,49,7
+overnight_funding,Baseline,8,2025-09-03,2025-07-11,54,7
+overnight_funding,Baseline,8,2025-09-19,2025-08-08,42,4
+overnight_funding,Baseline,8,2025-09-26,2025-08-08,49,4
+overnight_funding,Baseline,8,2025-10-01,2025-08-08,54,4
+overnight_funding,Baseline,8,2025-10-15,2025-08-22,54,2
+overnight_funding,Baseline,8,2025-10-22,2025-08-29,54,1
+overnight_funding,Baseline,8,2025-12-29,2025-12-26,3,1
+overnight_funding,Baseline,8,2026-02-18,2025-12-26,54,6
+overnight_funding,Baseline,8,2026-03-03,2026-01-16,46,6
+overnight_funding,Baseline,8,2026-10-28,2026-09-04,54,3
+overnight_funding,Deposit growth deceleration >=0.5pp,2,2025-05-01,2025-04-25,6,1
+overnight_funding,Deposit growth deceleration >=0.5pp,4,2019-07-03,2019-06-14,19,1
+overnight_funding,Deposit growth deceleration >=0.5pp,4,2024-12-03,2024-11-15,18,1
+overnight_funding,Deposit growth deceleration >=0.5pp,4,2025-05-01,2025-04-25,6,1
+overnight_funding,Deposit growth deceleration >=0.5pp,8,2019-07-03,2019-06-14,19,1
+overnight_funding,Deposit growth deceleration >=0.5pp,8,2019-07-16,2019-06-14,32,1
+overnight_funding,Deposit growth deceleration >=0.5pp,8,2024-12-03,2024-11-15,18,1
+overnight_funding,Deposit growth deceleration >=0.5pp,8,2024-12-26,2024-11-15,41,1
+overnight_funding,Deposit growth deceleration >=0.5pp,8,2025-01-02,2024-11-15,48,1
+overnight_funding,Deposit growth deceleration >=0.5pp,8,2025-04-01,2025-02-21,39,1
+overnight_funding,Deposit growth deceleration >=0.5pp,8,2025-04-09,2025-02-21,47,1
+overnight_funding,Deposit growth deceleration >=0.5pp,8,2025-05-01,2025-04-25,6,1
+overnight_funding,Primary credit >=0.05% but below Watch,2,2025-12-29,2025-12-26,3,1
+overnight_funding,Primary credit >=0.05% but below Watch,4,2025-12-29,2025-12-26,3,1
+overnight_funding,Primary credit >=0.05% but below Watch,8,2025-12-29,2025-12-26,3,1
+overnight_funding,Primary credit >=0.05% but below Watch,8,2026-02-18,2025-12-26,54,1

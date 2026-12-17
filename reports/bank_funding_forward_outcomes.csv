@@ -1,0 +1,193 @@
+outcome,condition,horizon_weeks,assessments,positive_assessments,event_rate_pct,distinct_event_dates,research_only,out_of_sample_validated
+bank_watch,Baseline,2,377,4,1.0610079575596818,2,True,False
+bank_watch,Baseline,4,377,8,2.1220159151193636,2,True,False
+bank_watch,Baseline,8,377,16,4.244031830238727,2,True,False
+bank_watch,Small deposits down >=0.5%,2,5,0,0.0,0,True,False
+bank_watch,Small deposits down >=0.5%,4,5,0,0.0,0,True,False
+bank_watch,Small deposits down >=0.5%,8,5,0,0.0,0,True,False
+bank_watch,Small deposits down >=1%,2,0,0,,0,True,False
+bank_watch,Small deposits down >=1%,4,0,0,,0,True,False
+bank_watch,Small deposits down >=1%,8,0,0,,0,True,False
+bank_watch,Small deposits down >=2%,2,0,0,,0,True,False
+bank_watch,Small deposits down >=2%,4,0,0,,0,True,False
+bank_watch,Small deposits down >=2%,8,0,0,,0,True,False
+bank_watch,Relative deterioration >=1pp,2,5,0,0.0,0,True,False
+bank_watch,Relative deterioration >=1pp,4,5,0,0.0,0,True,False
+bank_watch,Relative deterioration >=1pp,8,5,0,0.0,0,True,False
+bank_watch,Relative deterioration >=1.5pp,2,0,0,,0,True,False
+bank_watch,Relative deterioration >=1.5pp,4,0,0,,0,True,False
+bank_watch,Relative deterioration >=1.5pp,8,0,0,,0,True,False
+bank_watch,Persistent small deposit decline,2,0,0,,0,True,False
+bank_watch,Persistent small deposit decline,4,0,0,,0,True,False
+bank_watch,Persistent small deposit decline,8,0,0,,0,True,False
+bank_watch,Deposit growth deceleration >=0.5pp,2,26,0,0.0,0,True,False
+bank_watch,Deposit growth deceleration >=0.5pp,4,26,0,0.0,0,True,False
+bank_watch,Deposit growth deceleration >=0.5pp,8,26,1,3.8461538461538463,1,True,False
+bank_watch,Small deposits down >=1% over 13w,2,12,0,0.0,0,True,False
+bank_watch,Small deposits down >=1% over 13w,4,12,0,0.0,0,True,False
+bank_watch,Small deposits down >=1% over 13w,8,12,0,0.0,0,True,False
+bank_watch,Time deposit share up >=0.5pp,2,13,2,15.384615384615385,1,True,False
+bank_watch,Time deposit share up >=0.5pp,4,13,4,30.76923076923077,1,True,False
+bank_watch,Time deposit share up >=0.5pp,8,13,5,38.46153846153846,1,True,False
+bank_watch,Small deposits down + time share rising,2,0,0,,0,True,False
+bank_watch,Small deposits down + time share rising,4,0,0,,0,True,False
+bank_watch,Small deposits down + time share rising,8,0,0,,0,True,False
+bank_watch,Small deposits down + relative weakness,2,0,0,,0,True,False
+bank_watch,Small deposits down + relative weakness,4,0,0,,0,True,False
+bank_watch,Small deposits down + relative weakness,8,0,0,,0,True,False
+bank_watch,Existing severe deposit flight,2,0,0,,0,True,False
+bank_watch,Existing severe deposit flight,4,0,0,,0,True,False
+bank_watch,Existing severe deposit flight,8,0,0,,0,True,False
+bank_watch,Deposit-only score >=5,2,1,0,0.0,0,True,False
+bank_watch,Deposit-only score >=5,4,1,0,0.0,0,True,False
+bank_watch,Deposit-only score >=5,8,1,0,0.0,0,True,False
+bank_watch,Deposit-only score >=10,2,0,0,,0,True,False
+bank_watch,Deposit-only score >=10,4,0,0,,0,True,False
+bank_watch,Deposit-only score >=10,8,0,0,,0,True,False
+bank_watch,Primary credit >=0.05% but below Watch,2,9,0,0.0,0,True,False
+bank_watch,Primary credit >=0.05% but below Watch,4,9,0,0.0,0,True,False
+bank_watch,Primary credit >=0.05% but below Watch,8,9,0,0.0,0,True,False
+bank_material,Baseline,2,383,4,1.0443864229765014,2,True,False
+bank_material,Baseline,4,383,8,2.088772845953003,2,True,False
+bank_material,Baseline,8,383,16,4.177545691906006,2,True,False
+bank_material,Small deposits down >=0.5%,2,5,0,0.0,0,True,False
+bank_material,Small deposits down >=0.5%,4,5,0,0.0,0,True,False
+bank_material,Small deposits down >=0.5%,8,5,0,0.0,0,True,False
+bank_material,Small deposits down >=1%,2,0,0,,0,True,False
+bank_material,Small deposits down >=1%,4,0,0,,0,True,False
+bank_material,Small deposits down >=1%,8,0,0,,0,True,False
+bank_material,Small deposits down >=2%,2,0,0,,0,True,False
+bank_material,Small deposits down >=2%,4,0,0,,0,True,False
+bank_material,Small deposits down >=2%,8,0,0,,0,True,False
+bank_material,Relative deterioration >=1pp,2,5,0,0.0,0,True,False
+bank_material,Relative deterioration >=1pp,4,5,0,0.0,0,True,False
+bank_material,Relative deterioration >=1pp,8,5,0,0.0,0,True,False
+bank_material,Relative deterioration >=1.5pp,2,0,0,,0,True,False
+bank_material,Relative deterioration >=1.5pp,4,0,0,,0,True,False
+bank_material,Relative deterioration >=1.5pp,8,0,0,,0,True,False
+bank_material,Persistent small deposit decline,2,0,0,,0,True,False
+bank_material,Persistent small deposit decline,4,0,0,,0,True,False
+bank_material,Persistent small deposit decline,8,0,0,,0,True,False
+bank_material,Deposit growth deceleration >=0.5pp,2,28,0,0.0,0,True,False
+bank_material,Deposit growth deceleration >=0.5pp,4,28,0,0.0,0,True,False
+bank_material,Deposit growth deceleration >=0.5pp,8,28,1,3.5714285714285716,1,True,False
+bank_material,Small deposits down >=1% over 13w,2,12,0,0.0,0,True,False
+bank_material,Small deposits down >=1% over 13w,4,12,0,0.0,0,True,False
+bank_material,Small deposits down >=1% over 13w,8,12,0,0.0,0,True,False
+bank_material,Time deposit share up >=0.5pp,2,13,2,15.384615384615385,1,True,False
+bank_material,Time deposit share up >=0.5pp,4,13,4,30.76923076923077,1,True,False
+bank_material,Time deposit share up >=0.5pp,8,13,5,38.46153846153846,1,True,False
+bank_material,Small deposits down + time share rising,2,0,0,,0,True,False
+bank_material,Small deposits down + time share rising,4,0,0,,0,True,False
+bank_material,Small deposits down + time share rising,8,0,0,,0,True,False
+bank_material,Small deposits down + relative weakness,2,0,0,,0,True,False
+bank_material,Small deposits down + relative weakness,4,0,0,,0,True,False
+bank_material,Small deposits down + relative weakness,8,0,0,,0,True,False
+bank_material,Existing severe deposit flight,2,0,0,,0,True,False
+bank_material,Existing severe deposit flight,4,0,0,,0,True,False
+bank_material,Existing severe deposit flight,8,0,0,,0,True,False
+bank_material,Deposit-only score >=5,2,1,0,0.0,0,True,False
+bank_material,Deposit-only score >=5,4,1,0,0.0,0,True,False
+bank_material,Deposit-only score >=5,8,1,0,0.0,0,True,False
+bank_material,Deposit-only score >=10,2,0,0,,0,True,False
+bank_material,Deposit-only score >=10,4,0,0,,0,True,False
+bank_material,Deposit-only score >=10,8,0,0,,0,True,False
+bank_material,Primary credit >=0.05% but below Watch,2,10,0,0.0,0,True,False
+bank_material,Primary credit >=0.05% but below Watch,4,10,0,0.0,0,True,False
+bank_material,Primary credit >=0.05% but below Watch,8,10,0,0.0,0,True,False
+bank_acceleration,Baseline,2,377,4,1.0610079575596818,4,True,False
+bank_acceleration,Baseline,4,377,8,2.1220159151193636,8,True,False
+bank_acceleration,Baseline,8,377,16,4.244031830238727,15,True,False
+bank_acceleration,Small deposits down >=0.5%,2,5,0,0.0,0,True,False
+bank_acceleration,Small deposits down >=0.5%,4,5,0,0.0,0,True,False
+bank_acceleration,Small deposits down >=0.5%,8,5,0,0.0,0,True,False
+bank_acceleration,Small deposits down >=1%,2,0,0,,0,True,False
+bank_acceleration,Small deposits down >=1%,4,0,0,,0,True,False
+bank_acceleration,Small deposits down >=1%,8,0,0,,0,True,False
+bank_acceleration,Small deposits down >=2%,2,0,0,,0,True,False
+bank_acceleration,Small deposits down >=2%,4,0,0,,0,True,False
+bank_acceleration,Small deposits down >=2%,8,0,0,,0,True,False
+bank_acceleration,Relative deterioration >=1pp,2,5,0,0.0,0,True,False
+bank_acceleration,Relative deterioration >=1pp,4,5,0,0.0,0,True,False
+bank_acceleration,Relative deterioration >=1pp,8,5,0,0.0,0,True,False
+bank_acceleration,Relative deterioration >=1.5pp,2,0,0,,0,True,False
+bank_acceleration,Relative deterioration >=1.5pp,4,0,0,,0,True,False
+bank_acceleration,Relative deterioration >=1.5pp,8,0,0,,0,True,False
+bank_acceleration,Persistent small deposit decline,2,0,0,,0,True,False
+bank_acceleration,Persistent small deposit decline,4,0,0,,0,True,False
+bank_acceleration,Persistent small deposit decline,8,0,0,,0,True,False
+bank_acceleration,Deposit growth deceleration >=0.5pp,2,26,0,0.0,0,True,False
+bank_acceleration,Deposit growth deceleration >=0.5pp,4,26,0,0.0,0,True,False
+bank_acceleration,Deposit growth deceleration >=0.5pp,8,26,1,3.8461538461538463,1,True,False
+bank_acceleration,Small deposits down >=1% over 13w,2,12,0,0.0,0,True,False
+bank_acceleration,Small deposits down >=1% over 13w,4,12,0,0.0,0,True,False
+bank_acceleration,Small deposits down >=1% over 13w,8,12,0,0.0,0,True,False
+bank_acceleration,Time deposit share up >=0.5pp,2,13,2,15.384615384615385,2,True,False
+bank_acceleration,Time deposit share up >=0.5pp,4,13,4,30.76923076923077,4,True,False
+bank_acceleration,Time deposit share up >=0.5pp,8,13,5,38.46153846153846,7,True,False
+bank_acceleration,Small deposits down + time share rising,2,0,0,,0,True,False
+bank_acceleration,Small deposits down + time share rising,4,0,0,,0,True,False
+bank_acceleration,Small deposits down + time share rising,8,0,0,,0,True,False
+bank_acceleration,Small deposits down + relative weakness,2,0,0,,0,True,False
+bank_acceleration,Small deposits down + relative weakness,4,0,0,,0,True,False
+bank_acceleration,Small deposits down + relative weakness,8,0,0,,0,True,False
+bank_acceleration,Existing severe deposit flight,2,0,0,,0,True,False
+bank_acceleration,Existing severe deposit flight,4,0,0,,0,True,False
+bank_acceleration,Existing severe deposit flight,8,0,0,,0,True,False
+bank_acceleration,Deposit-only score >=5,2,1,0,0.0,0,True,False
+bank_acceleration,Deposit-only score >=5,4,1,0,0.0,0,True,False
+bank_acceleration,Deposit-only score >=5,8,1,0,0.0,0,True,False
+bank_acceleration,Deposit-only score >=10,2,0,0,,0,True,False
+bank_acceleration,Deposit-only score >=10,4,0,0,,0,True,False
+bank_acceleration,Deposit-only score >=10,8,0,0,,0,True,False
+bank_acceleration,Primary credit >=0.05% but below Watch,2,9,0,0.0,0,True,False
+bank_acceleration,Primary credit >=0.05% but below Watch,4,9,0,0.0,0,True,False
+bank_acceleration,Primary credit >=0.05% but below Watch,8,9,0,0.0,0,True,False
+overnight_funding,Baseline,2,329,27,8.206686930091186,19,True,False
+overnight_funding,Baseline,4,329,47,14.285714285714286,25,True,False
+overnight_funding,Baseline,8,329,84,25.53191489361702,31,True,False
+overnight_funding,Small deposits down >=0.5%,2,9,0,0.0,0,True,False
+overnight_funding,Small deposits down >=0.5%,4,9,0,0.0,0,True,False
+overnight_funding,Small deposits down >=0.5%,8,9,0,0.0,0,True,False
+overnight_funding,Small deposits down >=1%,2,4,0,0.0,0,True,False
+overnight_funding,Small deposits down >=1%,4,4,0,0.0,0,True,False
+overnight_funding,Small deposits down >=1%,8,4,0,0.0,0,True,False
+overnight_funding,Small deposits down >=2%,2,4,0,0.0,0,True,False
+overnight_funding,Small deposits down >=2%,4,4,0,0.0,0,True,False
+overnight_funding,Small deposits down >=2%,8,4,0,0.0,0,True,False
+overnight_funding,Relative deterioration >=1pp,2,14,0,0.0,0,True,False
+overnight_funding,Relative deterioration >=1pp,4,14,0,0.0,0,True,False
+overnight_funding,Relative deterioration >=1pp,8,14,0,0.0,0,True,False
+overnight_funding,Relative deterioration >=1.5pp,2,9,0,0.0,0,True,False
+overnight_funding,Relative deterioration >=1.5pp,4,9,0,0.0,0,True,False
+overnight_funding,Relative deterioration >=1.5pp,8,9,0,0.0,0,True,False
+overnight_funding,Persistent small deposit decline,2,3,0,0.0,0,True,False
+overnight_funding,Persistent small deposit decline,4,3,0,0.0,0,True,False
+overnight_funding,Persistent small deposit decline,8,3,0,0.0,0,True,False
+overnight_funding,Deposit growth deceleration >=0.5pp,2,29,1,3.4482758620689653,1,True,False
+overnight_funding,Deposit growth deceleration >=0.5pp,4,29,3,10.344827586206897,3,True,False
+overnight_funding,Deposit growth deceleration >=0.5pp,8,29,4,13.793103448275861,8,True,False
+overnight_funding,Small deposits down >=1% over 13w,2,18,0,0.0,0,True,False
+overnight_funding,Small deposits down >=1% over 13w,4,18,0,0.0,0,True,False
+overnight_funding,Small deposits down >=1% over 13w,8,18,0,0.0,0,True,False
+overnight_funding,Time deposit share up >=0.5pp,2,20,0,0.0,0,True,False
+overnight_funding,Time deposit share up >=0.5pp,4,20,0,0.0,0,True,False
+overnight_funding,Time deposit share up >=0.5pp,8,20,0,0.0,0,True,False
+overnight_funding,Small deposits down + time share rising,2,4,0,0.0,0,True,False
+overnight_funding,Small deposits down + time share rising,4,4,0,0.0,0,True,False
+overnight_funding,Small deposits down + time share rising,8,4,0,0.0,0,True,False
+overnight_funding,Small deposits down + relative weakness,2,4,0,0.0,0,True,False
+overnight_funding,Small deposits down + relative weakness,4,4,0,0.0,0,True,False
+overnight_funding,Small deposits down + relative weakness,8,4,0,0.0,0,True,False
+overnight_funding,Existing severe deposit flight,2,4,0,0.0,0,True,False
+overnight_funding,Existing severe deposit flight,4,4,0,0.0,0,True,False
+overnight_funding,Existing severe deposit flight,8,4,0,0.0,0,True,False
+overnight_funding,Deposit-only score >=5,2,9,0,0.0,0,True,False
+overnight_funding,Deposit-only score >=5,4,9,0,0.0,0,True,False
+overnight_funding,Deposit-only score >=5,8,9,0,0.0,0,True,False
+overnight_funding,Deposit-only score >=10,2,4,0,0.0,0,True,False
+overnight_funding,Deposit-only score >=10,4,4,0,0.0,0,True,False
+overnight_funding,Deposit-only score >=10,8,4,0,0.0,0,True,False
+overnight_funding,Primary credit >=0.05% but below Watch,2,8,1,12.5,1,True,False
+overnight_funding,Primary credit >=0.05% but below Watch,4,8,1,12.5,1,True,False
+overnight_funding,Primary credit >=0.05% but below Watch,8,8,1,12.5,2,True,False
