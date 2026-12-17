@@ -1,0 +1,83 @@
+{
+  "factor": "Treasury Market Activity",
+  "created_at": "2026-12-17T17:32:39.235742+00:00",
+  "base_revision": "b887144303f0aa55acf53109dbfb53180c9384bd",
+  "factor_weight": 0.1,
+  "scoring_methodology_changed": false,
+  "preferred_research_model": "C",
+  "monthly_baseline_matches": 95,
+  "daily_assessments": 1969,
+  "historical_auction_matches": 2901,
+  "historical_core_field_matches": 20307,
+  "core_field_discrepancies": 0,
+  "bidder_reconciliations": 2908,
+  "bidder_reconciliation_failures": 0,
+  "treasurydirect_missing_records": 38,
+  "fiscaldata_v2_recovered_records": 38,
+  "additional_historical_auction": {
+    "cusip": "912797UM7",
+    "auction_date": "2026-10-22",
+    "issue_date": "2026-10-26",
+    "offering_billions": 25,
+    "cash_management_bill": true
+  },
+  "daily_models": {
+    "A": {
+      "mean": 13.4493918041549,
+      "std": 14.304657184115266,
+      "maximum": 86.63938209809119,
+      "scores_ge_50": 66
+    },
+    "B": {
+      "mean": 13.301108620302758,
+      "std": 14.060054407217098,
+      "maximum": 82.4050288300495,
+      "scores_ge_50": 64
+    },
+    "C": {
+      "mean": 13.308172092262895,
+      "std": 14.063845497038194,
+      "maximum": 82.4050288300495,
+      "scores_ge_50": 64
+    }
+  },
+  "elevated_episodes": 12,
+  "eligible_episode_onsets": 10,
+  "episode_events_5": 1,
+  "episode_events_10": 2,
+  "episode_events_20": 3,
+  "auction_vintage_verified": false,
+  "announcement_vintage_verified": false,
+  "actual_publication_timestamps_verified": false,
+  "early_warning_effectiveness_established": false,
+  "out_of_sample_validation_completed": false,
+  "production_model_changed": false,
+  "production_source_migrated": false,
+  "research_only": true,
+  "pending_operational_improvements": [
+    "Integrate FiscalData V2 into production refresh",
+    "Capture auction revisions and source provenance",
+    "Validate expected auction coverage",
+    "Separate pricing diagnostic availability",
+    "Splice IOER and IORB by effective date",
+    "Validate day-based regular bill term classifications",
+    "Reconcile total accepted amount definitions",
+    "Validate maturity estimates and net financing"
+  ],
+  "evidence_checksums": {
+    "data/treasury_auction_evidence_20261217T164444Z.json": "d561188a447d16c2a29f7435cf4d413e65642ad6f741d74559273aaa7cb68c16",
+    "data/treasury_source_transition_20261217T164936Z.json": "c50903a751216e745af2d91ca032a6f0999fb0a883362893fb59a24af965620b",
+    "data/treasury_fiscaldata_v2_full_20261217T165949Z.json": "8367d3785935fc08846bc1f6bd50c7f77826ba35d29974ea9194e6cfbcf9f535",
+    "data/treasury_v2_shadow_20261217T170430Z.json": "5c93ab2aa8061088ce35ac15dea207d38384d2537b9976e9a23a1b4bd64debe6"
+  },
+  "report_checksums": {
+    "reports/treasury_auction_source_audit.csv": "a2e452f44844d63430fb26e3f17ed43fd0cf884b67040444da62afd8c56f31b1",
+    "reports/treasury_fiscaldata_v2_audit.csv": "b0e18e61fd2efd44a3fe42e1207e71aa2f91fc02b3c2d8ef1357d511d69aca02",
+    "reports/treasury_fiscaldata_v2_full_audit.csv": "dd41199216d4b05b3ac6173e69c1e8734a2ab993cf06986622cbb65a8c42bc53",
+    "reports/treasury_market_activity_monthly_research.csv": "505bcb1aff0faf7eb918368eb8773467b676a2a87ba037969665f32f0ded18ea",
+    "reports/treasury_market_activity_daily_research.csv": "bc89bd129e7de88b2b3af5cda14639d6ee74f572d7b464865e4bf14a597a972f",
+    "reports/treasury_activity_cross_factor_research.csv": "f30941563b2c61ea796d84891842ee6ea788430636313699e8fb7544f4705f05",
+    "reports/treasury_activity_episodes.csv": "1135f69f3628a72366c8af03a554aed367de52bd65ca33688ef9f3d9d9a009a7",
+    "reports/treasury_activity_forward_outcomes.csv": "a75ce997d224e7ced5be770cd44351e5ee102c0e90edcbb48d004536c275f17a"
+  }
+}
