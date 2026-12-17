@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-12-17T15:42:36.745777+00:00",
+  "factor": "Repo Market Pressure",
+  "factor_weight": 0.15,
+  "scoring_revision": "1e241efbe756269f0bcf090b3763a5cfdd25907f",
+  "monthly_assessments": 95,
+  "daily_assessments": 1969,
+  "daily_repo_available": 1967,
+  "vintage_comparisons": {
+    "before_archive_start": 188,
+    "exact_match": 952,
+    "archive_unconfirmed": 190
+  },
+  "vintage_coverage": 0.7157894736842105,
+  "source_missing_percentile_dates": [
+    "2019-05-31",
+    "2021-08-05"
+  ],
+  "recoverable_supporting_observations": 6785,
+  "preferred_research_cutoff": "09:15 America/New_York",
+  "information_quality": "publication_adjusted",
+  "partial_vintage_verification": true,
+  "intraday_vintage_verified": false,
+  "alternative_models_promoted": false,
+  "research_only": true,
+  "production_changed": false,
+  "report_checksums": {
+    "reports/repo_publication_adjusted_monthly.csv": "dccdb99295e3c616b12855fcfbede882ff2d556d2732955cb12ef3cffe010e4b",
+    "reports/repo_vintage_audit.csv": "ca8b35ca012a745138a11ae90ab9e11be1257b5e2838f839593c44e4531629c5",
+    "reports/funding_repo_daily_research.csv": "833a39cb64f2b8fa0fdfcfd0e6a1cb72febba768ea907e925c256df90cca59b4"
+  },
+  "evidence_checksums": {
+    "data/repo_reference_evidence_20261216.json": "9a2c52b475d70f7862bff29228d619045629c234d67de71e60c9e316a60f28a5",
+    "data/repo_vintage_evidence_20261216.db": "9330d20726aa7c8d2d7809b58404eacab354dc1c7fba1c92838f8809696a661c",
+    "data/funding_vintage_evidence_20261216.db": "33a9f7754db2386f4be9da8aa1fc028eb8ce74ab8a506ce557d429cf38cf0759"
+  }
+}
