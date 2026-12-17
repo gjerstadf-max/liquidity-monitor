@@ -1,0 +1,427 @@
+sample,outcome,condition,horizon_weeks,assessments,positive_assessments,event_rate_pct,distinct_event_dates,research_only,out_of_sample_validated
+swap_full,swap_watch,Baseline,2,346,6,1.7341040462427746,3,True,False
+swap_full,swap_watch,Baseline,4,346,11,3.179190751445087,3,True,False
+swap_full,swap_watch,Baseline,8,346,23,6.6473988439306355,3,True,False
+swap_full,swap_watch,Swap balance >=1B below Watch,2,26,4,15.384615384615385,2,True,False
+swap_full,swap_watch,Swap balance >=1B below Watch,4,26,5,19.23076923076923,2,True,False
+swap_full,swap_watch,Swap balance >=1B below Watch,8,26,9,34.61538461538461,2,True,False
+swap_full,swap_watch,Swap balance >=5B below Watch,2,12,3,25.0,2,True,False
+swap_full,swap_watch,Swap balance >=5B below Watch,4,12,4,33.333333333333336,2,True,False
+swap_full,swap_watch,Swap balance >=5B below Watch,8,12,8,66.66666666666667,2,True,False
+swap_full,swap_watch,Swap increase 1w >=1B,2,9,3,33.333333333333336,2,True,False
+swap_full,swap_watch,Swap increase 1w >=1B,4,9,3,33.333333333333336,2,True,False
+swap_full,swap_watch,Swap increase 1w >=1B,8,9,3,33.333333333333336,2,True,False
+swap_full,swap_watch,Swap increase 1w >=5B,2,0,0,,0,True,False
+swap_full,swap_watch,Swap increase 1w >=5B,4,0,0,,0,True,False
+swap_full,swap_watch,Swap increase 1w >=5B,8,0,0,,0,True,False
+swap_full,swap_watch,Swap increase 4w >=2B,2,7,2,28.571428571428573,1,True,False
+swap_full,swap_watch,Swap increase 4w >=2B,4,7,2,28.571428571428573,1,True,False
+swap_full,swap_watch,Swap increase 4w >=2B,8,7,2,28.571428571428573,1,True,False
+swap_full,swap_watch,Swap increase 4w >=5B,2,1,1,100.0,1,True,False
+swap_full,swap_watch,Swap increase 4w >=5B,4,1,1,100.0,1,True,False
+swap_full,swap_watch,Swap increase 4w >=5B,8,1,1,100.0,1,True,False
+swap_full,swap_watch,Rising swaps below Watch,2,9,3,33.333333333333336,2,True,False
+swap_full,swap_watch,Rising swaps below Watch,4,9,3,33.333333333333336,2,True,False
+swap_full,swap_watch,Rising swaps below Watch,8,9,3,33.333333333333336,2,True,False
+swap_full,swap_watch,Persistent swap increases,2,52,4,7.6923076923076925,3,True,False
+swap_full,swap_watch,Persistent swap increases,4,52,4,7.6923076923076925,3,True,False
+swap_full,swap_watch,Persistent swap increases,8,52,9,17.307692307692307,3,True,False
+swap_full,swap_watch,Swap Watch or higher,2,0,0,,0,True,False
+swap_full,swap_watch,Swap Watch or higher,4,0,0,,0,True,False
+swap_full,swap_watch,Swap Watch or higher,8,0,0,,0,True,False
+swap_full,swap_watch,Global score >=50,2,0,0,,0,True,False
+swap_full,swap_watch,Global score >=50,4,0,0,,0,True,False
+swap_full,swap_watch,Global score >=50,8,0,0,,0,True,False
+swap_full,swap_watch,Bank Funding score >=50,2,7,0,0.0,0,True,False
+swap_full,swap_watch,Bank Funding score >=50,4,7,0,0.0,0,True,False
+swap_full,swap_watch,Bank Funding score >=50,8,7,0,0.0,0,True,False
+swap_full,swap_watch,Global and Bank scores >=50,2,0,0,,0,True,False
+swap_full,swap_watch,Global and Bank scores >=50,4,0,0,,0,True,False
+swap_full,swap_watch,Global and Bank scores >=50,8,0,0,,0,True,False
+swap_full,swap_material,Baseline,2,357,2,0.5602240896358543,1,True,False
+swap_full,swap_material,Baseline,4,357,4,1.1204481792717087,1,True,False
+swap_full,swap_material,Baseline,8,357,8,2.2408963585434174,1,True,False
+swap_full,swap_material,Swap balance >=1B below Watch,2,28,0,0.0,0,True,False
+swap_full,swap_material,Swap balance >=1B below Watch,4,28,0,0.0,0,True,False
+swap_full,swap_material,Swap balance >=1B below Watch,8,28,0,0.0,0,True,False
+swap_full,swap_material,Swap balance >=5B below Watch,2,14,0,0.0,0,True,False
+swap_full,swap_material,Swap balance >=5B below Watch,4,14,0,0.0,0,True,False
+swap_full,swap_material,Swap balance >=5B below Watch,8,14,0,0.0,0,True,False
+swap_full,swap_material,Swap increase 1w >=1B,2,11,0,0.0,0,True,False
+swap_full,swap_material,Swap increase 1w >=1B,4,11,0,0.0,0,True,False
+swap_full,swap_material,Swap increase 1w >=1B,8,11,0,0.0,0,True,False
+swap_full,swap_material,Swap increase 1w >=5B,2,1,0,0.0,0,True,False
+swap_full,swap_material,Swap increase 1w >=5B,4,1,0,0.0,0,True,False
+swap_full,swap_material,Swap increase 1w >=5B,8,1,0,0.0,0,True,False
+swap_full,swap_material,Swap increase 4w >=2B,2,11,0,0.0,0,True,False
+swap_full,swap_material,Swap increase 4w >=2B,4,11,0,0.0,0,True,False
+swap_full,swap_material,Swap increase 4w >=2B,8,11,0,0.0,0,True,False
+swap_full,swap_material,Swap increase 4w >=5B,2,4,0,0.0,0,True,False
+swap_full,swap_material,Swap increase 4w >=5B,4,4,0,0.0,0,True,False
+swap_full,swap_material,Swap increase 4w >=5B,8,4,0,0.0,0,True,False
+swap_full,swap_material,Rising swaps below Watch,2,9,0,0.0,0,True,False
+swap_full,swap_material,Rising swaps below Watch,4,9,0,0.0,0,True,False
+swap_full,swap_material,Rising swaps below Watch,8,9,0,0.0,0,True,False
+swap_full,swap_material,Persistent swap increases,2,54,1,1.8518518518518519,1,True,False
+swap_full,swap_material,Persistent swap increases,4,54,1,1.8518518518518519,1,True,False
+swap_full,swap_material,Persistent swap increases,8,54,2,3.7037037037037037,1,True,False
+swap_full,swap_material,Swap Watch or higher,2,8,0,0.0,0,True,False
+swap_full,swap_material,Swap Watch or higher,4,8,0,0.0,0,True,False
+swap_full,swap_material,Swap Watch or higher,8,8,0,0.0,0,True,False
+swap_full,swap_material,Global score >=50,2,0,0,,0,True,False
+swap_full,swap_material,Global score >=50,4,0,0,,0,True,False
+swap_full,swap_material,Global score >=50,8,0,0,,0,True,False
+swap_full,swap_material,Bank Funding score >=50,2,7,0,0.0,0,True,False
+swap_full,swap_material,Bank Funding score >=50,4,7,0,0.0,0,True,False
+swap_full,swap_material,Bank Funding score >=50,8,7,0,0.0,0,True,False
+swap_full,swap_material,Global and Bank scores >=50,2,0,0,,0,True,False
+swap_full,swap_material,Global and Bank scores >=50,4,0,0,,0,True,False
+swap_full,swap_material,Global and Bank scores >=50,8,0,0,,0,True,False
+swap_full,bank_watch,Baseline,2,364,4,1.098901098901099,2,True,False
+swap_full,bank_watch,Baseline,4,364,8,2.197802197802198,2,True,False
+swap_full,bank_watch,Baseline,8,364,16,4.395604395604396,2,True,False
+swap_full,bank_watch,Swap balance >=1B below Watch,2,28,0,0.0,0,True,False
+swap_full,bank_watch,Swap balance >=1B below Watch,4,28,0,0.0,0,True,False
+swap_full,bank_watch,Swap balance >=1B below Watch,8,28,0,0.0,0,True,False
+swap_full,bank_watch,Swap balance >=5B below Watch,2,14,0,0.0,0,True,False
+swap_full,bank_watch,Swap balance >=5B below Watch,4,14,0,0.0,0,True,False
+swap_full,bank_watch,Swap balance >=5B below Watch,8,14,0,0.0,0,True,False
+swap_full,bank_watch,Swap increase 1w >=1B,2,11,0,0.0,0,True,False
+swap_full,bank_watch,Swap increase 1w >=1B,4,11,0,0.0,0,True,False
+swap_full,bank_watch,Swap increase 1w >=1B,8,11,0,0.0,0,True,False
+swap_full,bank_watch,Swap increase 1w >=5B,2,1,0,0.0,0,True,False
+swap_full,bank_watch,Swap increase 1w >=5B,4,1,0,0.0,0,True,False
+swap_full,bank_watch,Swap increase 1w >=5B,8,1,0,0.0,0,True,False
+swap_full,bank_watch,Swap increase 4w >=2B,2,12,0,0.0,0,True,False
+swap_full,bank_watch,Swap increase 4w >=2B,4,12,0,0.0,0,True,False
+swap_full,bank_watch,Swap increase 4w >=2B,8,12,0,0.0,0,True,False
+swap_full,bank_watch,Swap increase 4w >=5B,2,4,0,0.0,0,True,False
+swap_full,bank_watch,Swap increase 4w >=5B,4,4,0,0.0,0,True,False
+swap_full,bank_watch,Swap increase 4w >=5B,8,4,0,0.0,0,True,False
+swap_full,bank_watch,Rising swaps below Watch,2,9,0,0.0,0,True,False
+swap_full,bank_watch,Rising swaps below Watch,4,9,0,0.0,0,True,False
+swap_full,bank_watch,Rising swaps below Watch,8,9,0,0.0,0,True,False
+swap_full,bank_watch,Persistent swap increases,2,53,2,3.7735849056603774,2,True,False
+swap_full,bank_watch,Persistent swap increases,4,53,3,5.660377358490566,2,True,False
+swap_full,bank_watch,Persistent swap increases,8,53,6,11.320754716981131,2,True,False
+swap_full,bank_watch,Swap Watch or higher,2,24,0,0.0,0,True,False
+swap_full,bank_watch,Swap Watch or higher,4,24,0,0.0,0,True,False
+swap_full,bank_watch,Swap Watch or higher,8,24,0,0.0,0,True,False
+swap_full,bank_watch,Global score >=50,2,15,0,0.0,0,True,False
+swap_full,bank_watch,Global score >=50,4,15,0,0.0,0,True,False
+swap_full,bank_watch,Global score >=50,8,15,0,0.0,0,True,False
+swap_full,bank_watch,Bank Funding score >=50,2,0,0,,0,True,False
+swap_full,bank_watch,Bank Funding score >=50,4,0,0,,0,True,False
+swap_full,bank_watch,Bank Funding score >=50,8,0,0,,0,True,False
+swap_full,bank_watch,Global and Bank scores >=50,2,0,0,,0,True,False
+swap_full,bank_watch,Global and Bank scores >=50,4,0,0,,0,True,False
+swap_full,bank_watch,Global and Bank scores >=50,8,0,0,,0,True,False
+swap_full,overnight_funding,Baseline,2,321,23,7.165109034267913,17,True,False
+swap_full,overnight_funding,Baseline,4,321,43,13.39563862928349,23,True,False
+swap_full,overnight_funding,Baseline,8,321,80,24.922118380062305,30,True,False
+swap_full,overnight_funding,Swap balance >=1B below Watch,2,23,0,0.0,0,True,False
+swap_full,overnight_funding,Swap balance >=1B below Watch,4,23,0,0.0,0,True,False
+swap_full,overnight_funding,Swap balance >=1B below Watch,8,23,0,0.0,0,True,False
+swap_full,overnight_funding,Swap balance >=5B below Watch,2,14,0,0.0,0,True,False
+swap_full,overnight_funding,Swap balance >=5B below Watch,4,14,0,0.0,0,True,False
+swap_full,overnight_funding,Swap balance >=5B below Watch,8,14,0,0.0,0,True,False
+swap_full,overnight_funding,Swap increase 1w >=1B,2,17,0,0.0,0,True,False
+swap_full,overnight_funding,Swap increase 1w >=1B,4,17,0,0.0,0,True,False
+swap_full,overnight_funding,Swap increase 1w >=1B,8,17,0,0.0,0,True,False
+swap_full,overnight_funding,Swap increase 1w >=5B,2,9,0,0.0,0,True,False
+swap_full,overnight_funding,Swap increase 1w >=5B,4,9,0,0.0,0,True,False
+swap_full,overnight_funding,Swap increase 1w >=5B,8,9,0,0.0,0,True,False
+swap_full,overnight_funding,Swap increase 4w >=2B,2,23,0,0.0,0,True,False
+swap_full,overnight_funding,Swap increase 4w >=2B,4,23,0,0.0,0,True,False
+swap_full,overnight_funding,Swap increase 4w >=2B,8,23,0,0.0,0,True,False
+swap_full,overnight_funding,Swap increase 4w >=5B,2,14,0,0.0,0,True,False
+swap_full,overnight_funding,Swap increase 4w >=5B,4,14,0,0.0,0,True,False
+swap_full,overnight_funding,Swap increase 4w >=5B,8,14,0,0.0,0,True,False
+swap_full,overnight_funding,Rising swaps below Watch,2,6,0,0.0,0,True,False
+swap_full,overnight_funding,Rising swaps below Watch,4,6,0,0.0,0,True,False
+swap_full,overnight_funding,Rising swaps below Watch,8,6,0,0.0,0,True,False
+swap_full,overnight_funding,Persistent swap increases,2,51,1,1.9607843137254901,1,True,False
+swap_full,overnight_funding,Persistent swap increases,4,51,4,7.8431372549019605,6,True,False
+swap_full,overnight_funding,Persistent swap increases,8,51,8,15.686274509803921,11,True,False
+swap_full,overnight_funding,Swap Watch or higher,2,35,0,0.0,0,True,False
+swap_full,overnight_funding,Swap Watch or higher,4,35,0,0.0,0,True,False
+swap_full,overnight_funding,Swap Watch or higher,8,35,0,0.0,0,True,False
+swap_full,overnight_funding,Global score >=50,2,26,0,0.0,0,True,False
+swap_full,overnight_funding,Global score >=50,4,26,0,0.0,0,True,False
+swap_full,overnight_funding,Global score >=50,8,26,0,0.0,0,True,False
+swap_full,overnight_funding,Bank Funding score >=50,2,10,0,0.0,0,True,False
+swap_full,overnight_funding,Bank Funding score >=50,4,10,0,0.0,0,True,False
+swap_full,overnight_funding,Bank Funding score >=50,8,10,0,0.0,0,True,False
+swap_full,overnight_funding,Global and Bank scores >=50,2,3,0,0.0,0,True,False
+swap_full,overnight_funding,Global and Bank scores >=50,4,3,0,0.0,0,True,False
+swap_full,overnight_funding,Global and Bank scores >=50,8,3,0,0.0,0,True,False
+post_fima,swap_watch,Baseline,2,286,4,1.3986013986013985,2,True,False
+post_fima,swap_watch,Baseline,4,286,7,2.4475524475524475,2,True,False
+post_fima,swap_watch,Baseline,8,286,15,5.244755244755245,2,True,False
+post_fima,swap_watch,Swap balance >=1B below Watch,2,22,4,18.181818181818183,2,True,False
+post_fima,swap_watch,Swap balance >=1B below Watch,4,22,5,22.727272727272727,2,True,False
+post_fima,swap_watch,Swap balance >=1B below Watch,8,22,9,40.90909090909091,2,True,False
+post_fima,swap_watch,Swap balance >=5B below Watch,2,12,3,25.0,2,True,False
+post_fima,swap_watch,Swap balance >=5B below Watch,4,12,4,33.333333333333336,2,True,False
+post_fima,swap_watch,Swap balance >=5B below Watch,8,12,8,66.66666666666667,2,True,False
+post_fima,swap_watch,Swap increase 1w >=1B,2,7,3,42.857142857142854,2,True,False
+post_fima,swap_watch,Swap increase 1w >=1B,4,7,3,42.857142857142854,2,True,False
+post_fima,swap_watch,Swap increase 1w >=1B,8,7,3,42.857142857142854,2,True,False
+post_fima,swap_watch,Swap increase 1w >=5B,2,0,0,,0,True,False
+post_fima,swap_watch,Swap increase 1w >=5B,4,0,0,,0,True,False
+post_fima,swap_watch,Swap increase 1w >=5B,8,0,0,,0,True,False
+post_fima,swap_watch,Swap increase 4w >=2B,2,4,2,50.0,1,True,False
+post_fima,swap_watch,Swap increase 4w >=2B,4,4,2,50.0,1,True,False
+post_fima,swap_watch,Swap increase 4w >=2B,8,4,2,50.0,1,True,False
+post_fima,swap_watch,Swap increase 4w >=5B,2,1,1,100.0,1,True,False
+post_fima,swap_watch,Swap increase 4w >=5B,4,1,1,100.0,1,True,False
+post_fima,swap_watch,Swap increase 4w >=5B,8,1,1,100.0,1,True,False
+post_fima,swap_watch,Rising swaps below Watch,2,7,3,42.857142857142854,2,True,False
+post_fima,swap_watch,Rising swaps below Watch,4,7,3,42.857142857142854,2,True,False
+post_fima,swap_watch,Rising swaps below Watch,8,7,3,42.857142857142854,2,True,False
+post_fima,swap_watch,Persistent swap increases,2,44,3,6.818181818181818,2,True,False
+post_fima,swap_watch,Persistent swap increases,4,44,3,6.818181818181818,2,True,False
+post_fima,swap_watch,Persistent swap increases,8,44,7,15.909090909090908,2,True,False
+post_fima,swap_watch,Swap Watch or higher,2,0,0,,0,True,False
+post_fima,swap_watch,Swap Watch or higher,4,0,0,,0,True,False
+post_fima,swap_watch,Swap Watch or higher,8,0,0,,0,True,False
+post_fima,swap_watch,Global score >=50,2,0,0,,0,True,False
+post_fima,swap_watch,Global score >=50,4,0,0,,0,True,False
+post_fima,swap_watch,Global score >=50,8,0,0,,0,True,False
+post_fima,swap_watch,Bank Funding score >=50,2,7,0,0.0,0,True,False
+post_fima,swap_watch,Bank Funding score >=50,4,7,0,0.0,0,True,False
+post_fima,swap_watch,Bank Funding score >=50,8,7,0,0.0,0,True,False
+post_fima,swap_watch,Global and Bank scores >=50,2,0,0,,0,True,False
+post_fima,swap_watch,Global and Bank scores >=50,4,0,0,,0,True,False
+post_fima,swap_watch,Global and Bank scores >=50,8,0,0,,0,True,False
+post_fima,swap_watch,FIMA balance >=1B below Watch,2,11,2,18.181818181818183,1,True,False
+post_fima,swap_watch,FIMA balance >=1B below Watch,4,11,3,27.272727272727273,1,True,False
+post_fima,swap_watch,FIMA balance >=1B below Watch,8,11,7,63.63636363636363,1,True,False
+post_fima,swap_watch,FIMA increase 1w >=1B,2,4,0,0.0,0,True,False
+post_fima,swap_watch,FIMA increase 1w >=1B,4,4,0,0.0,0,True,False
+post_fima,swap_watch,FIMA increase 1w >=1B,8,4,0,0.0,0,True,False
+post_fima,swap_watch,FIMA increase 4w >=1B,2,8,0,0.0,0,True,False
+post_fima,swap_watch,FIMA increase 4w >=1B,4,8,0,0.0,0,True,False
+post_fima,swap_watch,FIMA increase 4w >=1B,8,8,1,12.5,1,True,False
+post_fima,swap_watch,FIMA Watch without Swap Watch,2,5,0,0.0,0,True,False
+post_fima,swap_watch,FIMA Watch without Swap Watch,4,5,0,0.0,0,True,False
+post_fima,swap_watch,FIMA Watch without Swap Watch,8,5,0,0.0,0,True,False
+post_fima,swap_watch,FIMA Watch and Bank score >=50,2,5,0,0.0,0,True,False
+post_fima,swap_watch,FIMA Watch and Bank score >=50,4,5,0,0.0,0,True,False
+post_fima,swap_watch,FIMA Watch and Bank score >=50,8,5,0,0.0,0,True,False
+post_fima,swap_material,Baseline,2,297,0,0.0,0,True,False
+post_fima,swap_material,Baseline,4,297,0,0.0,0,True,False
+post_fima,swap_material,Baseline,8,297,0,0.0,0,True,False
+post_fima,swap_material,Swap balance >=1B below Watch,2,24,0,0.0,0,True,False
+post_fima,swap_material,Swap balance >=1B below Watch,4,24,0,0.0,0,True,False
+post_fima,swap_material,Swap balance >=1B below Watch,8,24,0,0.0,0,True,False
+post_fima,swap_material,Swap balance >=5B below Watch,2,14,0,0.0,0,True,False
+post_fima,swap_material,Swap balance >=5B below Watch,4,14,0,0.0,0,True,False
+post_fima,swap_material,Swap balance >=5B below Watch,8,14,0,0.0,0,True,False
+post_fima,swap_material,Swap increase 1w >=1B,2,9,0,0.0,0,True,False
+post_fima,swap_material,Swap increase 1w >=1B,4,9,0,0.0,0,True,False
+post_fima,swap_material,Swap increase 1w >=1B,8,9,0,0.0,0,True,False
+post_fima,swap_material,Swap increase 1w >=5B,2,1,0,0.0,0,True,False
+post_fima,swap_material,Swap increase 1w >=5B,4,1,0,0.0,0,True,False
+post_fima,swap_material,Swap increase 1w >=5B,8,1,0,0.0,0,True,False
+post_fima,swap_material,Swap increase 4w >=2B,2,8,0,0.0,0,True,False
+post_fima,swap_material,Swap increase 4w >=2B,4,8,0,0.0,0,True,False
+post_fima,swap_material,Swap increase 4w >=2B,8,8,0,0.0,0,True,False
+post_fima,swap_material,Swap increase 4w >=5B,2,4,0,0.0,0,True,False
+post_fima,swap_material,Swap increase 4w >=5B,4,4,0,0.0,0,True,False
+post_fima,swap_material,Swap increase 4w >=5B,8,4,0,0.0,0,True,False
+post_fima,swap_material,Rising swaps below Watch,2,7,0,0.0,0,True,False
+post_fima,swap_material,Rising swaps below Watch,4,7,0,0.0,0,True,False
+post_fima,swap_material,Rising swaps below Watch,8,7,0,0.0,0,True,False
+post_fima,swap_material,Persistent swap increases,2,46,0,0.0,0,True,False
+post_fima,swap_material,Persistent swap increases,4,46,0,0.0,0,True,False
+post_fima,swap_material,Persistent swap increases,8,46,0,0.0,0,True,False
+post_fima,swap_material,Swap Watch or higher,2,8,0,0.0,0,True,False
+post_fima,swap_material,Swap Watch or higher,4,8,0,0.0,0,True,False
+post_fima,swap_material,Swap Watch or higher,8,8,0,0.0,0,True,False
+post_fima,swap_material,Global score >=50,2,0,0,,0,True,False
+post_fima,swap_material,Global score >=50,4,0,0,,0,True,False
+post_fima,swap_material,Global score >=50,8,0,0,,0,True,False
+post_fima,swap_material,Bank Funding score >=50,2,7,0,0.0,0,True,False
+post_fima,swap_material,Bank Funding score >=50,4,7,0,0.0,0,True,False
+post_fima,swap_material,Bank Funding score >=50,8,7,0,0.0,0,True,False
+post_fima,swap_material,Global and Bank scores >=50,2,0,0,,0,True,False
+post_fima,swap_material,Global and Bank scores >=50,4,0,0,,0,True,False
+post_fima,swap_material,Global and Bank scores >=50,8,0,0,,0,True,False
+post_fima,swap_material,FIMA balance >=1B below Watch,2,20,0,0.0,0,True,False
+post_fima,swap_material,FIMA balance >=1B below Watch,4,20,0,0.0,0,True,False
+post_fima,swap_material,FIMA balance >=1B below Watch,8,20,0,0.0,0,True,False
+post_fima,swap_material,FIMA increase 1w >=1B,2,5,0,0.0,0,True,False
+post_fima,swap_material,FIMA increase 1w >=1B,4,5,0,0.0,0,True,False
+post_fima,swap_material,FIMA increase 1w >=1B,8,5,0,0.0,0,True,False
+post_fima,swap_material,FIMA increase 4w >=1B,2,10,0,0.0,0,True,False
+post_fima,swap_material,FIMA increase 4w >=1B,4,10,0,0.0,0,True,False
+post_fima,swap_material,FIMA increase 4w >=1B,8,10,0,0.0,0,True,False
+post_fima,swap_material,FIMA Watch without Swap Watch,2,5,0,0.0,0,True,False
+post_fima,swap_material,FIMA Watch without Swap Watch,4,5,0,0.0,0,True,False
+post_fima,swap_material,FIMA Watch without Swap Watch,8,5,0,0.0,0,True,False
+post_fima,swap_material,FIMA Watch and Bank score >=50,2,5,0,0.0,0,True,False
+post_fima,swap_material,FIMA Watch and Bank score >=50,4,5,0,0.0,0,True,False
+post_fima,swap_material,FIMA Watch and Bank score >=50,8,5,0,0.0,0,True,False
+post_fima,fima_watch,Baseline,2,312,2,0.6410256410256411,1,True,False
+post_fima,fima_watch,Baseline,4,312,4,1.2820512820512822,1,True,False
+post_fima,fima_watch,Baseline,8,312,8,2.5641025641025643,1,True,False
+post_fima,fima_watch,Swap balance >=1B below Watch,2,24,0,0.0,0,True,False
+post_fima,fima_watch,Swap balance >=1B below Watch,4,24,0,0.0,0,True,False
+post_fima,fima_watch,Swap balance >=1B below Watch,8,24,0,0.0,0,True,False
+post_fima,fima_watch,Swap balance >=5B below Watch,2,14,0,0.0,0,True,False
+post_fima,fima_watch,Swap balance >=5B below Watch,4,14,0,0.0,0,True,False
+post_fima,fima_watch,Swap balance >=5B below Watch,8,14,0,0.0,0,True,False
+post_fima,fima_watch,Swap increase 1w >=1B,2,12,0,0.0,0,True,False
+post_fima,fima_watch,Swap increase 1w >=1B,4,12,0,0.0,0,True,False
+post_fima,fima_watch,Swap increase 1w >=1B,8,12,0,0.0,0,True,False
+post_fima,fima_watch,Swap increase 1w >=5B,2,3,0,0.0,0,True,False
+post_fima,fima_watch,Swap increase 1w >=5B,4,3,0,0.0,0,True,False
+post_fima,fima_watch,Swap increase 1w >=5B,8,3,0,0.0,0,True,False
+post_fima,fima_watch,Swap increase 4w >=2B,2,14,0,0.0,0,True,False
+post_fima,fima_watch,Swap increase 4w >=2B,4,14,0,0.0,0,True,False
+post_fima,fima_watch,Swap increase 4w >=2B,8,14,0,0.0,0,True,False
+post_fima,fima_watch,Swap increase 4w >=5B,2,8,0,0.0,0,True,False
+post_fima,fima_watch,Swap increase 4w >=5B,4,8,0,0.0,0,True,False
+post_fima,fima_watch,Swap increase 4w >=5B,8,8,0,0.0,0,True,False
+post_fima,fima_watch,Rising swaps below Watch,2,7,0,0.0,0,True,False
+post_fima,fima_watch,Rising swaps below Watch,4,7,0,0.0,0,True,False
+post_fima,fima_watch,Rising swaps below Watch,8,7,0,0.0,0,True,False
+post_fima,fima_watch,Persistent swap increases,2,47,0,0.0,0,True,False
+post_fima,fima_watch,Persistent swap increases,4,47,1,2.127659574468085,1,True,False
+post_fima,fima_watch,Persistent swap increases,8,47,4,8.51063829787234,1,True,False
+post_fima,fima_watch,Swap Watch or higher,2,29,0,0.0,0,True,False
+post_fima,fima_watch,Swap Watch or higher,4,29,0,0.0,0,True,False
+post_fima,fima_watch,Swap Watch or higher,8,29,0,0.0,0,True,False
+post_fima,fima_watch,Global score >=50,2,20,0,0.0,0,True,False
+post_fima,fima_watch,Global score >=50,4,20,0,0.0,0,True,False
+post_fima,fima_watch,Global score >=50,8,20,0,0.0,0,True,False
+post_fima,fima_watch,Bank Funding score >=50,2,1,1,100.0,1,True,False
+post_fima,fima_watch,Bank Funding score >=50,4,1,1,100.0,1,True,False
+post_fima,fima_watch,Bank Funding score >=50,8,1,1,100.0,1,True,False
+post_fima,fima_watch,Global and Bank scores >=50,2,0,0,,0,True,False
+post_fima,fima_watch,Global and Bank scores >=50,4,0,0,,0,True,False
+post_fima,fima_watch,Global and Bank scores >=50,8,0,0,,0,True,False
+post_fima,fima_watch,FIMA balance >=1B below Watch,2,22,0,0.0,0,True,False
+post_fima,fima_watch,FIMA balance >=1B below Watch,4,22,0,0.0,0,True,False
+post_fima,fima_watch,FIMA balance >=1B below Watch,8,22,0,0.0,0,True,False
+post_fima,fima_watch,FIMA increase 1w >=1B,2,6,0,0.0,0,True,False
+post_fima,fima_watch,FIMA increase 1w >=1B,4,6,0,0.0,0,True,False
+post_fima,fima_watch,FIMA increase 1w >=1B,8,6,0,0.0,0,True,False
+post_fima,fima_watch,FIMA increase 4w >=1B,2,8,0,0.0,0,True,False
+post_fima,fima_watch,FIMA increase 4w >=1B,4,8,0,0.0,0,True,False
+post_fima,fima_watch,FIMA increase 4w >=1B,8,8,0,0.0,0,True,False
+post_fima,fima_watch,FIMA Watch without Swap Watch,2,0,0,,0,True,False
+post_fima,fima_watch,FIMA Watch without Swap Watch,4,0,0,,0,True,False
+post_fima,fima_watch,FIMA Watch without Swap Watch,8,0,0,,0,True,False
+post_fima,fima_watch,FIMA Watch and Bank score >=50,2,0,0,,0,True,False
+post_fima,fima_watch,FIMA Watch and Bank score >=50,4,0,0,,0,True,False
+post_fima,fima_watch,FIMA Watch and Bank score >=50,8,0,0,,0,True,False
+post_fima,bank_watch,Baseline,2,305,2,0.6557377049180327,1,True,False
+post_fima,bank_watch,Baseline,4,305,4,1.3114754098360655,1,True,False
+post_fima,bank_watch,Baseline,8,305,8,2.622950819672131,1,True,False
+post_fima,bank_watch,Swap balance >=1B below Watch,2,24,0,0.0,0,True,False
+post_fima,bank_watch,Swap balance >=1B below Watch,4,24,0,0.0,0,True,False
+post_fima,bank_watch,Swap balance >=1B below Watch,8,24,0,0.0,0,True,False
+post_fima,bank_watch,Swap balance >=5B below Watch,2,14,0,0.0,0,True,False
+post_fima,bank_watch,Swap balance >=5B below Watch,4,14,0,0.0,0,True,False
+post_fima,bank_watch,Swap balance >=5B below Watch,8,14,0,0.0,0,True,False
+post_fima,bank_watch,Swap increase 1w >=1B,2,9,0,0.0,0,True,False
+post_fima,bank_watch,Swap increase 1w >=1B,4,9,0,0.0,0,True,False
+post_fima,bank_watch,Swap increase 1w >=1B,8,9,0,0.0,0,True,False
+post_fima,bank_watch,Swap increase 1w >=5B,2,1,0,0.0,0,True,False
+post_fima,bank_watch,Swap increase 1w >=5B,4,1,0,0.0,0,True,False
+post_fima,bank_watch,Swap increase 1w >=5B,8,1,0,0.0,0,True,False
+post_fima,bank_watch,Swap increase 4w >=2B,2,9,0,0.0,0,True,False
+post_fima,bank_watch,Swap increase 4w >=2B,4,9,0,0.0,0,True,False
+post_fima,bank_watch,Swap increase 4w >=2B,8,9,0,0.0,0,True,False
+post_fima,bank_watch,Swap increase 4w >=5B,2,4,0,0.0,0,True,False
+post_fima,bank_watch,Swap increase 4w >=5B,4,4,0,0.0,0,True,False
+post_fima,bank_watch,Swap increase 4w >=5B,8,4,0,0.0,0,True,False
+post_fima,bank_watch,Rising swaps below Watch,2,7,0,0.0,0,True,False
+post_fima,bank_watch,Rising swaps below Watch,4,7,0,0.0,0,True,False
+post_fima,bank_watch,Rising swaps below Watch,8,7,0,0.0,0,True,False
+post_fima,bank_watch,Persistent swap increases,2,45,1,2.2222222222222223,1,True,False
+post_fima,bank_watch,Persistent swap increases,4,45,1,2.2222222222222223,1,True,False
+post_fima,bank_watch,Persistent swap increases,8,45,4,8.88888888888889,1,True,False
+post_fima,bank_watch,Swap Watch or higher,2,24,0,0.0,0,True,False
+post_fima,bank_watch,Swap Watch or higher,4,24,0,0.0,0,True,False
+post_fima,bank_watch,Swap Watch or higher,8,24,0,0.0,0,True,False
+post_fima,bank_watch,Global score >=50,2,15,0,0.0,0,True,False
+post_fima,bank_watch,Global score >=50,4,15,0,0.0,0,True,False
+post_fima,bank_watch,Global score >=50,8,15,0,0.0,0,True,False
+post_fima,bank_watch,Bank Funding score >=50,2,0,0,,0,True,False
+post_fima,bank_watch,Bank Funding score >=50,4,0,0,,0,True,False
+post_fima,bank_watch,Bank Funding score >=50,8,0,0,,0,True,False
+post_fima,bank_watch,Global and Bank scores >=50,2,0,0,,0,True,False
+post_fima,bank_watch,Global and Bank scores >=50,4,0,0,,0,True,False
+post_fima,bank_watch,Global and Bank scores >=50,8,0,0,,0,True,False
+post_fima,bank_watch,FIMA balance >=1B below Watch,2,21,0,0.0,0,True,False
+post_fima,bank_watch,FIMA balance >=1B below Watch,4,21,0,0.0,0,True,False
+post_fima,bank_watch,FIMA balance >=1B below Watch,8,21,0,0.0,0,True,False
+post_fima,bank_watch,FIMA increase 1w >=1B,2,5,0,0.0,0,True,False
+post_fima,bank_watch,FIMA increase 1w >=1B,4,5,0,0.0,0,True,False
+post_fima,bank_watch,FIMA increase 1w >=1B,8,5,0,0.0,0,True,False
+post_fima,bank_watch,FIMA increase 4w >=1B,2,7,0,0.0,0,True,False
+post_fima,bank_watch,FIMA increase 4w >=1B,4,7,0,0.0,0,True,False
+post_fima,bank_watch,FIMA increase 4w >=1B,8,7,0,0.0,0,True,False
+post_fima,bank_watch,FIMA Watch without Swap Watch,2,0,0,,0,True,False
+post_fima,bank_watch,FIMA Watch without Swap Watch,4,0,0,,0,True,False
+post_fima,bank_watch,FIMA Watch without Swap Watch,8,0,0,,0,True,False
+post_fima,bank_watch,FIMA Watch and Bank score >=50,2,0,0,,0,True,False
+post_fima,bank_watch,FIMA Watch and Bank score >=50,4,0,0,,0,True,False
+post_fima,bank_watch,FIMA Watch and Bank score >=50,8,0,0,,0,True,False
+post_fima,overnight_funding,Baseline,2,281,14,4.98220640569395,10,True,False
+post_fima,overnight_funding,Baseline,4,281,26,9.252669039145907,12,True,False
+post_fima,overnight_funding,Baseline,8,281,51,18.14946619217082,19,True,False
+post_fima,overnight_funding,Swap balance >=1B below Watch,2,20,0,0.0,0,True,False
+post_fima,overnight_funding,Swap balance >=1B below Watch,4,20,0,0.0,0,True,False
+post_fima,overnight_funding,Swap balance >=1B below Watch,8,20,0,0.0,0,True,False
+post_fima,overnight_funding,Swap balance >=5B below Watch,2,14,0,0.0,0,True,False
+post_fima,overnight_funding,Swap balance >=5B below Watch,4,14,0,0.0,0,True,False
+post_fima,overnight_funding,Swap balance >=5B below Watch,8,14,0,0.0,0,True,False
+post_fima,overnight_funding,Swap increase 1w >=1B,2,10,0,0.0,0,True,False
+post_fima,overnight_funding,Swap increase 1w >=1B,4,10,0,0.0,0,True,False
+post_fima,overnight_funding,Swap increase 1w >=1B,8,10,0,0.0,0,True,False
+post_fima,overnight_funding,Swap increase 1w >=5B,2,3,0,0.0,0,True,False
+post_fima,overnight_funding,Swap increase 1w >=5B,4,3,0,0.0,0,True,False
+post_fima,overnight_funding,Swap increase 1w >=5B,8,3,0,0.0,0,True,False
+post_fima,overnight_funding,Swap increase 4w >=2B,2,14,0,0.0,0,True,False
+post_fima,overnight_funding,Swap increase 4w >=2B,4,14,0,0.0,0,True,False
+post_fima,overnight_funding,Swap increase 4w >=2B,8,14,0,0.0,0,True,False
+post_fima,overnight_funding,Swap increase 4w >=5B,2,8,0,0.0,0,True,False
+post_fima,overnight_funding,Swap increase 4w >=5B,4,8,0,0.0,0,True,False
+post_fima,overnight_funding,Swap increase 4w >=5B,8,8,0,0.0,0,True,False
+post_fima,overnight_funding,Rising swaps below Watch,2,5,0,0.0,0,True,False
+post_fima,overnight_funding,Rising swaps below Watch,4,5,0,0.0,0,True,False
+post_fima,overnight_funding,Rising swaps below Watch,8,5,0,0.0,0,True,False
+post_fima,overnight_funding,Persistent swap increases,2,43,1,2.3255813953488373,1,True,False
+post_fima,overnight_funding,Persistent swap increases,4,43,2,4.651162790697675,4,True,False
+post_fima,overnight_funding,Persistent swap increases,8,43,6,13.953488372093023,7,True,False
+post_fima,overnight_funding,Swap Watch or higher,2,29,0,0.0,0,True,False
+post_fima,overnight_funding,Swap Watch or higher,4,29,0,0.0,0,True,False
+post_fima,overnight_funding,Swap Watch or higher,8,29,0,0.0,0,True,False
+post_fima,overnight_funding,Global score >=50,2,20,0,0.0,0,True,False
+post_fima,overnight_funding,Global score >=50,4,20,0,0.0,0,True,False
+post_fima,overnight_funding,Global score >=50,8,20,0,0.0,0,True,False
+post_fima,overnight_funding,Bank Funding score >=50,2,7,0,0.0,0,True,False
+post_fima,overnight_funding,Bank Funding score >=50,4,7,0,0.0,0,True,False
+post_fima,overnight_funding,Bank Funding score >=50,8,7,0,0.0,0,True,False
+post_fima,overnight_funding,Global and Bank scores >=50,2,0,0,,0,True,False
+post_fima,overnight_funding,Global and Bank scores >=50,4,0,0,,0,True,False
+post_fima,overnight_funding,Global and Bank scores >=50,8,0,0,,0,True,False
+post_fima,overnight_funding,FIMA balance >=1B below Watch,2,21,2,9.523809523809524,2,True,False
+post_fima,overnight_funding,FIMA balance >=1B below Watch,4,21,2,9.523809523809524,3,True,False
+post_fima,overnight_funding,FIMA balance >=1B below Watch,8,21,2,9.523809523809524,3,True,False
+post_fima,overnight_funding,FIMA increase 1w >=1B,2,6,2,33.333333333333336,2,True,False
+post_fima,overnight_funding,FIMA increase 1w >=1B,4,6,2,33.333333333333336,3,True,False
+post_fima,overnight_funding,FIMA increase 1w >=1B,8,6,2,33.333333333333336,3,True,False
+post_fima,overnight_funding,FIMA increase 4w >=1B,2,11,2,18.181818181818183,2,True,False
+post_fima,overnight_funding,FIMA increase 4w >=1B,4,11,2,18.181818181818183,3,True,False
+post_fima,overnight_funding,FIMA increase 4w >=1B,8,11,2,18.181818181818183,3,True,False
+post_fima,overnight_funding,FIMA Watch without Swap Watch,2,5,0,0.0,0,True,False
+post_fima,overnight_funding,FIMA Watch without Swap Watch,4,5,0,0.0,0,True,False
+post_fima,overnight_funding,FIMA Watch without Swap Watch,8,5,0,0.0,0,True,False
+post_fima,overnight_funding,FIMA Watch and Bank score >=50,2,5,0,0.0,0,True,False
+post_fima,overnight_funding,FIMA Watch and Bank score >=50,4,5,0,0.0,0,True,False
+post_fima,overnight_funding,FIMA Watch and Bank score >=50,8,5,0,0.0,0,True,False

@@ -1,0 +1,15 @@
+{
+  "assessment_date": "2020-04-10",
+  "vintage_date": "2020-04-09",
+  "symbol": "fima_repo",
+  "verified": true,
+  "inserted_observations": 10,
+  "archived_numeric_observations": 10,
+  "recovered_score": 91.48562000000001,
+  "composite_contribution": 6.403993400000002,
+  "evidence": "data/global_dollar_funding_evidence_20261217T212948Z.json",
+  "backup": "liquidity_before_fima_repair_20261217T220300Z.db",
+  "scope": "local SQLite historical vintage only",
+  "full_historical_snapshot_backfilled": false,
+  "production_changed": false
+}
