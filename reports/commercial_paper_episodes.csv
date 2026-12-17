@@ -1,0 +1,9 @@
+start,end,assessments,distinct_cp_observations,peak_cp_score,initial_funding,eligible_onset,event_5,event_10,event_20
+2020-03-18,2020-04-01,11,11,88.5,100.0,False,False,False,False
+2020-04-03,2020-04-17,11,10,67.25,0.0,True,False,False,False
+2020-04-21,2020-04-24,4,4,66.75,0.0,True,False,False,False
+2020-04-28,2020-05-05,6,6,71.25,0.24824855918069544,True,False,False,False
+2020-05-11,2020-05-11,1,1,50.5,8.333333333333332,True,False,False,False
+2020-05-15,2020-05-18,2,2,68.0,0.0,True,False,False,False
+2020-05-21,2020-05-21,1,1,63.25,0.0,True,False,False,False
+2023-03-24,2023-03-24,1,1,50.0,0.0,True,False,False,False
