@@ -1,0 +1,53 @@
+{
+  "factor": "Treasury Intermediation",
+  "created_at": "2026-12-17T16:26:49.675802+00:00",
+  "base_revision": "a7ef528b82f9ce0614b3aea0677d2e0e9f7fdcc2",
+  "factor_weight": 0.15,
+  "internal_weights": {
+    "balance_sheet": 0.25,
+    "intermediation_load": 0.25,
+    "settlement_friction": 0.5
+  },
+  "core_observations": 3570,
+  "core_exact_matches": 3562,
+  "core_value_differences": 8,
+  "total_value_differences": 23,
+  "source_nonnumeric": 592,
+  "weekly_scores": 659,
+  "monthly_baseline_matches": 95,
+  "cross_regime_windows": 165,
+  "holiday_release_scenarios": 21,
+  "calendar_sensitivity": {
+    "daily": {
+      "assessments": 1969,
+      "anchor_changes": 13,
+      "severity_changes": 5,
+      "mean_absolute_score_difference": 0.08479352398493041,
+      "maximum_absolute_score_difference": 59.84714416793928,
+      "maximum_absolute_composite_effect": 8.977071625190892
+    },
+    "monthly": {
+      "assessments": 95,
+      "anchor_changes": 1,
+      "severity_changes": 1,
+      "mean_absolute_score_difference": 0.139256573578845,
+      "maximum_absolute_score_difference": 13.229374489990274,
+      "maximum_absolute_composite_effect": 1.984406173498541
+    }
+  },
+  "historical_vintage_verified": false,
+  "actual_publication_calendar_verified": false,
+  "reporting_regime_comparability_verified": false,
+  "ofr_archive_series_identified": 0,
+  "alfred_equivalent_archive_confirmed": false,
+  "information_quality": "nominal_publication_adjusted_latest_values",
+  "early_warning_effectiveness_established": false,
+  "production_model_changed": false,
+  "research_only": true,
+  "evidence_checksum": "2f3023fa970b8116a171c9382c53f2bbbcc6a006c44f5267199442df0454cb5f",
+  "report_checksums": {
+    "reports/treasury_intermediation_weekly.csv": "ccce41cc54b797a87beaae2c60ec7dd357da841e31d915a87515c7afb9673986",
+    "reports/treasury_intermediation_calendar_sensitivity.csv": "7e91b6766d855952ce2b9d46ce99c0b44b951af67f311ea740d1537fa65aeed5",
+    "reports/treasury_intermediation_source_audit.csv": "7bc8a129a5defa513fd74179f76e3ec2d08140d99b12b8c7ea2252fca8dea4e7"
+  }
+}
