@@ -513,8 +513,6 @@ def fetch_reference_rate_history(
                     "endDate":
                         end_date.isoformat(),
 
-                    "type":
-                        "rate",
                 },
 
                 headers={
