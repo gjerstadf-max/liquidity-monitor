@@ -1,0 +1,25 @@
+{
+  "stage": "system_liquidity_weekly_pit",
+  "assessments": 410,
+  "available_assessments": 409,
+  "monthly_overlap": 94,
+  "monthly_reconciliation_verified": true,
+  "selected_model": "D",
+  "alternative_model": "B",
+  "weighted_treasury_cash_flow": false,
+  "assessment_cutoff": "09:00 America/New_York",
+  "vintage_policy": "previous calendar day",
+  "source_database_sha256": "5ec10218091c060ada09d88f1451d6a340304363ee98b936a7a84b7849023fba",
+  "weekly_research_database": "/Users/fgjerstad/liquidity-monitor-release-42f4551/data/liquidity_pit_weekly.db",
+  "weekly_research_database_sha256": "567cc699e99e469275caf83d4b57f64116d92d62bd6dd35994d2464d3ea6ac7e",
+  "report_sha256": "36446383da0b63800e25dd766e4356ff9c5b1abe7b872648526a583fa53ee848",
+  "request_counts": {
+    "reused": 376,
+    "retrieved": 1264,
+    "inserted_observations": 176373
+  },
+  "source_database_modified": false,
+  "intraday_publication_verified": false,
+  "production_changed": false,
+  "research_only": true
+}

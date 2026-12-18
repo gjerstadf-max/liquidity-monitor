@@ -1,0 +1,2017 @@
+sample,outcome,condition,horizon_weeks,assessments,positive_assessments,no_event_assessments,event_rate_pct,distinct_episodes_captured,target_episodes_in_full_history,research_only,out_of_sample_validated
+All,score50_original,Baseline,2,311,22,289,7.07395498392283,16,33,True,False
+All,score50_original,Baseline,4,311,42,269,13.504823151125402,22,33,True,False
+All,score50_original,Baseline,8,311,79,232,25.40192926045016,30,33,True,False
+All,score50_original,Funding >=25,2,15,6,9,40.0,7,33,True,False
+All,score50_original,Funding >=25,4,15,8,7,53.333333333333336,10,33,True,False
+All,score50_original,Funding >=25,8,15,12,3,80.0,14,33,True,False
+All,score50_original,System D >=50,2,65,4,61,6.153846153846154,4,33,True,False
+All,score50_original,System D >=50,4,65,8,57,12.307692307692308,6,33,True,False
+All,score50_original,System D >=50,8,65,21,44,32.30769230769231,16,33,True,False
+All,score50_original,System B >=50,2,64,4,60,6.25,4,33,True,False
+All,score50_original,System B >=50,4,64,8,56,12.5,7,33,True,False
+All,score50_original,System B >=50,8,64,20,44,31.25,18,33,True,False
+All,score50_original,System D >=75,2,14,0,14,0.0,0,33,True,False
+All,score50_original,System D >=75,4,14,0,14,0.0,0,33,True,False
+All,score50_original,System D >=75,8,14,2,12,14.285714285714286,2,33,True,False
+All,score50_original,System B >=75,2,20,0,20,0.0,0,33,True,False
+All,score50_original,System B >=75,4,20,0,20,0.0,0,33,True,False
+All,score50_original,System B >=75,8,20,3,17,15.0,3,33,True,False
+All,score50_original,System D elevated and rising,2,30,4,26,13.333333333333334,3,33,True,False
+All,score50_original,System D elevated and rising,4,30,5,25,16.666666666666668,6,33,True,False
+All,score50_original,System D elevated and rising,8,30,11,19,36.666666666666664,16,33,True,False
+All,score50_original,System B elevated and rising,2,51,5,46,9.803921568627452,3,33,True,False
+All,score50_original,System B elevated and rising,4,51,6,45,11.764705882352942,5,33,True,False
+All,score50_original,System B elevated and rising,8,51,12,39,23.529411764705884,14,33,True,False
+All,score50_original,System D and internal repo,2,8,0,8,0.0,0,33,True,False
+All,score50_original,System D and internal repo,4,8,2,6,25.0,2,33,True,False
+All,score50_original,System D and internal repo,8,8,5,3,62.5,4,33,True,False
+All,score50_original,System B and internal repo,2,7,0,7,0.0,0,33,True,False
+All,score50_original,System B and internal repo,4,7,2,5,28.571428571428573,2,33,True,False
+All,score50_original,System B and internal repo,8,7,4,3,57.142857142857146,4,33,True,False
+All,score50_original,System D and TI,2,5,0,5,0.0,0,33,True,False
+All,score50_original,System D and TI,4,5,0,5,0.0,0,33,True,False
+All,score50_original,System D and TI,8,5,2,3,40.0,2,33,True,False
+All,score50_original,Composite D >=20,2,29,1,28,3.4482758620689653,1,33,True,False
+All,score50_original,Composite D >=20,4,29,4,25,13.793103448275861,4,33,True,False
+All,score50_original,Composite D >=20,8,29,9,20,31.03448275862069,10,33,True,False
+All,score50_original,Composite B >=20,2,32,2,30,6.25,2,33,True,False
+All,score50_original,Composite B >=20,4,32,3,29,9.375,4,33,True,False
+All,score50_original,Composite B >=20,8,32,8,24,25.0,9,33,True,False
+All,score50_original,Two factors >=50,2,10,0,10,0.0,0,33,True,False
+All,score50_original,Two factors >=50,4,10,1,9,10.0,1,33,True,False
+All,score50_original,Two factors >=50,8,10,1,9,10.0,2,33,True,False
+All,score50_original_noncalendar,Baseline,2,311,12,299,3.8585209003215435,9,20,True,False
+All,score50_original_noncalendar,Baseline,4,311,27,284,8.681672025723472,13,20,True,False
+All,score50_original_noncalendar,Baseline,8,311,57,254,18.327974276527332,18,20,True,False
+All,score50_original_noncalendar,Funding >=25,2,15,3,12,20.0,3,20,True,False
+All,score50_original_noncalendar,Funding >=25,4,15,5,10,33.333333333333336,5,20,True,False
+All,score50_original_noncalendar,Funding >=25,8,15,7,8,46.666666666666664,8,20,True,False
+All,score50_original_noncalendar,System D >=50,2,65,1,64,1.5384615384615385,1,20,True,False
+All,score50_original_noncalendar,System D >=50,4,65,3,62,4.615384615384615,2,20,True,False
+All,score50_original_noncalendar,System D >=50,8,65,11,54,16.923076923076923,8,20,True,False
+All,score50_original_noncalendar,System B >=50,2,64,1,63,1.5625,1,20,True,False
+All,score50_original_noncalendar,System B >=50,4,64,4,60,6.25,3,20,True,False
+All,score50_original_noncalendar,System B >=50,8,64,10,54,15.625,8,20,True,False
+All,score50_original_noncalendar,System D >=75,2,14,0,14,0.0,0,20,True,False
+All,score50_original_noncalendar,System D >=75,4,14,0,14,0.0,0,20,True,False
+All,score50_original_noncalendar,System D >=75,8,14,2,12,14.285714285714286,1,20,True,False
+All,score50_original_noncalendar,System B >=75,2,20,0,20,0.0,0,20,True,False
+All,score50_original_noncalendar,System B >=75,4,20,0,20,0.0,0,20,True,False
+All,score50_original_noncalendar,System B >=75,8,20,2,18,10.0,1,20,True,False
+All,score50_original_noncalendar,System D elevated and rising,2,30,1,29,3.3333333333333335,1,20,True,False
+All,score50_original_noncalendar,System D elevated and rising,4,30,2,28,6.666666666666667,4,20,True,False
+All,score50_original_noncalendar,System D elevated and rising,8,30,8,22,26.666666666666668,11,20,True,False
+All,score50_original_noncalendar,System B elevated and rising,2,51,2,49,3.9215686274509802,1,20,True,False
+All,score50_original_noncalendar,System B elevated and rising,4,51,4,47,7.8431372549019605,2,20,True,False
+All,score50_original_noncalendar,System B elevated and rising,8,51,7,44,13.72549019607843,7,20,True,False
+All,score50_original_noncalendar,System D and internal repo,2,8,0,8,0.0,0,20,True,False
+All,score50_original_noncalendar,System D and internal repo,4,8,1,7,12.5,1,20,True,False
+All,score50_original_noncalendar,System D and internal repo,8,8,2,6,25.0,1,20,True,False
+All,score50_original_noncalendar,System B and internal repo,2,7,0,7,0.0,0,20,True,False
+All,score50_original_noncalendar,System B and internal repo,4,7,1,6,14.285714285714286,1,20,True,False
+All,score50_original_noncalendar,System B and internal repo,8,7,2,5,28.571428571428573,1,20,True,False
+All,score50_original_noncalendar,System D and TI,2,5,0,5,0.0,0,20,True,False
+All,score50_original_noncalendar,System D and TI,4,5,0,5,0.0,0,20,True,False
+All,score50_original_noncalendar,System D and TI,8,5,0,5,0.0,0,20,True,False
+All,score50_original_noncalendar,Composite D >=20,2,29,0,29,0.0,0,20,True,False
+All,score50_original_noncalendar,Composite D >=20,4,29,2,27,6.896551724137931,2,20,True,False
+All,score50_original_noncalendar,Composite D >=20,8,29,5,24,17.24137931034483,6,20,True,False
+All,score50_original_noncalendar,Composite B >=20,2,32,1,31,3.125,1,20,True,False
+All,score50_original_noncalendar,Composite B >=20,4,32,2,30,6.25,2,20,True,False
+All,score50_original_noncalendar,Composite B >=20,8,32,4,28,12.5,4,20,True,False
+All,score50_original_noncalendar,Two factors >=50,2,10,0,10,0.0,0,20,True,False
+All,score50_original_noncalendar,Two factors >=50,4,10,0,10,0.0,0,20,True,False
+All,score50_original_noncalendar,Two factors >=50,8,10,1,9,10.0,1,20,True,False
+All,score50_gap5,Baseline,2,311,22,289,7.07395498392283,14,20,True,False
+All,score50_gap5,Baseline,4,311,42,269,13.504823151125402,16,20,True,False
+All,score50_gap5,Baseline,8,311,79,232,25.40192926045016,19,20,True,False
+All,score50_gap5,Funding >=25,2,15,6,9,40.0,6,20,True,False
+All,score50_gap5,Funding >=25,4,15,8,7,53.333333333333336,8,20,True,False
+All,score50_gap5,Funding >=25,8,15,12,3,80.0,10,20,True,False
+All,score50_gap5,System D >=50,2,65,4,61,6.153846153846154,3,20,True,False
+All,score50_gap5,System D >=50,4,65,8,57,12.307692307692308,4,20,True,False
+All,score50_gap5,System D >=50,8,65,21,44,32.30769230769231,8,20,True,False
+All,score50_gap5,System B >=50,2,64,4,60,6.25,3,20,True,False
+All,score50_gap5,System B >=50,4,64,8,56,12.5,5,20,True,False
+All,score50_gap5,System B >=50,8,64,20,44,31.25,10,20,True,False
+All,score50_gap5,System D >=75,2,14,0,14,0.0,0,20,True,False
+All,score50_gap5,System D >=75,4,14,0,14,0.0,0,20,True,False
+All,score50_gap5,System D >=75,8,14,2,12,14.285714285714286,1,20,True,False
+All,score50_gap5,System B >=75,2,20,0,20,0.0,0,20,True,False
+All,score50_gap5,System B >=75,4,20,0,20,0.0,0,20,True,False
+All,score50_gap5,System B >=75,8,20,3,17,15.0,2,20,True,False
+All,score50_gap5,System D elevated and rising,2,30,4,26,13.333333333333334,3,20,True,False
+All,score50_gap5,System D elevated and rising,4,30,5,25,16.666666666666668,3,20,True,False
+All,score50_gap5,System D elevated and rising,8,30,11,19,36.666666666666664,8,20,True,False
+All,score50_gap5,System B elevated and rising,2,51,5,46,9.803921568627452,3,20,True,False
+All,score50_gap5,System B elevated and rising,4,51,6,45,11.764705882352942,4,20,True,False
+All,score50_gap5,System B elevated and rising,8,51,12,39,23.529411764705884,8,20,True,False
+All,score50_gap5,System D and internal repo,2,8,0,8,0.0,0,20,True,False
+All,score50_gap5,System D and internal repo,4,8,2,6,25.0,2,20,True,False
+All,score50_gap5,System D and internal repo,8,8,5,3,62.5,3,20,True,False
+All,score50_gap5,System B and internal repo,2,7,0,7,0.0,0,20,True,False
+All,score50_gap5,System B and internal repo,4,7,2,5,28.571428571428573,2,20,True,False
+All,score50_gap5,System B and internal repo,8,7,4,3,57.142857142857146,3,20,True,False
+All,score50_gap5,System D and TI,2,5,0,5,0.0,0,20,True,False
+All,score50_gap5,System D and TI,4,5,0,5,0.0,0,20,True,False
+All,score50_gap5,System D and TI,8,5,2,3,40.0,2,20,True,False
+All,score50_gap5,Composite D >=20,2,29,1,28,3.4482758620689653,1,20,True,False
+All,score50_gap5,Composite D >=20,4,29,4,25,13.793103448275861,3,20,True,False
+All,score50_gap5,Composite D >=20,8,29,9,20,31.03448275862069,7,20,True,False
+All,score50_gap5,Composite B >=20,2,32,2,30,6.25,2,20,True,False
+All,score50_gap5,Composite B >=20,4,32,3,29,9.375,3,20,True,False
+All,score50_gap5,Composite B >=20,8,32,8,24,25.0,8,20,True,False
+All,score50_gap5,Two factors >=50,2,10,0,10,0.0,0,20,True,False
+All,score50_gap5,Two factors >=50,4,10,1,9,10.0,1,20,True,False
+All,score50_gap5,Two factors >=50,8,10,1,9,10.0,1,20,True,False
+All,score50_gap5_noncalendar,Baseline,2,311,11,300,3.536977491961415,8,10,True,False
+All,score50_gap5_noncalendar,Baseline,4,311,21,290,6.752411575562701,8,10,True,False
+All,score50_gap5_noncalendar,Baseline,8,311,42,269,13.504823151125402,10,10,True,False
+All,score50_gap5_noncalendar,Funding >=25,2,15,2,13,13.333333333333334,2,10,True,False
+All,score50_gap5_noncalendar,Funding >=25,4,15,3,12,20.0,3,10,True,False
+All,score50_gap5_noncalendar,Funding >=25,8,15,4,11,26.666666666666668,4,10,True,False
+All,score50_gap5_noncalendar,System D >=50,2,65,1,64,1.5384615384615385,1,10,True,False
+All,score50_gap5_noncalendar,System D >=50,4,65,2,63,3.076923076923077,1,10,True,False
+All,score50_gap5_noncalendar,System D >=50,8,65,7,58,10.76923076923077,3,10,True,False
+All,score50_gap5_noncalendar,System B >=50,2,64,1,63,1.5625,1,10,True,False
+All,score50_gap5_noncalendar,System B >=50,4,64,3,61,4.6875,2,10,True,False
+All,score50_gap5_noncalendar,System B >=50,8,64,7,57,10.9375,3,10,True,False
+All,score50_gap5_noncalendar,System D >=75,2,14,0,14,0.0,0,10,True,False
+All,score50_gap5_noncalendar,System D >=75,4,14,0,14,0.0,0,10,True,False
+All,score50_gap5_noncalendar,System D >=75,8,14,2,12,14.285714285714286,1,10,True,False
+All,score50_gap5_noncalendar,System B >=75,2,20,0,20,0.0,0,10,True,False
+All,score50_gap5_noncalendar,System B >=75,4,20,0,20,0.0,0,10,True,False
+All,score50_gap5_noncalendar,System B >=75,8,20,2,18,10.0,1,10,True,False
+All,score50_gap5_noncalendar,System D elevated and rising,2,30,1,29,3.3333333333333335,1,10,True,False
+All,score50_gap5_noncalendar,System D elevated and rising,4,30,1,29,3.3333333333333335,1,10,True,False
+All,score50_gap5_noncalendar,System D elevated and rising,8,30,3,27,10.0,4,10,True,False
+All,score50_gap5_noncalendar,System B elevated and rising,2,51,2,49,3.9215686274509802,1,10,True,False
+All,score50_gap5_noncalendar,System B elevated and rising,4,51,3,48,5.882352941176471,1,10,True,False
+All,score50_gap5_noncalendar,System B elevated and rising,8,51,4,47,7.8431372549019605,2,10,True,False
+All,score50_gap5_noncalendar,System D and internal repo,2,8,0,8,0.0,0,10,True,False
+All,score50_gap5_noncalendar,System D and internal repo,4,8,1,7,12.5,1,10,True,False
+All,score50_gap5_noncalendar,System D and internal repo,8,8,2,6,25.0,1,10,True,False
+All,score50_gap5_noncalendar,System B and internal repo,2,7,0,7,0.0,0,10,True,False
+All,score50_gap5_noncalendar,System B and internal repo,4,7,1,6,14.285714285714286,1,10,True,False
+All,score50_gap5_noncalendar,System B and internal repo,8,7,2,5,28.571428571428573,1,10,True,False
+All,score50_gap5_noncalendar,System D and TI,2,5,0,5,0.0,0,10,True,False
+All,score50_gap5_noncalendar,System D and TI,4,5,0,5,0.0,0,10,True,False
+All,score50_gap5_noncalendar,System D and TI,8,5,0,5,0.0,0,10,True,False
+All,score50_gap5_noncalendar,Composite D >=20,2,29,0,29,0.0,0,10,True,False
+All,score50_gap5_noncalendar,Composite D >=20,4,29,1,28,3.4482758620689653,1,10,True,False
+All,score50_gap5_noncalendar,Composite D >=20,8,29,3,26,10.344827586206897,3,10,True,False
+All,score50_gap5_noncalendar,Composite B >=20,2,32,1,31,3.125,1,10,True,False
+All,score50_gap5_noncalendar,Composite B >=20,4,32,1,31,3.125,1,10,True,False
+All,score50_gap5_noncalendar,Composite B >=20,8,32,3,29,9.375,3,10,True,False
+All,score50_gap5_noncalendar,Two factors >=50,2,10,0,10,0.0,0,10,True,False
+All,score50_gap5_noncalendar,Two factors >=50,4,10,0,10,0.0,0,10,True,False
+All,score50_gap5_noncalendar,Two factors >=50,8,10,0,10,0.0,0,10,True,False
+All,score50_gap10,Baseline,2,311,19,292,6.109324758842444,11,15,True,False
+All,score50_gap10,Baseline,4,311,39,272,12.540192926045016,12,15,True,False
+All,score50_gap10,Baseline,8,311,78,233,25.080385852090032,14,15,True,False
+All,score50_gap10,Funding >=25,2,15,4,11,26.666666666666668,4,15,True,False
+All,score50_gap10,Funding >=25,4,15,6,9,40.0,5,15,True,False
+All,score50_gap10,Funding >=25,8,15,11,4,73.33333333333333,7,15,True,False
+All,score50_gap10,System D >=50,2,65,4,61,6.153846153846154,3,15,True,False
+All,score50_gap10,System D >=50,4,65,8,57,12.307692307692308,4,15,True,False
+All,score50_gap10,System D >=50,8,65,21,44,32.30769230769231,7,15,True,False
+All,score50_gap10,System B >=50,2,64,4,60,6.25,3,15,True,False
+All,score50_gap10,System B >=50,4,64,8,56,12.5,5,15,True,False
+All,score50_gap10,System B >=50,8,64,20,44,31.25,8,15,True,False
+All,score50_gap10,System D >=75,2,14,0,14,0.0,0,15,True,False
+All,score50_gap10,System D >=75,4,14,0,14,0.0,0,15,True,False
+All,score50_gap10,System D >=75,8,14,2,12,14.285714285714286,1,15,True,False
+All,score50_gap10,System B >=75,2,20,0,20,0.0,0,15,True,False
+All,score50_gap10,System B >=75,4,20,0,20,0.0,0,15,True,False
+All,score50_gap10,System B >=75,8,20,3,17,15.0,2,15,True,False
+All,score50_gap10,System D elevated and rising,2,30,4,26,13.333333333333334,3,15,True,False
+All,score50_gap10,System D elevated and rising,4,30,5,25,16.666666666666668,3,15,True,False
+All,score50_gap10,System D elevated and rising,8,30,11,19,36.666666666666664,7,15,True,False
+All,score50_gap10,System B elevated and rising,2,51,5,46,9.803921568627452,3,15,True,False
+All,score50_gap10,System B elevated and rising,4,51,6,45,11.764705882352942,3,15,True,False
+All,score50_gap10,System B elevated and rising,8,51,12,39,23.529411764705884,7,15,True,False
+All,score50_gap10,System D and internal repo,2,8,0,8,0.0,0,15,True,False
+All,score50_gap10,System D and internal repo,4,8,2,6,25.0,2,15,True,False
+All,score50_gap10,System D and internal repo,8,8,5,3,62.5,3,15,True,False
+All,score50_gap10,System B and internal repo,2,7,0,7,0.0,0,15,True,False
+All,score50_gap10,System B and internal repo,4,7,2,5,28.571428571428573,2,15,True,False
+All,score50_gap10,System B and internal repo,8,7,4,3,57.142857142857146,3,15,True,False
+All,score50_gap10,System D and TI,2,5,0,5,0.0,0,15,True,False
+All,score50_gap10,System D and TI,4,5,0,5,0.0,0,15,True,False
+All,score50_gap10,System D and TI,8,5,2,3,40.0,2,15,True,False
+All,score50_gap10,Composite D >=20,2,29,1,28,3.4482758620689653,1,15,True,False
+All,score50_gap10,Composite D >=20,4,29,4,25,13.793103448275861,3,15,True,False
+All,score50_gap10,Composite D >=20,8,29,9,20,31.03448275862069,6,15,True,False
+All,score50_gap10,Composite B >=20,2,32,1,31,3.125,1,15,True,False
+All,score50_gap10,Composite B >=20,4,32,2,30,6.25,2,15,True,False
+All,score50_gap10,Composite B >=20,8,32,8,24,25.0,6,15,True,False
+All,score50_gap10,Two factors >=50,2,10,0,10,0.0,0,15,True,False
+All,score50_gap10,Two factors >=50,4,10,1,9,10.0,1,15,True,False
+All,score50_gap10,Two factors >=50,8,10,1,9,10.0,1,15,True,False
+All,score50_gap10_noncalendar,Baseline,2,311,9,302,2.8938906752411575,6,7,True,False
+All,score50_gap10_noncalendar,Baseline,4,311,19,292,6.109324758842444,6,7,True,False
+All,score50_gap10_noncalendar,Baseline,8,311,39,272,12.540192926045016,7,7,True,False
+All,score50_gap10_noncalendar,Funding >=25,2,15,1,14,6.666666666666667,1,7,True,False
+All,score50_gap10_noncalendar,Funding >=25,4,15,2,13,13.333333333333334,2,7,True,False
+All,score50_gap10_noncalendar,Funding >=25,8,15,3,12,20.0,3,7,True,False
+All,score50_gap10_noncalendar,System D >=50,2,65,1,64,1.5384615384615385,1,7,True,False
+All,score50_gap10_noncalendar,System D >=50,4,65,2,63,3.076923076923077,1,7,True,False
+All,score50_gap10_noncalendar,System D >=50,8,65,6,59,9.23076923076923,2,7,True,False
+All,score50_gap10_noncalendar,System B >=50,2,64,1,63,1.5625,1,7,True,False
+All,score50_gap10_noncalendar,System B >=50,4,64,3,61,4.6875,2,7,True,False
+All,score50_gap10_noncalendar,System B >=50,8,64,6,58,9.375,2,7,True,False
+All,score50_gap10_noncalendar,System D >=75,2,14,0,14,0.0,0,7,True,False
+All,score50_gap10_noncalendar,System D >=75,4,14,0,14,0.0,0,7,True,False
+All,score50_gap10_noncalendar,System D >=75,8,14,2,12,14.285714285714286,1,7,True,False
+All,score50_gap10_noncalendar,System B >=75,2,20,0,20,0.0,0,7,True,False
+All,score50_gap10_noncalendar,System B >=75,4,20,0,20,0.0,0,7,True,False
+All,score50_gap10_noncalendar,System B >=75,8,20,2,18,10.0,1,7,True,False
+All,score50_gap10_noncalendar,System D elevated and rising,2,30,1,29,3.3333333333333335,1,7,True,False
+All,score50_gap10_noncalendar,System D elevated and rising,4,30,1,29,3.3333333333333335,1,7,True,False
+All,score50_gap10_noncalendar,System D elevated and rising,8,30,3,27,10.0,3,7,True,False
+All,score50_gap10_noncalendar,System B elevated and rising,2,51,2,49,3.9215686274509802,1,7,True,False
+All,score50_gap10_noncalendar,System B elevated and rising,4,51,3,48,5.882352941176471,1,7,True,False
+All,score50_gap10_noncalendar,System B elevated and rising,8,51,4,47,7.8431372549019605,2,7,True,False
+All,score50_gap10_noncalendar,System D and internal repo,2,8,0,8,0.0,0,7,True,False
+All,score50_gap10_noncalendar,System D and internal repo,4,8,1,7,12.5,1,7,True,False
+All,score50_gap10_noncalendar,System D and internal repo,8,8,2,6,25.0,1,7,True,False
+All,score50_gap10_noncalendar,System B and internal repo,2,7,0,7,0.0,0,7,True,False
+All,score50_gap10_noncalendar,System B and internal repo,4,7,1,6,14.285714285714286,1,7,True,False
+All,score50_gap10_noncalendar,System B and internal repo,8,7,2,5,28.571428571428573,1,7,True,False
+All,score50_gap10_noncalendar,System D and TI,2,5,0,5,0.0,0,7,True,False
+All,score50_gap10_noncalendar,System D and TI,4,5,0,5,0.0,0,7,True,False
+All,score50_gap10_noncalendar,System D and TI,8,5,0,5,0.0,0,7,True,False
+All,score50_gap10_noncalendar,Composite D >=20,2,29,0,29,0.0,0,7,True,False
+All,score50_gap10_noncalendar,Composite D >=20,4,29,1,28,3.4482758620689653,1,7,True,False
+All,score50_gap10_noncalendar,Composite D >=20,8,29,3,26,10.344827586206897,3,7,True,False
+All,score50_gap10_noncalendar,Composite B >=20,2,32,0,32,0.0,0,7,True,False
+All,score50_gap10_noncalendar,Composite B >=20,4,32,0,32,0.0,0,7,True,False
+All,score50_gap10_noncalendar,Composite B >=20,8,32,2,30,6.25,2,7,True,False
+All,score50_gap10_noncalendar,Two factors >=50,2,10,0,10,0.0,0,7,True,False
+All,score50_gap10_noncalendar,Two factors >=50,4,10,0,10,0.0,0,7,True,False
+All,score50_gap10_noncalendar,Two factors >=50,8,10,0,10,0.0,0,7,True,False
+All,spread6bp_gap10,Baseline,2,311,19,292,6.109324758842444,11,15,True,False
+All,spread6bp_gap10,Baseline,4,311,39,272,12.540192926045016,12,15,True,False
+All,spread6bp_gap10,Baseline,8,311,78,233,25.080385852090032,14,15,True,False
+All,spread6bp_gap10,Funding >=25,2,15,4,11,26.666666666666668,4,15,True,False
+All,spread6bp_gap10,Funding >=25,4,15,6,9,40.0,5,15,True,False
+All,spread6bp_gap10,Funding >=25,8,15,11,4,73.33333333333333,7,15,True,False
+All,spread6bp_gap10,System D >=50,2,65,4,61,6.153846153846154,3,15,True,False
+All,spread6bp_gap10,System D >=50,4,65,8,57,12.307692307692308,4,15,True,False
+All,spread6bp_gap10,System D >=50,8,65,21,44,32.30769230769231,7,15,True,False
+All,spread6bp_gap10,System B >=50,2,64,4,60,6.25,3,15,True,False
+All,spread6bp_gap10,System B >=50,4,64,8,56,12.5,5,15,True,False
+All,spread6bp_gap10,System B >=50,8,64,20,44,31.25,8,15,True,False
+All,spread6bp_gap10,System D >=75,2,14,0,14,0.0,0,15,True,False
+All,spread6bp_gap10,System D >=75,4,14,0,14,0.0,0,15,True,False
+All,spread6bp_gap10,System D >=75,8,14,2,12,14.285714285714286,1,15,True,False
+All,spread6bp_gap10,System B >=75,2,20,0,20,0.0,0,15,True,False
+All,spread6bp_gap10,System B >=75,4,20,0,20,0.0,0,15,True,False
+All,spread6bp_gap10,System B >=75,8,20,3,17,15.0,2,15,True,False
+All,spread6bp_gap10,System D elevated and rising,2,30,4,26,13.333333333333334,3,15,True,False
+All,spread6bp_gap10,System D elevated and rising,4,30,5,25,16.666666666666668,3,15,True,False
+All,spread6bp_gap10,System D elevated and rising,8,30,11,19,36.666666666666664,7,15,True,False
+All,spread6bp_gap10,System B elevated and rising,2,51,5,46,9.803921568627452,3,15,True,False
+All,spread6bp_gap10,System B elevated and rising,4,51,6,45,11.764705882352942,3,15,True,False
+All,spread6bp_gap10,System B elevated and rising,8,51,12,39,23.529411764705884,7,15,True,False
+All,spread6bp_gap10,System D and internal repo,2,8,0,8,0.0,0,15,True,False
+All,spread6bp_gap10,System D and internal repo,4,8,2,6,25.0,2,15,True,False
+All,spread6bp_gap10,System D and internal repo,8,8,5,3,62.5,3,15,True,False
+All,spread6bp_gap10,System B and internal repo,2,7,0,7,0.0,0,15,True,False
+All,spread6bp_gap10,System B and internal repo,4,7,2,5,28.571428571428573,2,15,True,False
+All,spread6bp_gap10,System B and internal repo,8,7,4,3,57.142857142857146,3,15,True,False
+All,spread6bp_gap10,System D and TI,2,5,0,5,0.0,0,15,True,False
+All,spread6bp_gap10,System D and TI,4,5,0,5,0.0,0,15,True,False
+All,spread6bp_gap10,System D and TI,8,5,2,3,40.0,2,15,True,False
+All,spread6bp_gap10,Composite D >=20,2,29,1,28,3.4482758620689653,1,15,True,False
+All,spread6bp_gap10,Composite D >=20,4,29,4,25,13.793103448275861,3,15,True,False
+All,spread6bp_gap10,Composite D >=20,8,29,9,20,31.03448275862069,6,15,True,False
+All,spread6bp_gap10,Composite B >=20,2,32,1,31,3.125,1,15,True,False
+All,spread6bp_gap10,Composite B >=20,4,32,2,30,6.25,2,15,True,False
+All,spread6bp_gap10,Composite B >=20,8,32,8,24,25.0,6,15,True,False
+All,spread6bp_gap10,Two factors >=50,2,10,0,10,0.0,0,15,True,False
+All,spread6bp_gap10,Two factors >=50,4,10,1,9,10.0,1,15,True,False
+All,spread6bp_gap10,Two factors >=50,8,10,1,9,10.0,1,15,True,False
+All,spread6bp_gap10_noncalendar,Baseline,2,311,9,302,2.8938906752411575,6,7,True,False
+All,spread6bp_gap10_noncalendar,Baseline,4,311,19,292,6.109324758842444,6,7,True,False
+All,spread6bp_gap10_noncalendar,Baseline,8,311,39,272,12.540192926045016,7,7,True,False
+All,spread6bp_gap10_noncalendar,Funding >=25,2,15,1,14,6.666666666666667,1,7,True,False
+All,spread6bp_gap10_noncalendar,Funding >=25,4,15,2,13,13.333333333333334,2,7,True,False
+All,spread6bp_gap10_noncalendar,Funding >=25,8,15,3,12,20.0,3,7,True,False
+All,spread6bp_gap10_noncalendar,System D >=50,2,65,1,64,1.5384615384615385,1,7,True,False
+All,spread6bp_gap10_noncalendar,System D >=50,4,65,2,63,3.076923076923077,1,7,True,False
+All,spread6bp_gap10_noncalendar,System D >=50,8,65,6,59,9.23076923076923,2,7,True,False
+All,spread6bp_gap10_noncalendar,System B >=50,2,64,1,63,1.5625,1,7,True,False
+All,spread6bp_gap10_noncalendar,System B >=50,4,64,3,61,4.6875,2,7,True,False
+All,spread6bp_gap10_noncalendar,System B >=50,8,64,6,58,9.375,2,7,True,False
+All,spread6bp_gap10_noncalendar,System D >=75,2,14,0,14,0.0,0,7,True,False
+All,spread6bp_gap10_noncalendar,System D >=75,4,14,0,14,0.0,0,7,True,False
+All,spread6bp_gap10_noncalendar,System D >=75,8,14,2,12,14.285714285714286,1,7,True,False
+All,spread6bp_gap10_noncalendar,System B >=75,2,20,0,20,0.0,0,7,True,False
+All,spread6bp_gap10_noncalendar,System B >=75,4,20,0,20,0.0,0,7,True,False
+All,spread6bp_gap10_noncalendar,System B >=75,8,20,2,18,10.0,1,7,True,False
+All,spread6bp_gap10_noncalendar,System D elevated and rising,2,30,1,29,3.3333333333333335,1,7,True,False
+All,spread6bp_gap10_noncalendar,System D elevated and rising,4,30,1,29,3.3333333333333335,1,7,True,False
+All,spread6bp_gap10_noncalendar,System D elevated and rising,8,30,3,27,10.0,3,7,True,False
+All,spread6bp_gap10_noncalendar,System B elevated and rising,2,51,2,49,3.9215686274509802,1,7,True,False
+All,spread6bp_gap10_noncalendar,System B elevated and rising,4,51,3,48,5.882352941176471,1,7,True,False
+All,spread6bp_gap10_noncalendar,System B elevated and rising,8,51,4,47,7.8431372549019605,2,7,True,False
+All,spread6bp_gap10_noncalendar,System D and internal repo,2,8,0,8,0.0,0,7,True,False
+All,spread6bp_gap10_noncalendar,System D and internal repo,4,8,1,7,12.5,1,7,True,False
+All,spread6bp_gap10_noncalendar,System D and internal repo,8,8,2,6,25.0,1,7,True,False
+All,spread6bp_gap10_noncalendar,System B and internal repo,2,7,0,7,0.0,0,7,True,False
+All,spread6bp_gap10_noncalendar,System B and internal repo,4,7,1,6,14.285714285714286,1,7,True,False
+All,spread6bp_gap10_noncalendar,System B and internal repo,8,7,2,5,28.571428571428573,1,7,True,False
+All,spread6bp_gap10_noncalendar,System D and TI,2,5,0,5,0.0,0,7,True,False
+All,spread6bp_gap10_noncalendar,System D and TI,4,5,0,5,0.0,0,7,True,False
+All,spread6bp_gap10_noncalendar,System D and TI,8,5,0,5,0.0,0,7,True,False
+All,spread6bp_gap10_noncalendar,Composite D >=20,2,29,0,29,0.0,0,7,True,False
+All,spread6bp_gap10_noncalendar,Composite D >=20,4,29,1,28,3.4482758620689653,1,7,True,False
+All,spread6bp_gap10_noncalendar,Composite D >=20,8,29,3,26,10.344827586206897,3,7,True,False
+All,spread6bp_gap10_noncalendar,Composite B >=20,2,32,0,32,0.0,0,7,True,False
+All,spread6bp_gap10_noncalendar,Composite B >=20,4,32,0,32,0.0,0,7,True,False
+All,spread6bp_gap10_noncalendar,Composite B >=20,8,32,2,30,6.25,2,7,True,False
+All,spread6bp_gap10_noncalendar,Two factors >=50,2,10,0,10,0.0,0,7,True,False
+All,spread6bp_gap10_noncalendar,Two factors >=50,4,10,0,10,0.0,0,7,True,False
+All,spread6bp_gap10_noncalendar,Two factors >=50,8,10,0,10,0.0,0,7,True,False
+All,spread10bp_gap10,Baseline,2,311,11,300,3.536977491961415,7,13,True,False
+All,spread10bp_gap10,Baseline,4,311,25,286,8.038585209003216,10,13,True,False
+All,spread10bp_gap10,Baseline,8,311,47,264,15.112540192926046,12,13,True,False
+All,spread10bp_gap10,Funding >=25,2,15,1,14,6.666666666666667,1,13,True,False
+All,spread10bp_gap10,Funding >=25,4,15,2,13,13.333333333333334,2,13,True,False
+All,spread10bp_gap10,Funding >=25,8,15,4,11,26.666666666666668,4,13,True,False
+All,spread10bp_gap10,System D >=50,2,65,1,64,1.5384615384615385,1,13,True,False
+All,spread10bp_gap10,System D >=50,4,65,5,60,7.6923076923076925,2,13,True,False
+All,spread10bp_gap10,System D >=50,8,65,10,55,15.384615384615385,6,13,True,False
+All,spread10bp_gap10,System B >=50,2,64,2,62,3.125,1,13,True,False
+All,spread10bp_gap10,System B >=50,4,64,4,60,6.25,2,13,True,False
+All,spread10bp_gap10,System B >=50,8,64,7,57,10.9375,5,13,True,False
+All,spread10bp_gap10,System D >=75,2,14,0,14,0.0,0,13,True,False
+All,spread10bp_gap10,System D >=75,4,14,0,14,0.0,0,13,True,False
+All,spread10bp_gap10,System D >=75,8,14,0,14,0.0,0,13,True,False
+All,spread10bp_gap10,System B >=75,2,20,0,20,0.0,0,13,True,False
+All,spread10bp_gap10,System B >=75,4,20,0,20,0.0,0,13,True,False
+All,spread10bp_gap10,System B >=75,8,20,0,20,0.0,0,13,True,False
+All,spread10bp_gap10,System D elevated and rising,2,30,1,29,3.3333333333333335,1,13,True,False
+All,spread10bp_gap10,System D elevated and rising,4,30,4,26,13.333333333333334,3,13,True,False
+All,spread10bp_gap10,System D elevated and rising,8,30,7,23,23.333333333333332,6,13,True,False
+All,spread10bp_gap10,System B elevated and rising,2,51,2,49,3.9215686274509802,1,13,True,False
+All,spread10bp_gap10,System B elevated and rising,4,51,3,48,5.882352941176471,2,13,True,False
+All,spread10bp_gap10,System B elevated and rising,8,51,5,46,9.803921568627452,5,13,True,False
+All,spread10bp_gap10,System D and internal repo,2,8,0,8,0.0,0,13,True,False
+All,spread10bp_gap10,System D and internal repo,4,8,1,7,12.5,1,13,True,False
+All,spread10bp_gap10,System D and internal repo,8,8,3,5,37.5,2,13,True,False
+All,spread10bp_gap10,System B and internal repo,2,7,0,7,0.0,0,13,True,False
+All,spread10bp_gap10,System B and internal repo,4,7,1,6,14.285714285714286,1,13,True,False
+All,spread10bp_gap10,System B and internal repo,8,7,2,5,28.571428571428573,2,13,True,False
+All,spread10bp_gap10,System D and TI,2,5,0,5,0.0,0,13,True,False
+All,spread10bp_gap10,System D and TI,4,5,0,5,0.0,0,13,True,False
+All,spread10bp_gap10,System D and TI,8,5,1,4,20.0,1,13,True,False
+All,spread10bp_gap10,Composite D >=20,2,29,1,28,3.4482758620689653,1,13,True,False
+All,spread10bp_gap10,Composite D >=20,4,29,4,25,13.793103448275861,3,13,True,False
+All,spread10bp_gap10,Composite D >=20,8,29,7,22,24.137931034482758,6,13,True,False
+All,spread10bp_gap10,Composite B >=20,2,32,1,31,3.125,1,13,True,False
+All,spread10bp_gap10,Composite B >=20,4,32,3,29,9.375,3,13,True,False
+All,spread10bp_gap10,Composite B >=20,8,32,5,27,15.625,5,13,True,False
+All,spread10bp_gap10,Two factors >=50,2,10,0,10,0.0,0,13,True,False
+All,spread10bp_gap10,Two factors >=50,4,10,1,9,10.0,1,13,True,False
+All,spread10bp_gap10,Two factors >=50,8,10,1,9,10.0,2,13,True,False
+All,spread10bp_gap10_noncalendar,Baseline,2,311,2,309,0.6430868167202572,1,4,True,False
+All,spread10bp_gap10_noncalendar,Baseline,4,311,8,303,2.572347266881029,3,4,True,False
+All,spread10bp_gap10_noncalendar,Baseline,8,311,20,291,6.430868167202572,4,4,True,False
+All,spread10bp_gap10_noncalendar,Funding >=25,2,15,0,15,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,Funding >=25,4,15,0,15,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,Funding >=25,8,15,1,14,6.666666666666667,1,4,True,False
+All,spread10bp_gap10_noncalendar,System D >=50,2,65,0,65,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,System D >=50,4,65,2,63,3.076923076923077,1,4,True,False
+All,spread10bp_gap10_noncalendar,System D >=50,8,65,3,62,4.615384615384615,2,4,True,False
+All,spread10bp_gap10_noncalendar,System B >=50,2,64,0,64,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,System B >=50,4,64,1,63,1.5625,1,4,True,False
+All,spread10bp_gap10_noncalendar,System B >=50,8,64,2,62,3.125,2,4,True,False
+All,spread10bp_gap10_noncalendar,System D >=75,2,14,0,14,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,System D >=75,4,14,0,14,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,System D >=75,8,14,0,14,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,System B >=75,2,20,0,20,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,System B >=75,4,20,0,20,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,System B >=75,8,20,0,20,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,System D elevated and rising,2,30,0,30,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,System D elevated and rising,4,30,3,27,10.0,2,4,True,False
+All,spread10bp_gap10_noncalendar,System D elevated and rising,8,30,4,26,13.333333333333334,2,4,True,False
+All,spread10bp_gap10_noncalendar,System B elevated and rising,2,51,0,51,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,System B elevated and rising,4,51,1,50,1.9607843137254901,1,4,True,False
+All,spread10bp_gap10_noncalendar,System B elevated and rising,8,51,1,50,1.9607843137254901,1,4,True,False
+All,spread10bp_gap10_noncalendar,System D and internal repo,2,8,0,8,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,System D and internal repo,4,8,0,8,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,System D and internal repo,8,8,0,8,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,System B and internal repo,2,7,0,7,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,System B and internal repo,4,7,0,7,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,System B and internal repo,8,7,0,7,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,System D and TI,2,5,0,5,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,System D and TI,4,5,0,5,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,System D and TI,8,5,0,5,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,Composite D >=20,2,29,0,29,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,Composite D >=20,4,29,0,29,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,Composite D >=20,8,29,1,28,3.4482758620689653,1,4,True,False
+All,spread10bp_gap10_noncalendar,Composite B >=20,2,32,0,32,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,Composite B >=20,4,32,0,32,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,Composite B >=20,8,32,0,32,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,Two factors >=50,2,10,0,10,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,Two factors >=50,4,10,0,10,0.0,0,4,True,False
+All,spread10bp_gap10_noncalendar,Two factors >=50,8,10,0,10,0.0,0,4,True,False
+All,spread10bp_persistent_gap10,Baseline,2,311,5,306,1.607717041800643,3,6,True,False
+All,spread10bp_persistent_gap10,Baseline,4,311,12,299,3.8585209003215435,4,6,True,False
+All,spread10bp_persistent_gap10,Baseline,8,311,32,279,10.289389067524116,6,6,True,False
+All,spread10bp_persistent_gap10,Funding >=25,2,15,1,14,6.666666666666667,1,6,True,False
+All,spread10bp_persistent_gap10,Funding >=25,4,15,1,14,6.666666666666667,1,6,True,False
+All,spread10bp_persistent_gap10,Funding >=25,8,15,3,12,20.0,2,6,True,False
+All,spread10bp_persistent_gap10,System D >=50,2,65,1,64,1.5384615384615385,1,6,True,False
+All,spread10bp_persistent_gap10,System D >=50,4,65,3,62,4.615384615384615,1,6,True,False
+All,spread10bp_persistent_gap10,System D >=50,8,65,10,55,15.384615384615385,5,6,True,False
+All,spread10bp_persistent_gap10,System B >=50,2,64,2,62,3.125,1,6,True,False
+All,spread10bp_persistent_gap10,System B >=50,4,64,3,61,4.6875,1,6,True,False
+All,spread10bp_persistent_gap10,System B >=50,8,64,7,57,10.9375,4,6,True,False
+All,spread10bp_persistent_gap10,System D >=75,2,14,0,14,0.0,0,6,True,False
+All,spread10bp_persistent_gap10,System D >=75,4,14,0,14,0.0,0,6,True,False
+All,spread10bp_persistent_gap10,System D >=75,8,14,0,14,0.0,0,6,True,False
+All,spread10bp_persistent_gap10,System B >=75,2,20,0,20,0.0,0,6,True,False
+All,spread10bp_persistent_gap10,System B >=75,4,20,0,20,0.0,0,6,True,False
+All,spread10bp_persistent_gap10,System B >=75,8,20,0,20,0.0,0,6,True,False
+All,spread10bp_persistent_gap10,System D elevated and rising,2,30,1,29,3.3333333333333335,1,6,True,False
+All,spread10bp_persistent_gap10,System D elevated and rising,4,30,2,28,6.666666666666667,2,6,True,False
+All,spread10bp_persistent_gap10,System D elevated and rising,8,30,7,23,23.333333333333332,5,6,True,False
+All,spread10bp_persistent_gap10,System B elevated and rising,2,51,2,49,3.9215686274509802,1,6,True,False
+All,spread10bp_persistent_gap10,System B elevated and rising,4,51,2,49,3.9215686274509802,1,6,True,False
+All,spread10bp_persistent_gap10,System B elevated and rising,8,51,5,46,9.803921568627452,4,6,True,False
+All,spread10bp_persistent_gap10,System D and internal repo,2,8,0,8,0.0,0,6,True,False
+All,spread10bp_persistent_gap10,System D and internal repo,4,8,1,7,12.5,1,6,True,False
+All,spread10bp_persistent_gap10,System D and internal repo,8,8,3,5,37.5,2,6,True,False
+All,spread10bp_persistent_gap10,System B and internal repo,2,7,0,7,0.0,0,6,True,False
+All,spread10bp_persistent_gap10,System B and internal repo,4,7,1,6,14.285714285714286,1,6,True,False
+All,spread10bp_persistent_gap10,System B and internal repo,8,7,2,5,28.571428571428573,2,6,True,False
+All,spread10bp_persistent_gap10,System D and TI,2,5,0,5,0.0,0,6,True,False
+All,spread10bp_persistent_gap10,System D and TI,4,5,0,5,0.0,0,6,True,False
+All,spread10bp_persistent_gap10,System D and TI,8,5,1,4,20.0,1,6,True,False
+All,spread10bp_persistent_gap10,Composite D >=20,2,29,1,28,3.4482758620689653,1,6,True,False
+All,spread10bp_persistent_gap10,Composite D >=20,4,29,3,26,10.344827586206897,2,6,True,False
+All,spread10bp_persistent_gap10,Composite D >=20,8,29,6,23,20.689655172413794,3,6,True,False
+All,spread10bp_persistent_gap10,Composite B >=20,2,32,1,31,3.125,1,6,True,False
+All,spread10bp_persistent_gap10,Composite B >=20,4,32,2,30,6.25,2,6,True,False
+All,spread10bp_persistent_gap10,Composite B >=20,8,32,4,28,12.5,2,6,True,False
+All,spread10bp_persistent_gap10,Two factors >=50,2,10,0,10,0.0,0,6,True,False
+All,spread10bp_persistent_gap10,Two factors >=50,4,10,1,9,10.0,1,6,True,False
+All,spread10bp_persistent_gap10,Two factors >=50,8,10,1,9,10.0,1,6,True,False
+All,spread10bp_persistent_gap10_noncalendar,Baseline,2,311,0,311,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,Baseline,4,311,2,309,0.6430868167202572,1,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,Baseline,8,311,7,304,2.2508038585209005,2,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,Funding >=25,2,15,0,15,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,Funding >=25,4,15,0,15,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,Funding >=25,8,15,1,14,6.666666666666667,1,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System D >=50,2,65,0,65,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System D >=50,4,65,0,65,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System D >=50,8,65,1,64,1.5384615384615385,1,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System B >=50,2,64,0,64,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System B >=50,4,64,0,64,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System B >=50,8,64,1,63,1.5625,1,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System D >=75,2,14,0,14,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System D >=75,4,14,0,14,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System D >=75,8,14,0,14,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System B >=75,2,20,0,20,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System B >=75,4,20,0,20,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System B >=75,8,20,0,20,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System D elevated and rising,2,30,0,30,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System D elevated and rising,4,30,1,29,3.3333333333333335,1,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System D elevated and rising,8,30,1,29,3.3333333333333335,1,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System B elevated and rising,2,51,0,51,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System B elevated and rising,4,51,0,51,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System B elevated and rising,8,51,0,51,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System D and internal repo,2,8,0,8,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System D and internal repo,4,8,0,8,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System D and internal repo,8,8,0,8,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System B and internal repo,2,7,0,7,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System B and internal repo,4,7,0,7,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System B and internal repo,8,7,0,7,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System D and TI,2,5,0,5,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System D and TI,4,5,0,5,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,System D and TI,8,5,0,5,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,Composite D >=20,2,29,0,29,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,Composite D >=20,4,29,0,29,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,Composite D >=20,8,29,1,28,3.4482758620689653,1,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,Composite B >=20,2,32,0,32,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,Composite B >=20,4,32,0,32,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,Composite B >=20,8,32,0,32,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,Two factors >=50,2,10,0,10,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,Two factors >=50,4,10,0,10,0.0,0,2,True,False
+All,spread10bp_persistent_gap10_noncalendar,Two factors >=50,8,10,0,10,0.0,0,2,True,False
+Noncalendar origins,score50_original,Baseline,2,248,16,232,6.451612903225806,14,33,True,False
+Noncalendar origins,score50_original,Baseline,4,248,33,215,13.306451612903226,20,33,True,False
+Noncalendar origins,score50_original,Baseline,8,248,64,184,25.806451612903224,29,33,True,False
+Noncalendar origins,score50_original,Funding >=25,2,9,4,5,44.44444444444444,5,33,True,False
+Noncalendar origins,score50_original,Funding >=25,4,9,6,3,66.66666666666667,7,33,True,False
+Noncalendar origins,score50_original,Funding >=25,8,9,9,0,100.0,12,33,True,False
+Noncalendar origins,score50_original,System D >=50,2,53,3,50,5.660377358490566,4,33,True,False
+Noncalendar origins,score50_original,System D >=50,4,53,6,47,11.320754716981131,5,33,True,False
+Noncalendar origins,score50_original,System D >=50,8,53,18,35,33.9622641509434,15,33,True,False
+Noncalendar origins,score50_original,System B >=50,2,49,3,46,6.122448979591836,3,33,True,False
+Noncalendar origins,score50_original,System B >=50,4,49,5,44,10.204081632653061,4,33,True,False
+Noncalendar origins,score50_original,System B >=50,8,49,16,33,32.6530612244898,10,33,True,False
+Noncalendar origins,score50_original,System D >=75,2,11,0,11,0.0,0,33,True,False
+Noncalendar origins,score50_original,System D >=75,4,11,0,11,0.0,0,33,True,False
+Noncalendar origins,score50_original,System D >=75,8,11,1,10,9.090909090909092,2,33,True,False
+Noncalendar origins,score50_original,System B >=75,2,16,0,16,0.0,0,33,True,False
+Noncalendar origins,score50_original,System B >=75,4,16,0,16,0.0,0,33,True,False
+Noncalendar origins,score50_original,System B >=75,8,16,2,14,12.5,3,33,True,False
+Noncalendar origins,score50_original,System D elevated and rising,2,23,2,21,8.695652173913043,2,33,True,False
+Noncalendar origins,score50_original,System D elevated and rising,4,23,3,20,13.043478260869565,2,33,True,False
+Noncalendar origins,score50_original,System D elevated and rising,8,23,9,14,39.130434782608695,11,33,True,False
+Noncalendar origins,score50_original,System B elevated and rising,2,40,4,36,10.0,2,33,True,False
+Noncalendar origins,score50_original,System B elevated and rising,4,40,4,36,10.0,3,33,True,False
+Noncalendar origins,score50_original,System B elevated and rising,8,40,10,30,25.0,8,33,True,False
+Noncalendar origins,score50_original,System D and internal repo,2,5,0,5,0.0,0,33,True,False
+Noncalendar origins,score50_original,System D and internal repo,4,5,1,4,20.0,1,33,True,False
+Noncalendar origins,score50_original,System D and internal repo,8,5,3,2,60.0,2,33,True,False
+Noncalendar origins,score50_original,System B and internal repo,2,4,0,4,0.0,0,33,True,False
+Noncalendar origins,score50_original,System B and internal repo,4,4,1,3,25.0,1,33,True,False
+Noncalendar origins,score50_original,System B and internal repo,8,4,2,2,50.0,2,33,True,False
+Noncalendar origins,score50_original,System D and TI,2,4,0,4,0.0,0,33,True,False
+Noncalendar origins,score50_original,System D and TI,4,4,0,4,0.0,0,33,True,False
+Noncalendar origins,score50_original,System D and TI,8,4,2,2,50.0,2,33,True,False
+Noncalendar origins,score50_original,Composite D >=20,2,22,0,22,0.0,0,33,True,False
+Noncalendar origins,score50_original,Composite D >=20,4,22,3,19,13.636363636363637,3,33,True,False
+Noncalendar origins,score50_original,Composite D >=20,8,22,7,15,31.818181818181817,9,33,True,False
+Noncalendar origins,score50_original,Composite B >=20,2,24,1,23,4.166666666666667,1,33,True,False
+Noncalendar origins,score50_original,Composite B >=20,4,24,2,22,8.333333333333334,2,33,True,False
+Noncalendar origins,score50_original,Composite B >=20,8,24,6,18,25.0,7,33,True,False
+Noncalendar origins,score50_original,Two factors >=50,2,8,0,8,0.0,0,33,True,False
+Noncalendar origins,score50_original,Two factors >=50,4,8,1,7,12.5,1,33,True,False
+Noncalendar origins,score50_original,Two factors >=50,8,8,1,7,12.5,2,33,True,False
+Noncalendar origins,score50_original_noncalendar,Baseline,2,248,10,238,4.032258064516129,8,20,True,False
+Noncalendar origins,score50_original_noncalendar,Baseline,4,248,20,228,8.064516129032258,11,20,True,False
+Noncalendar origins,score50_original_noncalendar,Baseline,8,248,45,203,18.14516129032258,17,20,True,False
+Noncalendar origins,score50_original_noncalendar,Funding >=25,2,9,3,6,33.333333333333336,3,20,True,False
+Noncalendar origins,score50_original_noncalendar,Funding >=25,4,9,4,5,44.44444444444444,4,20,True,False
+Noncalendar origins,score50_original_noncalendar,Funding >=25,8,9,5,4,55.55555555555556,7,20,True,False
+Noncalendar origins,score50_original_noncalendar,System D >=50,2,53,1,52,1.8867924528301887,1,20,True,False
+Noncalendar origins,score50_original_noncalendar,System D >=50,4,53,1,52,1.8867924528301887,1,20,True,False
+Noncalendar origins,score50_original_noncalendar,System D >=50,8,53,8,45,15.09433962264151,7,20,True,False
+Noncalendar origins,score50_original_noncalendar,System B >=50,2,49,1,48,2.0408163265306123,1,20,True,False
+Noncalendar origins,score50_original_noncalendar,System B >=50,4,49,1,48,2.0408163265306123,1,20,True,False
+Noncalendar origins,score50_original_noncalendar,System B >=50,8,49,6,43,12.244897959183673,3,20,True,False
+Noncalendar origins,score50_original_noncalendar,System D >=75,2,11,0,11,0.0,0,20,True,False
+Noncalendar origins,score50_original_noncalendar,System D >=75,4,11,0,11,0.0,0,20,True,False
+Noncalendar origins,score50_original_noncalendar,System D >=75,8,11,1,10,9.090909090909092,1,20,True,False
+Noncalendar origins,score50_original_noncalendar,System B >=75,2,16,0,16,0.0,0,20,True,False
+Noncalendar origins,score50_original_noncalendar,System B >=75,4,16,0,16,0.0,0,20,True,False
+Noncalendar origins,score50_original_noncalendar,System B >=75,8,16,1,15,6.25,1,20,True,False
+Noncalendar origins,score50_original_noncalendar,System D elevated and rising,2,23,0,23,0.0,0,20,True,False
+Noncalendar origins,score50_original_noncalendar,System D elevated and rising,4,23,0,23,0.0,0,20,True,False
+Noncalendar origins,score50_original_noncalendar,System D elevated and rising,8,23,6,17,26.08695652173913,6,20,True,False
+Noncalendar origins,score50_original_noncalendar,System B elevated and rising,2,40,2,38,5.0,1,20,True,False
+Noncalendar origins,score50_original_noncalendar,System B elevated and rising,4,40,2,38,5.0,1,20,True,False
+Noncalendar origins,score50_original_noncalendar,System B elevated and rising,8,40,5,35,12.5,3,20,True,False
+Noncalendar origins,score50_original_noncalendar,System D and internal repo,2,5,0,5,0.0,0,20,True,False
+Noncalendar origins,score50_original_noncalendar,System D and internal repo,4,5,0,5,0.0,0,20,True,False
+Noncalendar origins,score50_original_noncalendar,System D and internal repo,8,5,0,5,0.0,0,20,True,False
+Noncalendar origins,score50_original_noncalendar,System B and internal repo,2,4,0,4,0.0,0,20,True,False
+Noncalendar origins,score50_original_noncalendar,System B and internal repo,4,4,0,4,0.0,0,20,True,False
+Noncalendar origins,score50_original_noncalendar,System B and internal repo,8,4,0,4,0.0,0,20,True,False
+Noncalendar origins,score50_original_noncalendar,System D and TI,2,4,0,4,0.0,0,20,True,False
+Noncalendar origins,score50_original_noncalendar,System D and TI,4,4,0,4,0.0,0,20,True,False
+Noncalendar origins,score50_original_noncalendar,System D and TI,8,4,0,4,0.0,0,20,True,False
+Noncalendar origins,score50_original_noncalendar,Composite D >=20,2,22,0,22,0.0,0,20,True,False
+Noncalendar origins,score50_original_noncalendar,Composite D >=20,4,22,1,21,4.545454545454546,1,20,True,False
+Noncalendar origins,score50_original_noncalendar,Composite D >=20,8,22,3,19,13.636363636363637,5,20,True,False
+Noncalendar origins,score50_original_noncalendar,Composite B >=20,2,24,1,23,4.166666666666667,1,20,True,False
+Noncalendar origins,score50_original_noncalendar,Composite B >=20,4,24,1,23,4.166666666666667,1,20,True,False
+Noncalendar origins,score50_original_noncalendar,Composite B >=20,8,24,2,22,8.333333333333334,2,20,True,False
+Noncalendar origins,score50_original_noncalendar,Two factors >=50,2,8,0,8,0.0,0,20,True,False
+Noncalendar origins,score50_original_noncalendar,Two factors >=50,4,8,0,8,0.0,0,20,True,False
+Noncalendar origins,score50_original_noncalendar,Two factors >=50,8,8,1,7,12.5,1,20,True,False
+Noncalendar origins,score50_gap5,Baseline,2,248,16,232,6.451612903225806,12,20,True,False
+Noncalendar origins,score50_gap5,Baseline,4,248,33,215,13.306451612903226,16,20,True,False
+Noncalendar origins,score50_gap5,Baseline,8,248,64,184,25.806451612903224,19,20,True,False
+Noncalendar origins,score50_gap5,Funding >=25,2,9,4,5,44.44444444444444,4,20,True,False
+Noncalendar origins,score50_gap5,Funding >=25,4,9,6,3,66.66666666666667,6,20,True,False
+Noncalendar origins,score50_gap5,Funding >=25,8,9,9,0,100.0,9,20,True,False
+Noncalendar origins,score50_gap5,System D >=50,2,53,3,50,5.660377358490566,3,20,True,False
+Noncalendar origins,score50_gap5,System D >=50,4,53,6,47,11.320754716981131,4,20,True,False
+Noncalendar origins,score50_gap5,System D >=50,8,53,18,35,33.9622641509434,8,20,True,False
+Noncalendar origins,score50_gap5,System B >=50,2,49,3,46,6.122448979591836,2,20,True,False
+Noncalendar origins,score50_gap5,System B >=50,4,49,5,44,10.204081632653061,3,20,True,False
+Noncalendar origins,score50_gap5,System B >=50,8,49,16,33,32.6530612244898,7,20,True,False
+Noncalendar origins,score50_gap5,System D >=75,2,11,0,11,0.0,0,20,True,False
+Noncalendar origins,score50_gap5,System D >=75,4,11,0,11,0.0,0,20,True,False
+Noncalendar origins,score50_gap5,System D >=75,8,11,1,10,9.090909090909092,1,20,True,False
+Noncalendar origins,score50_gap5,System B >=75,2,16,0,16,0.0,0,20,True,False
+Noncalendar origins,score50_gap5,System B >=75,4,16,0,16,0.0,0,20,True,False
+Noncalendar origins,score50_gap5,System B >=75,8,16,2,14,12.5,2,20,True,False
+Noncalendar origins,score50_gap5,System D elevated and rising,2,23,2,21,8.695652173913043,2,20,True,False
+Noncalendar origins,score50_gap5,System D elevated and rising,4,23,3,20,13.043478260869565,2,20,True,False
+Noncalendar origins,score50_gap5,System D elevated and rising,8,23,9,14,39.130434782608695,6,20,True,False
+Noncalendar origins,score50_gap5,System B elevated and rising,2,40,4,36,10.0,2,20,True,False
+Noncalendar origins,score50_gap5,System B elevated and rising,4,40,4,36,10.0,3,20,True,False
+Noncalendar origins,score50_gap5,System B elevated and rising,8,40,10,30,25.0,7,20,True,False
+Noncalendar origins,score50_gap5,System D and internal repo,2,5,0,5,0.0,0,20,True,False
+Noncalendar origins,score50_gap5,System D and internal repo,4,5,1,4,20.0,1,20,True,False
+Noncalendar origins,score50_gap5,System D and internal repo,8,5,3,2,60.0,2,20,True,False
+Noncalendar origins,score50_gap5,System B and internal repo,2,4,0,4,0.0,0,20,True,False
+Noncalendar origins,score50_gap5,System B and internal repo,4,4,1,3,25.0,1,20,True,False
+Noncalendar origins,score50_gap5,System B and internal repo,8,4,2,2,50.0,2,20,True,False
+Noncalendar origins,score50_gap5,System D and TI,2,4,0,4,0.0,0,20,True,False
+Noncalendar origins,score50_gap5,System D and TI,4,4,0,4,0.0,0,20,True,False
+Noncalendar origins,score50_gap5,System D and TI,8,4,2,2,50.0,2,20,True,False
+Noncalendar origins,score50_gap5,Composite D >=20,2,22,0,22,0.0,0,20,True,False
+Noncalendar origins,score50_gap5,Composite D >=20,4,22,3,19,13.636363636363637,3,20,True,False
+Noncalendar origins,score50_gap5,Composite D >=20,8,22,7,15,31.818181818181817,6,20,True,False
+Noncalendar origins,score50_gap5,Composite B >=20,2,24,1,23,4.166666666666667,1,20,True,False
+Noncalendar origins,score50_gap5,Composite B >=20,4,24,2,22,8.333333333333334,2,20,True,False
+Noncalendar origins,score50_gap5,Composite B >=20,8,24,6,18,25.0,7,20,True,False
+Noncalendar origins,score50_gap5,Two factors >=50,2,8,0,8,0.0,0,20,True,False
+Noncalendar origins,score50_gap5,Two factors >=50,4,8,1,7,12.5,1,20,True,False
+Noncalendar origins,score50_gap5,Two factors >=50,8,8,1,7,12.5,1,20,True,False
+Noncalendar origins,score50_gap5_noncalendar,Baseline,2,248,9,239,3.629032258064516,7,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,Baseline,4,248,16,232,6.451612903225806,8,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,Baseline,8,248,34,214,13.709677419354838,10,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,Funding >=25,2,9,2,7,22.22222222222222,2,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,Funding >=25,4,9,3,6,33.333333333333336,3,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,Funding >=25,8,9,4,5,44.44444444444444,4,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System D >=50,2,53,1,52,1.8867924528301887,1,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System D >=50,4,53,1,52,1.8867924528301887,1,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System D >=50,8,53,5,48,9.433962264150944,3,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System B >=50,2,49,1,48,2.0408163265306123,1,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System B >=50,4,49,1,48,2.0408163265306123,1,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System B >=50,8,49,4,45,8.16326530612245,2,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System D >=75,2,11,0,11,0.0,0,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System D >=75,4,11,0,11,0.0,0,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System D >=75,8,11,1,10,9.090909090909092,1,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System B >=75,2,16,0,16,0.0,0,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System B >=75,4,16,0,16,0.0,0,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System B >=75,8,16,1,15,6.25,1,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System D elevated and rising,2,23,0,23,0.0,0,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System D elevated and rising,4,23,0,23,0.0,0,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System D elevated and rising,8,23,2,21,8.695652173913043,2,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System B elevated and rising,2,40,2,38,5.0,1,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System B elevated and rising,4,40,2,38,5.0,1,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System B elevated and rising,8,40,3,37,7.5,2,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System D and internal repo,2,5,0,5,0.0,0,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System D and internal repo,4,5,0,5,0.0,0,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System D and internal repo,8,5,0,5,0.0,0,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System B and internal repo,2,4,0,4,0.0,0,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System B and internal repo,4,4,0,4,0.0,0,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System B and internal repo,8,4,0,4,0.0,0,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System D and TI,2,4,0,4,0.0,0,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System D and TI,4,4,0,4,0.0,0,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,System D and TI,8,4,0,4,0.0,0,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,Composite D >=20,2,22,0,22,0.0,0,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,Composite D >=20,4,22,1,21,4.545454545454546,1,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,Composite D >=20,8,22,2,20,9.090909090909092,2,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,Composite B >=20,2,24,1,23,4.166666666666667,1,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,Composite B >=20,4,24,1,23,4.166666666666667,1,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,Composite B >=20,8,24,2,22,8.333333333333334,2,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,Two factors >=50,2,8,0,8,0.0,0,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,Two factors >=50,4,8,0,8,0.0,0,10,True,False
+Noncalendar origins,score50_gap5_noncalendar,Two factors >=50,8,8,0,8,0.0,0,10,True,False
+Noncalendar origins,score50_gap10,Baseline,2,248,14,234,5.645161290322581,10,15,True,False
+Noncalendar origins,score50_gap10,Baseline,4,248,31,217,12.5,12,15,True,False
+Noncalendar origins,score50_gap10,Baseline,8,248,64,184,25.806451612903224,14,15,True,False
+Noncalendar origins,score50_gap10,Funding >=25,2,9,3,6,33.333333333333336,3,15,True,False
+Noncalendar origins,score50_gap10,Funding >=25,4,9,5,4,55.55555555555556,4,15,True,False
+Noncalendar origins,score50_gap10,Funding >=25,8,9,9,0,100.0,7,15,True,False
+Noncalendar origins,score50_gap10,System D >=50,2,53,3,50,5.660377358490566,3,15,True,False
+Noncalendar origins,score50_gap10,System D >=50,4,53,6,47,11.320754716981131,4,15,True,False
+Noncalendar origins,score50_gap10,System D >=50,8,53,18,35,33.9622641509434,7,15,True,False
+Noncalendar origins,score50_gap10,System B >=50,2,49,3,46,6.122448979591836,2,15,True,False
+Noncalendar origins,score50_gap10,System B >=50,4,49,5,44,10.204081632653061,3,15,True,False
+Noncalendar origins,score50_gap10,System B >=50,8,49,16,33,32.6530612244898,6,15,True,False
+Noncalendar origins,score50_gap10,System D >=75,2,11,0,11,0.0,0,15,True,False
+Noncalendar origins,score50_gap10,System D >=75,4,11,0,11,0.0,0,15,True,False
+Noncalendar origins,score50_gap10,System D >=75,8,11,1,10,9.090909090909092,1,15,True,False
+Noncalendar origins,score50_gap10,System B >=75,2,16,0,16,0.0,0,15,True,False
+Noncalendar origins,score50_gap10,System B >=75,4,16,0,16,0.0,0,15,True,False
+Noncalendar origins,score50_gap10,System B >=75,8,16,2,14,12.5,2,15,True,False
+Noncalendar origins,score50_gap10,System D elevated and rising,2,23,2,21,8.695652173913043,2,15,True,False
+Noncalendar origins,score50_gap10,System D elevated and rising,4,23,3,20,13.043478260869565,2,15,True,False
+Noncalendar origins,score50_gap10,System D elevated and rising,8,23,9,14,39.130434782608695,6,15,True,False
+Noncalendar origins,score50_gap10,System B elevated and rising,2,40,4,36,10.0,2,15,True,False
+Noncalendar origins,score50_gap10,System B elevated and rising,4,40,4,36,10.0,2,15,True,False
+Noncalendar origins,score50_gap10,System B elevated and rising,8,40,10,30,25.0,6,15,True,False
+Noncalendar origins,score50_gap10,System D and internal repo,2,5,0,5,0.0,0,15,True,False
+Noncalendar origins,score50_gap10,System D and internal repo,4,5,1,4,20.0,1,15,True,False
+Noncalendar origins,score50_gap10,System D and internal repo,8,5,3,2,60.0,2,15,True,False
+Noncalendar origins,score50_gap10,System B and internal repo,2,4,0,4,0.0,0,15,True,False
+Noncalendar origins,score50_gap10,System B and internal repo,4,4,1,3,25.0,1,15,True,False
+Noncalendar origins,score50_gap10,System B and internal repo,8,4,2,2,50.0,2,15,True,False
+Noncalendar origins,score50_gap10,System D and TI,2,4,0,4,0.0,0,15,True,False
+Noncalendar origins,score50_gap10,System D and TI,4,4,0,4,0.0,0,15,True,False
+Noncalendar origins,score50_gap10,System D and TI,8,4,2,2,50.0,2,15,True,False
+Noncalendar origins,score50_gap10,Composite D >=20,2,22,0,22,0.0,0,15,True,False
+Noncalendar origins,score50_gap10,Composite D >=20,4,22,3,19,13.636363636363637,3,15,True,False
+Noncalendar origins,score50_gap10,Composite D >=20,8,22,7,15,31.818181818181817,5,15,True,False
+Noncalendar origins,score50_gap10,Composite B >=20,2,24,0,24,0.0,0,15,True,False
+Noncalendar origins,score50_gap10,Composite B >=20,4,24,1,23,4.166666666666667,1,15,True,False
+Noncalendar origins,score50_gap10,Composite B >=20,8,24,6,18,25.0,5,15,True,False
+Noncalendar origins,score50_gap10,Two factors >=50,2,8,0,8,0.0,0,15,True,False
+Noncalendar origins,score50_gap10,Two factors >=50,4,8,1,7,12.5,1,15,True,False
+Noncalendar origins,score50_gap10,Two factors >=50,8,8,1,7,12.5,1,15,True,False
+Noncalendar origins,score50_gap10_noncalendar,Baseline,2,248,7,241,2.8225806451612905,5,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,Baseline,4,248,14,234,5.645161290322581,6,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,Baseline,8,248,31,217,12.5,7,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,Funding >=25,2,9,1,8,11.11111111111111,1,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,Funding >=25,4,9,2,7,22.22222222222222,2,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,Funding >=25,8,9,3,6,33.333333333333336,3,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System D >=50,2,53,1,52,1.8867924528301887,1,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System D >=50,4,53,1,52,1.8867924528301887,1,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System D >=50,8,53,4,49,7.547169811320755,2,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System B >=50,2,49,1,48,2.0408163265306123,1,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System B >=50,4,49,1,48,2.0408163265306123,1,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System B >=50,8,49,3,46,6.122448979591836,1,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System D >=75,2,11,0,11,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System D >=75,4,11,0,11,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System D >=75,8,11,1,10,9.090909090909092,1,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System B >=75,2,16,0,16,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System B >=75,4,16,0,16,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System B >=75,8,16,1,15,6.25,1,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System D elevated and rising,2,23,0,23,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System D elevated and rising,4,23,0,23,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System D elevated and rising,8,23,2,21,8.695652173913043,2,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System B elevated and rising,2,40,2,38,5.0,1,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System B elevated and rising,4,40,2,38,5.0,1,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System B elevated and rising,8,40,3,37,7.5,2,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System D and internal repo,2,5,0,5,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System D and internal repo,4,5,0,5,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System D and internal repo,8,5,0,5,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System B and internal repo,2,4,0,4,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System B and internal repo,4,4,0,4,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System B and internal repo,8,4,0,4,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System D and TI,2,4,0,4,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System D and TI,4,4,0,4,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,System D and TI,8,4,0,4,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,Composite D >=20,2,22,0,22,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,Composite D >=20,4,22,1,21,4.545454545454546,1,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,Composite D >=20,8,22,2,20,9.090909090909092,2,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,Composite B >=20,2,24,0,24,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,Composite B >=20,4,24,0,24,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,Composite B >=20,8,24,1,23,4.166666666666667,1,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,Two factors >=50,2,8,0,8,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,Two factors >=50,4,8,0,8,0.0,0,7,True,False
+Noncalendar origins,score50_gap10_noncalendar,Two factors >=50,8,8,0,8,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10,Baseline,2,248,14,234,5.645161290322581,10,15,True,False
+Noncalendar origins,spread6bp_gap10,Baseline,4,248,31,217,12.5,12,15,True,False
+Noncalendar origins,spread6bp_gap10,Baseline,8,248,64,184,25.806451612903224,14,15,True,False
+Noncalendar origins,spread6bp_gap10,Funding >=25,2,9,3,6,33.333333333333336,3,15,True,False
+Noncalendar origins,spread6bp_gap10,Funding >=25,4,9,5,4,55.55555555555556,4,15,True,False
+Noncalendar origins,spread6bp_gap10,Funding >=25,8,9,9,0,100.0,7,15,True,False
+Noncalendar origins,spread6bp_gap10,System D >=50,2,53,3,50,5.660377358490566,3,15,True,False
+Noncalendar origins,spread6bp_gap10,System D >=50,4,53,6,47,11.320754716981131,4,15,True,False
+Noncalendar origins,spread6bp_gap10,System D >=50,8,53,18,35,33.9622641509434,7,15,True,False
+Noncalendar origins,spread6bp_gap10,System B >=50,2,49,3,46,6.122448979591836,2,15,True,False
+Noncalendar origins,spread6bp_gap10,System B >=50,4,49,5,44,10.204081632653061,3,15,True,False
+Noncalendar origins,spread6bp_gap10,System B >=50,8,49,16,33,32.6530612244898,6,15,True,False
+Noncalendar origins,spread6bp_gap10,System D >=75,2,11,0,11,0.0,0,15,True,False
+Noncalendar origins,spread6bp_gap10,System D >=75,4,11,0,11,0.0,0,15,True,False
+Noncalendar origins,spread6bp_gap10,System D >=75,8,11,1,10,9.090909090909092,1,15,True,False
+Noncalendar origins,spread6bp_gap10,System B >=75,2,16,0,16,0.0,0,15,True,False
+Noncalendar origins,spread6bp_gap10,System B >=75,4,16,0,16,0.0,0,15,True,False
+Noncalendar origins,spread6bp_gap10,System B >=75,8,16,2,14,12.5,2,15,True,False
+Noncalendar origins,spread6bp_gap10,System D elevated and rising,2,23,2,21,8.695652173913043,2,15,True,False
+Noncalendar origins,spread6bp_gap10,System D elevated and rising,4,23,3,20,13.043478260869565,2,15,True,False
+Noncalendar origins,spread6bp_gap10,System D elevated and rising,8,23,9,14,39.130434782608695,6,15,True,False
+Noncalendar origins,spread6bp_gap10,System B elevated and rising,2,40,4,36,10.0,2,15,True,False
+Noncalendar origins,spread6bp_gap10,System B elevated and rising,4,40,4,36,10.0,2,15,True,False
+Noncalendar origins,spread6bp_gap10,System B elevated and rising,8,40,10,30,25.0,6,15,True,False
+Noncalendar origins,spread6bp_gap10,System D and internal repo,2,5,0,5,0.0,0,15,True,False
+Noncalendar origins,spread6bp_gap10,System D and internal repo,4,5,1,4,20.0,1,15,True,False
+Noncalendar origins,spread6bp_gap10,System D and internal repo,8,5,3,2,60.0,2,15,True,False
+Noncalendar origins,spread6bp_gap10,System B and internal repo,2,4,0,4,0.0,0,15,True,False
+Noncalendar origins,spread6bp_gap10,System B and internal repo,4,4,1,3,25.0,1,15,True,False
+Noncalendar origins,spread6bp_gap10,System B and internal repo,8,4,2,2,50.0,2,15,True,False
+Noncalendar origins,spread6bp_gap10,System D and TI,2,4,0,4,0.0,0,15,True,False
+Noncalendar origins,spread6bp_gap10,System D and TI,4,4,0,4,0.0,0,15,True,False
+Noncalendar origins,spread6bp_gap10,System D and TI,8,4,2,2,50.0,2,15,True,False
+Noncalendar origins,spread6bp_gap10,Composite D >=20,2,22,0,22,0.0,0,15,True,False
+Noncalendar origins,spread6bp_gap10,Composite D >=20,4,22,3,19,13.636363636363637,3,15,True,False
+Noncalendar origins,spread6bp_gap10,Composite D >=20,8,22,7,15,31.818181818181817,5,15,True,False
+Noncalendar origins,spread6bp_gap10,Composite B >=20,2,24,0,24,0.0,0,15,True,False
+Noncalendar origins,spread6bp_gap10,Composite B >=20,4,24,1,23,4.166666666666667,1,15,True,False
+Noncalendar origins,spread6bp_gap10,Composite B >=20,8,24,6,18,25.0,5,15,True,False
+Noncalendar origins,spread6bp_gap10,Two factors >=50,2,8,0,8,0.0,0,15,True,False
+Noncalendar origins,spread6bp_gap10,Two factors >=50,4,8,1,7,12.5,1,15,True,False
+Noncalendar origins,spread6bp_gap10,Two factors >=50,8,8,1,7,12.5,1,15,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,Baseline,2,248,7,241,2.8225806451612905,5,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,Baseline,4,248,14,234,5.645161290322581,6,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,Baseline,8,248,31,217,12.5,7,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,Funding >=25,2,9,1,8,11.11111111111111,1,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,Funding >=25,4,9,2,7,22.22222222222222,2,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,Funding >=25,8,9,3,6,33.333333333333336,3,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System D >=50,2,53,1,52,1.8867924528301887,1,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System D >=50,4,53,1,52,1.8867924528301887,1,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System D >=50,8,53,4,49,7.547169811320755,2,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System B >=50,2,49,1,48,2.0408163265306123,1,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System B >=50,4,49,1,48,2.0408163265306123,1,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System B >=50,8,49,3,46,6.122448979591836,1,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System D >=75,2,11,0,11,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System D >=75,4,11,0,11,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System D >=75,8,11,1,10,9.090909090909092,1,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System B >=75,2,16,0,16,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System B >=75,4,16,0,16,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System B >=75,8,16,1,15,6.25,1,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System D elevated and rising,2,23,0,23,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System D elevated and rising,4,23,0,23,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System D elevated and rising,8,23,2,21,8.695652173913043,2,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System B elevated and rising,2,40,2,38,5.0,1,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System B elevated and rising,4,40,2,38,5.0,1,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System B elevated and rising,8,40,3,37,7.5,2,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System D and internal repo,2,5,0,5,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System D and internal repo,4,5,0,5,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System D and internal repo,8,5,0,5,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System B and internal repo,2,4,0,4,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System B and internal repo,4,4,0,4,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System B and internal repo,8,4,0,4,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System D and TI,2,4,0,4,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System D and TI,4,4,0,4,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,System D and TI,8,4,0,4,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,Composite D >=20,2,22,0,22,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,Composite D >=20,4,22,1,21,4.545454545454546,1,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,Composite D >=20,8,22,2,20,9.090909090909092,2,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,Composite B >=20,2,24,0,24,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,Composite B >=20,4,24,0,24,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,Composite B >=20,8,24,1,23,4.166666666666667,1,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,Two factors >=50,2,8,0,8,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,Two factors >=50,4,8,0,8,0.0,0,7,True,False
+Noncalendar origins,spread6bp_gap10_noncalendar,Two factors >=50,8,8,0,8,0.0,0,7,True,False
+Noncalendar origins,spread10bp_gap10,Baseline,2,248,8,240,3.225806451612903,6,13,True,False
+Noncalendar origins,spread10bp_gap10,Baseline,4,248,20,228,8.064516129032258,10,13,True,False
+Noncalendar origins,spread10bp_gap10,Baseline,8,248,38,210,15.32258064516129,12,13,True,False
+Noncalendar origins,spread10bp_gap10,Funding >=25,2,9,0,9,0.0,0,13,True,False
+Noncalendar origins,spread10bp_gap10,Funding >=25,4,9,1,8,11.11111111111111,1,13,True,False
+Noncalendar origins,spread10bp_gap10,Funding >=25,8,9,3,6,33.333333333333336,3,13,True,False
+Noncalendar origins,spread10bp_gap10,System D >=50,2,53,1,52,1.8867924528301887,1,13,True,False
+Noncalendar origins,spread10bp_gap10,System D >=50,4,53,4,49,7.547169811320755,2,13,True,False
+Noncalendar origins,spread10bp_gap10,System D >=50,8,53,9,44,16.9811320754717,6,13,True,False
+Noncalendar origins,spread10bp_gap10,System B >=50,2,49,2,47,4.081632653061225,1,13,True,False
+Noncalendar origins,spread10bp_gap10,System B >=50,4,49,3,46,6.122448979591836,1,13,True,False
+Noncalendar origins,spread10bp_gap10,System B >=50,8,49,6,43,12.244897959183673,3,13,True,False
+Noncalendar origins,spread10bp_gap10,System D >=75,2,11,0,11,0.0,0,13,True,False
+Noncalendar origins,spread10bp_gap10,System D >=75,4,11,0,11,0.0,0,13,True,False
+Noncalendar origins,spread10bp_gap10,System D >=75,8,11,0,11,0.0,0,13,True,False
+Noncalendar origins,spread10bp_gap10,System B >=75,2,16,0,16,0.0,0,13,True,False
+Noncalendar origins,spread10bp_gap10,System B >=75,4,16,0,16,0.0,0,13,True,False
+Noncalendar origins,spread10bp_gap10,System B >=75,8,16,0,16,0.0,0,13,True,False
+Noncalendar origins,spread10bp_gap10,System D elevated and rising,2,23,1,22,4.3478260869565215,1,13,True,False
+Noncalendar origins,spread10bp_gap10,System D elevated and rising,4,23,2,21,8.695652173913043,2,13,True,False
+Noncalendar origins,spread10bp_gap10,System D elevated and rising,8,23,5,18,21.73913043478261,5,13,True,False
+Noncalendar origins,spread10bp_gap10,System B elevated and rising,2,40,2,38,5.0,1,13,True,False
+Noncalendar origins,spread10bp_gap10,System B elevated and rising,4,40,2,38,5.0,1,13,True,False
+Noncalendar origins,spread10bp_gap10,System B elevated and rising,8,40,4,36,10.0,3,13,True,False
+Noncalendar origins,spread10bp_gap10,System D and internal repo,2,5,0,5,0.0,0,13,True,False
+Noncalendar origins,spread10bp_gap10,System D and internal repo,4,5,1,4,20.0,1,13,True,False
+Noncalendar origins,spread10bp_gap10,System D and internal repo,8,5,3,2,60.0,2,13,True,False
+Noncalendar origins,spread10bp_gap10,System B and internal repo,2,4,0,4,0.0,0,13,True,False
+Noncalendar origins,spread10bp_gap10,System B and internal repo,4,4,1,3,25.0,1,13,True,False
+Noncalendar origins,spread10bp_gap10,System B and internal repo,8,4,2,2,50.0,2,13,True,False
+Noncalendar origins,spread10bp_gap10,System D and TI,2,4,0,4,0.0,0,13,True,False
+Noncalendar origins,spread10bp_gap10,System D and TI,4,4,0,4,0.0,0,13,True,False
+Noncalendar origins,spread10bp_gap10,System D and TI,8,4,1,3,25.0,1,13,True,False
+Noncalendar origins,spread10bp_gap10,Composite D >=20,2,22,0,22,0.0,0,13,True,False
+Noncalendar origins,spread10bp_gap10,Composite D >=20,4,22,3,19,13.636363636363637,3,13,True,False
+Noncalendar origins,spread10bp_gap10,Composite D >=20,8,22,6,16,27.272727272727273,6,13,True,False
+Noncalendar origins,spread10bp_gap10,Composite B >=20,2,24,0,24,0.0,0,13,True,False
+Noncalendar origins,spread10bp_gap10,Composite B >=20,4,24,2,22,8.333333333333334,2,13,True,False
+Noncalendar origins,spread10bp_gap10,Composite B >=20,8,24,4,20,16.666666666666668,4,13,True,False
+Noncalendar origins,spread10bp_gap10,Two factors >=50,2,8,0,8,0.0,0,13,True,False
+Noncalendar origins,spread10bp_gap10,Two factors >=50,4,8,1,7,12.5,1,13,True,False
+Noncalendar origins,spread10bp_gap10,Two factors >=50,8,8,1,7,12.5,2,13,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,Baseline,2,248,1,247,0.4032258064516129,1,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,Baseline,4,248,5,243,2.0161290322580645,3,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,Baseline,8,248,16,232,6.451612903225806,4,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,Funding >=25,2,9,0,9,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,Funding >=25,4,9,0,9,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,Funding >=25,8,9,1,8,11.11111111111111,1,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System D >=50,2,53,0,53,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System D >=50,4,53,1,52,1.8867924528301887,1,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System D >=50,8,53,2,51,3.7735849056603774,2,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System B >=50,2,49,0,49,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System B >=50,4,49,0,49,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System B >=50,8,49,1,48,2.0408163265306123,1,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System D >=75,2,11,0,11,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System D >=75,4,11,0,11,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System D >=75,8,11,0,11,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System B >=75,2,16,0,16,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System B >=75,4,16,0,16,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System B >=75,8,16,0,16,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System D elevated and rising,2,23,0,23,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System D elevated and rising,4,23,1,22,4.3478260869565215,1,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System D elevated and rising,8,23,2,21,8.695652173913043,1,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System B elevated and rising,2,40,0,40,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System B elevated and rising,4,40,0,40,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System B elevated and rising,8,40,0,40,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System D and internal repo,2,5,0,5,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System D and internal repo,4,5,0,5,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System D and internal repo,8,5,0,5,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System B and internal repo,2,4,0,4,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System B and internal repo,4,4,0,4,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System B and internal repo,8,4,0,4,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System D and TI,2,4,0,4,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System D and TI,4,4,0,4,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,System D and TI,8,4,0,4,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,Composite D >=20,2,22,0,22,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,Composite D >=20,4,22,0,22,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,Composite D >=20,8,22,1,21,4.545454545454546,1,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,Composite B >=20,2,24,0,24,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,Composite B >=20,4,24,0,24,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,Composite B >=20,8,24,0,24,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,Two factors >=50,2,8,0,8,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,Two factors >=50,4,8,0,8,0.0,0,4,True,False
+Noncalendar origins,spread10bp_gap10_noncalendar,Two factors >=50,8,8,0,8,0.0,0,4,True,False
+Noncalendar origins,spread10bp_persistent_gap10,Baseline,2,248,4,244,1.6129032258064515,3,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,Baseline,4,248,10,238,4.032258064516129,4,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,Baseline,8,248,26,222,10.483870967741936,6,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,Funding >=25,2,9,0,9,0.0,0,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,Funding >=25,4,9,0,9,0.0,0,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,Funding >=25,8,9,2,7,22.22222222222222,2,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System D >=50,2,53,1,52,1.8867924528301887,1,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System D >=50,4,53,3,50,5.660377358490566,1,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System D >=50,8,53,9,44,16.9811320754717,5,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System B >=50,2,49,2,47,4.081632653061225,1,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System B >=50,4,49,3,46,6.122448979591836,1,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System B >=50,8,49,6,43,12.244897959183673,3,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System D >=75,2,11,0,11,0.0,0,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System D >=75,4,11,0,11,0.0,0,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System D >=75,8,11,0,11,0.0,0,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System B >=75,2,16,0,16,0.0,0,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System B >=75,4,16,0,16,0.0,0,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System B >=75,8,16,0,16,0.0,0,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System D elevated and rising,2,23,1,22,4.3478260869565215,1,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System D elevated and rising,4,23,1,22,4.3478260869565215,1,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System D elevated and rising,8,23,5,18,21.73913043478261,4,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System B elevated and rising,2,40,2,38,5.0,1,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System B elevated and rising,4,40,2,38,5.0,1,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System B elevated and rising,8,40,4,36,10.0,3,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System D and internal repo,2,5,0,5,0.0,0,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System D and internal repo,4,5,1,4,20.0,1,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System D and internal repo,8,5,3,2,60.0,2,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System B and internal repo,2,4,0,4,0.0,0,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System B and internal repo,4,4,1,3,25.0,1,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System B and internal repo,8,4,2,2,50.0,2,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System D and TI,2,4,0,4,0.0,0,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System D and TI,4,4,0,4,0.0,0,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,System D and TI,8,4,1,3,25.0,1,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,Composite D >=20,2,22,0,22,0.0,0,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,Composite D >=20,4,22,2,20,9.090909090909092,2,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,Composite D >=20,8,22,5,17,22.727272727272727,3,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,Composite B >=20,2,24,0,24,0.0,0,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,Composite B >=20,4,24,1,23,4.166666666666667,1,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,Composite B >=20,8,24,3,21,12.5,2,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,Two factors >=50,2,8,0,8,0.0,0,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,Two factors >=50,4,8,1,7,12.5,1,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10,Two factors >=50,8,8,1,7,12.5,1,6,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,Baseline,2,248,0,248,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,Baseline,4,248,1,247,0.4032258064516129,1,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,Baseline,8,248,6,242,2.4193548387096775,2,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,Funding >=25,2,9,0,9,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,Funding >=25,4,9,0,9,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,Funding >=25,8,9,1,8,11.11111111111111,1,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System D >=50,2,53,0,53,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System D >=50,4,53,0,53,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System D >=50,8,53,1,52,1.8867924528301887,1,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System B >=50,2,49,0,49,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System B >=50,4,49,0,49,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System B >=50,8,49,1,48,2.0408163265306123,1,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System D >=75,2,11,0,11,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System D >=75,4,11,0,11,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System D >=75,8,11,0,11,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System B >=75,2,16,0,16,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System B >=75,4,16,0,16,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System B >=75,8,16,0,16,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System D elevated and rising,2,23,0,23,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System D elevated and rising,4,23,0,23,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System D elevated and rising,8,23,0,23,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System B elevated and rising,2,40,0,40,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System B elevated and rising,4,40,0,40,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System B elevated and rising,8,40,0,40,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System D and internal repo,2,5,0,5,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System D and internal repo,4,5,0,5,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System D and internal repo,8,5,0,5,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System B and internal repo,2,4,0,4,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System B and internal repo,4,4,0,4,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System B and internal repo,8,4,0,4,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System D and TI,2,4,0,4,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System D and TI,4,4,0,4,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,System D and TI,8,4,0,4,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,Composite D >=20,2,22,0,22,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,Composite D >=20,4,22,0,22,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,Composite D >=20,8,22,1,21,4.545454545454546,1,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,Composite B >=20,2,24,0,24,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,Composite B >=20,4,24,0,24,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,Composite B >=20,8,24,0,24,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,Two factors >=50,2,8,0,8,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,Two factors >=50,4,8,0,8,0.0,0,2,True,False
+Noncalendar origins,spread10bp_persistent_gap10_noncalendar,Two factors >=50,8,8,0,8,0.0,0,2,True,False
+2019-2022,score50_original,Baseline,2,167,9,158,5.389221556886228,6,33,True,False
+2019-2022,score50_original,Baseline,4,167,17,150,10.179640718562874,10,33,True,False
+2019-2022,score50_original,Baseline,8,167,29,138,17.365269461077844,10,33,True,False
+2019-2022,score50_original,Funding >=25,2,8,4,4,50.0,4,33,True,False
+2019-2022,score50_original,Funding >=25,4,8,6,2,75.0,7,33,True,False
+2019-2022,score50_original,Funding >=25,8,8,7,1,87.5,9,33,True,False
+2019-2022,score50_original,System D >=50,2,4,0,4,0.0,0,33,True,False
+2019-2022,score50_original,System D >=50,4,4,0,4,0.0,0,33,True,False
+2019-2022,score50_original,System D >=50,8,4,1,3,25.0,1,33,True,False
+2019-2022,score50_original,System B >=50,2,11,0,11,0.0,0,33,True,False
+2019-2022,score50_original,System B >=50,4,11,0,11,0.0,0,33,True,False
+2019-2022,score50_original,System B >=50,8,11,2,9,18.181818181818183,2,33,True,False
+2019-2022,score50_original,System D >=75,2,0,0,0,,0,33,True,False
+2019-2022,score50_original,System D >=75,4,0,0,0,,0,33,True,False
+2019-2022,score50_original,System D >=75,8,0,0,0,,0,33,True,False
+2019-2022,score50_original,System B >=75,2,2,0,2,0.0,0,33,True,False
+2019-2022,score50_original,System B >=75,4,2,0,2,0.0,0,33,True,False
+2019-2022,score50_original,System B >=75,8,2,0,2,0.0,0,33,True,False
+2019-2022,score50_original,System D elevated and rising,2,7,1,6,14.285714285714286,1,33,True,False
+2019-2022,score50_original,System D elevated and rising,4,7,1,6,14.285714285714286,3,33,True,False
+2019-2022,score50_original,System D elevated and rising,8,7,2,5,28.571428571428573,5,33,True,False
+2019-2022,score50_original,System B elevated and rising,2,15,0,15,0.0,0,33,True,False
+2019-2022,score50_original,System B elevated and rising,4,15,0,15,0.0,0,33,True,False
+2019-2022,score50_original,System B elevated and rising,8,15,1,14,6.666666666666667,1,33,True,False
+2019-2022,score50_original,System D and internal repo,2,2,0,2,0.0,0,33,True,False
+2019-2022,score50_original,System D and internal repo,4,2,0,2,0.0,0,33,True,False
+2019-2022,score50_original,System D and internal repo,8,2,1,1,50.0,1,33,True,False
+2019-2022,score50_original,System B and internal repo,2,4,0,4,0.0,0,33,True,False
+2019-2022,score50_original,System B and internal repo,4,4,0,4,0.0,0,33,True,False
+2019-2022,score50_original,System B and internal repo,8,4,1,3,25.0,1,33,True,False
+2019-2022,score50_original,System D and TI,2,1,0,1,0.0,0,33,True,False
+2019-2022,score50_original,System D and TI,4,1,0,1,0.0,0,33,True,False
+2019-2022,score50_original,System D and TI,8,1,0,1,0.0,0,33,True,False
+2019-2022,score50_original,Composite D >=20,2,16,1,15,6.25,1,33,True,False
+2019-2022,score50_original,Composite D >=20,4,16,3,13,18.75,3,33,True,False
+2019-2022,score50_original,Composite D >=20,8,16,5,11,31.25,7,33,True,False
+2019-2022,score50_original,Composite B >=20,2,19,2,17,10.526315789473685,2,33,True,False
+2019-2022,score50_original,Composite B >=20,4,19,2,17,10.526315789473685,3,33,True,False
+2019-2022,score50_original,Composite B >=20,8,19,4,15,21.05263157894737,6,33,True,False
+2019-2022,score50_original,Two factors >=50,2,9,0,9,0.0,0,33,True,False
+2019-2022,score50_original,Two factors >=50,4,9,1,8,11.11111111111111,1,33,True,False
+2019-2022,score50_original,Two factors >=50,8,9,1,8,11.11111111111111,2,33,True,False
+2019-2022,score50_original_noncalendar,Baseline,2,167,5,162,2.9940119760479043,4,20,True,False
+2019-2022,score50_original_noncalendar,Baseline,4,167,12,155,7.18562874251497,7,20,True,False
+2019-2022,score50_original_noncalendar,Baseline,8,167,23,144,13.77245508982036,7,20,True,False
+2019-2022,score50_original_noncalendar,Funding >=25,2,8,2,6,25.0,2,20,True,False
+2019-2022,score50_original_noncalendar,Funding >=25,4,8,4,4,50.0,4,20,True,False
+2019-2022,score50_original_noncalendar,Funding >=25,8,8,4,4,50.0,6,20,True,False
+2019-2022,score50_original_noncalendar,System D >=50,2,4,0,4,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System D >=50,4,4,0,4,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System D >=50,8,4,0,4,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System B >=50,2,11,0,11,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System B >=50,4,11,0,11,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System B >=50,8,11,0,11,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System D >=75,2,0,0,0,,0,20,True,False
+2019-2022,score50_original_noncalendar,System D >=75,4,0,0,0,,0,20,True,False
+2019-2022,score50_original_noncalendar,System D >=75,8,0,0,0,,0,20,True,False
+2019-2022,score50_original_noncalendar,System B >=75,2,2,0,2,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System B >=75,4,2,0,2,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System B >=75,8,2,0,2,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System D elevated and rising,2,7,1,6,14.285714285714286,1,20,True,False
+2019-2022,score50_original_noncalendar,System D elevated and rising,4,7,1,6,14.285714285714286,3,20,True,False
+2019-2022,score50_original_noncalendar,System D elevated and rising,8,7,1,6,14.285714285714286,4,20,True,False
+2019-2022,score50_original_noncalendar,System B elevated and rising,2,15,0,15,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System B elevated and rising,4,15,0,15,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System B elevated and rising,8,15,0,15,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System D and internal repo,2,2,0,2,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System D and internal repo,4,2,0,2,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System D and internal repo,8,2,0,2,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System B and internal repo,2,4,0,4,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System B and internal repo,4,4,0,4,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System B and internal repo,8,4,0,4,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System D and TI,2,1,0,1,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System D and TI,4,1,0,1,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,System D and TI,8,1,0,1,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,Composite D >=20,2,16,0,16,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,Composite D >=20,4,16,2,14,12.5,2,20,True,False
+2019-2022,score50_original_noncalendar,Composite D >=20,8,16,4,12,25.0,5,20,True,False
+2019-2022,score50_original_noncalendar,Composite B >=20,2,19,1,18,5.2631578947368425,1,20,True,False
+2019-2022,score50_original_noncalendar,Composite B >=20,4,19,2,17,10.526315789473685,2,20,True,False
+2019-2022,score50_original_noncalendar,Composite B >=20,8,19,3,16,15.789473684210526,3,20,True,False
+2019-2022,score50_original_noncalendar,Two factors >=50,2,9,0,9,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,Two factors >=50,4,9,0,9,0.0,0,20,True,False
+2019-2022,score50_original_noncalendar,Two factors >=50,8,9,1,8,11.11111111111111,1,20,True,False
+2019-2022,score50_gap5,Baseline,2,167,9,158,5.389221556886228,6,20,True,False
+2019-2022,score50_gap5,Baseline,4,167,17,150,10.179640718562874,7,20,True,False
+2019-2022,score50_gap5,Baseline,8,167,29,138,17.365269461077844,7,20,True,False
+2019-2022,score50_gap5,Funding >=25,2,8,4,4,50.0,4,20,True,False
+2019-2022,score50_gap5,Funding >=25,4,8,6,2,75.0,6,20,True,False
+2019-2022,score50_gap5,Funding >=25,8,8,7,1,87.5,6,20,True,False
+2019-2022,score50_gap5,System D >=50,2,4,0,4,0.0,0,20,True,False
+2019-2022,score50_gap5,System D >=50,4,4,0,4,0.0,0,20,True,False
+2019-2022,score50_gap5,System D >=50,8,4,1,3,25.0,1,20,True,False
+2019-2022,score50_gap5,System B >=50,2,11,0,11,0.0,0,20,True,False
+2019-2022,score50_gap5,System B >=50,4,11,0,11,0.0,0,20,True,False
+2019-2022,score50_gap5,System B >=50,8,11,2,9,18.181818181818183,2,20,True,False
+2019-2022,score50_gap5,System D >=75,2,0,0,0,,0,20,True,False
+2019-2022,score50_gap5,System D >=75,4,0,0,0,,0,20,True,False
+2019-2022,score50_gap5,System D >=75,8,0,0,0,,0,20,True,False
+2019-2022,score50_gap5,System B >=75,2,2,0,2,0.0,0,20,True,False
+2019-2022,score50_gap5,System B >=75,4,2,0,2,0.0,0,20,True,False
+2019-2022,score50_gap5,System B >=75,8,2,0,2,0.0,0,20,True,False
+2019-2022,score50_gap5,System D elevated and rising,2,7,1,6,14.285714285714286,1,20,True,False
+2019-2022,score50_gap5,System D elevated and rising,4,7,1,6,14.285714285714286,1,20,True,False
+2019-2022,score50_gap5,System D elevated and rising,8,7,2,5,28.571428571428573,3,20,True,False
+2019-2022,score50_gap5,System B elevated and rising,2,15,0,15,0.0,0,20,True,False
+2019-2022,score50_gap5,System B elevated and rising,4,15,0,15,0.0,0,20,True,False
+2019-2022,score50_gap5,System B elevated and rising,8,15,1,14,6.666666666666667,1,20,True,False
+2019-2022,score50_gap5,System D and internal repo,2,2,0,2,0.0,0,20,True,False
+2019-2022,score50_gap5,System D and internal repo,4,2,0,2,0.0,0,20,True,False
+2019-2022,score50_gap5,System D and internal repo,8,2,1,1,50.0,1,20,True,False
+2019-2022,score50_gap5,System B and internal repo,2,4,0,4,0.0,0,20,True,False
+2019-2022,score50_gap5,System B and internal repo,4,4,0,4,0.0,0,20,True,False
+2019-2022,score50_gap5,System B and internal repo,8,4,1,3,25.0,1,20,True,False
+2019-2022,score50_gap5,System D and TI,2,1,0,1,0.0,0,20,True,False
+2019-2022,score50_gap5,System D and TI,4,1,0,1,0.0,0,20,True,False
+2019-2022,score50_gap5,System D and TI,8,1,0,1,0.0,0,20,True,False
+2019-2022,score50_gap5,Composite D >=20,2,16,1,15,6.25,1,20,True,False
+2019-2022,score50_gap5,Composite D >=20,4,16,3,13,18.75,2,20,True,False
+2019-2022,score50_gap5,Composite D >=20,8,16,5,11,31.25,4,20,True,False
+2019-2022,score50_gap5,Composite B >=20,2,19,2,17,10.526315789473685,2,20,True,False
+2019-2022,score50_gap5,Composite B >=20,4,19,2,17,10.526315789473685,2,20,True,False
+2019-2022,score50_gap5,Composite B >=20,8,19,4,15,21.05263157894737,5,20,True,False
+2019-2022,score50_gap5,Two factors >=50,2,9,0,9,0.0,0,20,True,False
+2019-2022,score50_gap5,Two factors >=50,4,9,1,8,11.11111111111111,1,20,True,False
+2019-2022,score50_gap5,Two factors >=50,8,9,1,8,11.11111111111111,1,20,True,False
+2019-2022,score50_gap5_noncalendar,Baseline,2,167,5,162,2.9940119760479043,4,10,True,False
+2019-2022,score50_gap5_noncalendar,Baseline,4,167,10,157,5.9880239520958085,4,10,True,False
+2019-2022,score50_gap5_noncalendar,Baseline,8,167,18,149,10.778443113772456,4,10,True,False
+2019-2022,score50_gap5_noncalendar,Funding >=25,2,8,2,6,25.0,2,10,True,False
+2019-2022,score50_gap5_noncalendar,Funding >=25,4,8,3,5,37.5,3,10,True,False
+2019-2022,score50_gap5_noncalendar,Funding >=25,8,8,3,5,37.5,3,10,True,False
+2019-2022,score50_gap5_noncalendar,System D >=50,2,4,0,4,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System D >=50,4,4,0,4,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System D >=50,8,4,0,4,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System B >=50,2,11,0,11,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System B >=50,4,11,0,11,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System B >=50,8,11,0,11,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System D >=75,2,0,0,0,,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System D >=75,4,0,0,0,,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System D >=75,8,0,0,0,,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System B >=75,2,2,0,2,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System B >=75,4,2,0,2,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System B >=75,8,2,0,2,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System D elevated and rising,2,7,1,6,14.285714285714286,1,10,True,False
+2019-2022,score50_gap5_noncalendar,System D elevated and rising,4,7,1,6,14.285714285714286,1,10,True,False
+2019-2022,score50_gap5_noncalendar,System D elevated and rising,8,7,1,6,14.285714285714286,2,10,True,False
+2019-2022,score50_gap5_noncalendar,System B elevated and rising,2,15,0,15,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System B elevated and rising,4,15,0,15,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System B elevated and rising,8,15,0,15,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System D and internal repo,2,2,0,2,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System D and internal repo,4,2,0,2,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System D and internal repo,8,2,0,2,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System B and internal repo,2,4,0,4,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System B and internal repo,4,4,0,4,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System B and internal repo,8,4,0,4,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System D and TI,2,1,0,1,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System D and TI,4,1,0,1,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,System D and TI,8,1,0,1,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,Composite D >=20,2,16,0,16,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,Composite D >=20,4,16,1,15,6.25,1,10,True,False
+2019-2022,score50_gap5_noncalendar,Composite D >=20,8,16,2,14,12.5,2,10,True,False
+2019-2022,score50_gap5_noncalendar,Composite B >=20,2,19,1,18,5.2631578947368425,1,10,True,False
+2019-2022,score50_gap5_noncalendar,Composite B >=20,4,19,1,18,5.2631578947368425,1,10,True,False
+2019-2022,score50_gap5_noncalendar,Composite B >=20,8,19,2,17,10.526315789473685,2,10,True,False
+2019-2022,score50_gap5_noncalendar,Two factors >=50,2,9,0,9,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,Two factors >=50,4,9,0,9,0.0,0,10,True,False
+2019-2022,score50_gap5_noncalendar,Two factors >=50,8,9,0,9,0.0,0,10,True,False
+2019-2022,score50_gap10,Baseline,2,167,8,159,4.790419161676646,5,15,True,False
+2019-2022,score50_gap10,Baseline,4,167,16,151,9.580838323353293,5,15,True,False
+2019-2022,score50_gap10,Baseline,8,167,29,138,17.365269461077844,5,15,True,False
+2019-2022,score50_gap10,Funding >=25,2,8,3,5,37.5,3,15,True,False
+2019-2022,score50_gap10,Funding >=25,4,8,5,3,62.5,4,15,True,False
+2019-2022,score50_gap10,Funding >=25,8,8,7,1,87.5,4,15,True,False
+2019-2022,score50_gap10,System D >=50,2,4,0,4,0.0,0,15,True,False
+2019-2022,score50_gap10,System D >=50,4,4,0,4,0.0,0,15,True,False
+2019-2022,score50_gap10,System D >=50,8,4,1,3,25.0,1,15,True,False
+2019-2022,score50_gap10,System B >=50,2,11,0,11,0.0,0,15,True,False
+2019-2022,score50_gap10,System B >=50,4,11,0,11,0.0,0,15,True,False
+2019-2022,score50_gap10,System B >=50,8,11,2,9,18.181818181818183,2,15,True,False
+2019-2022,score50_gap10,System D >=75,2,0,0,0,,0,15,True,False
+2019-2022,score50_gap10,System D >=75,4,0,0,0,,0,15,True,False
+2019-2022,score50_gap10,System D >=75,8,0,0,0,,0,15,True,False
+2019-2022,score50_gap10,System B >=75,2,2,0,2,0.0,0,15,True,False
+2019-2022,score50_gap10,System B >=75,4,2,0,2,0.0,0,15,True,False
+2019-2022,score50_gap10,System B >=75,8,2,0,2,0.0,0,15,True,False
+2019-2022,score50_gap10,System D elevated and rising,2,7,1,6,14.285714285714286,1,15,True,False
+2019-2022,score50_gap10,System D elevated and rising,4,7,1,6,14.285714285714286,1,15,True,False
+2019-2022,score50_gap10,System D elevated and rising,8,7,2,5,28.571428571428573,2,15,True,False
+2019-2022,score50_gap10,System B elevated and rising,2,15,0,15,0.0,0,15,True,False
+2019-2022,score50_gap10,System B elevated and rising,4,15,0,15,0.0,0,15,True,False
+2019-2022,score50_gap10,System B elevated and rising,8,15,1,14,6.666666666666667,1,15,True,False
+2019-2022,score50_gap10,System D and internal repo,2,2,0,2,0.0,0,15,True,False
+2019-2022,score50_gap10,System D and internal repo,4,2,0,2,0.0,0,15,True,False
+2019-2022,score50_gap10,System D and internal repo,8,2,1,1,50.0,1,15,True,False
+2019-2022,score50_gap10,System B and internal repo,2,4,0,4,0.0,0,15,True,False
+2019-2022,score50_gap10,System B and internal repo,4,4,0,4,0.0,0,15,True,False
+2019-2022,score50_gap10,System B and internal repo,8,4,1,3,25.0,1,15,True,False
+2019-2022,score50_gap10,System D and TI,2,1,0,1,0.0,0,15,True,False
+2019-2022,score50_gap10,System D and TI,4,1,0,1,0.0,0,15,True,False
+2019-2022,score50_gap10,System D and TI,8,1,0,1,0.0,0,15,True,False
+2019-2022,score50_gap10,Composite D >=20,2,16,1,15,6.25,1,15,True,False
+2019-2022,score50_gap10,Composite D >=20,4,16,3,13,18.75,2,15,True,False
+2019-2022,score50_gap10,Composite D >=20,8,16,5,11,31.25,3,15,True,False
+2019-2022,score50_gap10,Composite B >=20,2,19,1,18,5.2631578947368425,1,15,True,False
+2019-2022,score50_gap10,Composite B >=20,4,19,1,18,5.2631578947368425,1,15,True,False
+2019-2022,score50_gap10,Composite B >=20,8,19,4,15,21.05263157894737,3,15,True,False
+2019-2022,score50_gap10,Two factors >=50,2,9,0,9,0.0,0,15,True,False
+2019-2022,score50_gap10,Two factors >=50,4,9,1,8,11.11111111111111,1,15,True,False
+2019-2022,score50_gap10,Two factors >=50,8,9,1,8,11.11111111111111,1,15,True,False
+2019-2022,score50_gap10_noncalendar,Baseline,2,167,4,163,2.395209580838323,3,7,True,False
+2019-2022,score50_gap10_noncalendar,Baseline,4,167,9,158,5.389221556886228,3,7,True,False
+2019-2022,score50_gap10_noncalendar,Baseline,8,167,17,150,10.179640718562874,3,7,True,False
+2019-2022,score50_gap10_noncalendar,Funding >=25,2,8,1,7,12.5,1,7,True,False
+2019-2022,score50_gap10_noncalendar,Funding >=25,4,8,2,6,25.0,2,7,True,False
+2019-2022,score50_gap10_noncalendar,Funding >=25,8,8,2,6,25.0,2,7,True,False
+2019-2022,score50_gap10_noncalendar,System D >=50,2,4,0,4,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System D >=50,4,4,0,4,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System D >=50,8,4,0,4,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System B >=50,2,11,0,11,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System B >=50,4,11,0,11,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System B >=50,8,11,0,11,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System D >=75,2,0,0,0,,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System D >=75,4,0,0,0,,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System D >=75,8,0,0,0,,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System B >=75,2,2,0,2,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System B >=75,4,2,0,2,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System B >=75,8,2,0,2,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System D elevated and rising,2,7,1,6,14.285714285714286,1,7,True,False
+2019-2022,score50_gap10_noncalendar,System D elevated and rising,4,7,1,6,14.285714285714286,1,7,True,False
+2019-2022,score50_gap10_noncalendar,System D elevated and rising,8,7,1,6,14.285714285714286,1,7,True,False
+2019-2022,score50_gap10_noncalendar,System B elevated and rising,2,15,0,15,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System B elevated and rising,4,15,0,15,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System B elevated and rising,8,15,0,15,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System D and internal repo,2,2,0,2,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System D and internal repo,4,2,0,2,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System D and internal repo,8,2,0,2,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System B and internal repo,2,4,0,4,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System B and internal repo,4,4,0,4,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System B and internal repo,8,4,0,4,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System D and TI,2,1,0,1,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System D and TI,4,1,0,1,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,System D and TI,8,1,0,1,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,Composite D >=20,2,16,0,16,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,Composite D >=20,4,16,1,15,6.25,1,7,True,False
+2019-2022,score50_gap10_noncalendar,Composite D >=20,8,16,2,14,12.5,2,7,True,False
+2019-2022,score50_gap10_noncalendar,Composite B >=20,2,19,0,19,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,Composite B >=20,4,19,0,19,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,Composite B >=20,8,19,1,18,5.2631578947368425,1,7,True,False
+2019-2022,score50_gap10_noncalendar,Two factors >=50,2,9,0,9,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,Two factors >=50,4,9,0,9,0.0,0,7,True,False
+2019-2022,score50_gap10_noncalendar,Two factors >=50,8,9,0,9,0.0,0,7,True,False
+2019-2022,spread6bp_gap10,Baseline,2,167,8,159,4.790419161676646,5,15,True,False
+2019-2022,spread6bp_gap10,Baseline,4,167,16,151,9.580838323353293,5,15,True,False
+2019-2022,spread6bp_gap10,Baseline,8,167,29,138,17.365269461077844,5,15,True,False
+2019-2022,spread6bp_gap10,Funding >=25,2,8,3,5,37.5,3,15,True,False
+2019-2022,spread6bp_gap10,Funding >=25,4,8,5,3,62.5,4,15,True,False
+2019-2022,spread6bp_gap10,Funding >=25,8,8,7,1,87.5,4,15,True,False
+2019-2022,spread6bp_gap10,System D >=50,2,4,0,4,0.0,0,15,True,False
+2019-2022,spread6bp_gap10,System D >=50,4,4,0,4,0.0,0,15,True,False
+2019-2022,spread6bp_gap10,System D >=50,8,4,1,3,25.0,1,15,True,False
+2019-2022,spread6bp_gap10,System B >=50,2,11,0,11,0.0,0,15,True,False
+2019-2022,spread6bp_gap10,System B >=50,4,11,0,11,0.0,0,15,True,False
+2019-2022,spread6bp_gap10,System B >=50,8,11,2,9,18.181818181818183,2,15,True,False
+2019-2022,spread6bp_gap10,System D >=75,2,0,0,0,,0,15,True,False
+2019-2022,spread6bp_gap10,System D >=75,4,0,0,0,,0,15,True,False
+2019-2022,spread6bp_gap10,System D >=75,8,0,0,0,,0,15,True,False
+2019-2022,spread6bp_gap10,System B >=75,2,2,0,2,0.0,0,15,True,False
+2019-2022,spread6bp_gap10,System B >=75,4,2,0,2,0.0,0,15,True,False
+2019-2022,spread6bp_gap10,System B >=75,8,2,0,2,0.0,0,15,True,False
+2019-2022,spread6bp_gap10,System D elevated and rising,2,7,1,6,14.285714285714286,1,15,True,False
+2019-2022,spread6bp_gap10,System D elevated and rising,4,7,1,6,14.285714285714286,1,15,True,False
+2019-2022,spread6bp_gap10,System D elevated and rising,8,7,2,5,28.571428571428573,2,15,True,False
+2019-2022,spread6bp_gap10,System B elevated and rising,2,15,0,15,0.0,0,15,True,False
+2019-2022,spread6bp_gap10,System B elevated and rising,4,15,0,15,0.0,0,15,True,False
+2019-2022,spread6bp_gap10,System B elevated and rising,8,15,1,14,6.666666666666667,1,15,True,False
+2019-2022,spread6bp_gap10,System D and internal repo,2,2,0,2,0.0,0,15,True,False
+2019-2022,spread6bp_gap10,System D and internal repo,4,2,0,2,0.0,0,15,True,False
+2019-2022,spread6bp_gap10,System D and internal repo,8,2,1,1,50.0,1,15,True,False
+2019-2022,spread6bp_gap10,System B and internal repo,2,4,0,4,0.0,0,15,True,False
+2019-2022,spread6bp_gap10,System B and internal repo,4,4,0,4,0.0,0,15,True,False
+2019-2022,spread6bp_gap10,System B and internal repo,8,4,1,3,25.0,1,15,True,False
+2019-2022,spread6bp_gap10,System D and TI,2,1,0,1,0.0,0,15,True,False
+2019-2022,spread6bp_gap10,System D and TI,4,1,0,1,0.0,0,15,True,False
+2019-2022,spread6bp_gap10,System D and TI,8,1,0,1,0.0,0,15,True,False
+2019-2022,spread6bp_gap10,Composite D >=20,2,16,1,15,6.25,1,15,True,False
+2019-2022,spread6bp_gap10,Composite D >=20,4,16,3,13,18.75,2,15,True,False
+2019-2022,spread6bp_gap10,Composite D >=20,8,16,5,11,31.25,3,15,True,False
+2019-2022,spread6bp_gap10,Composite B >=20,2,19,1,18,5.2631578947368425,1,15,True,False
+2019-2022,spread6bp_gap10,Composite B >=20,4,19,1,18,5.2631578947368425,1,15,True,False
+2019-2022,spread6bp_gap10,Composite B >=20,8,19,4,15,21.05263157894737,3,15,True,False
+2019-2022,spread6bp_gap10,Two factors >=50,2,9,0,9,0.0,0,15,True,False
+2019-2022,spread6bp_gap10,Two factors >=50,4,9,1,8,11.11111111111111,1,15,True,False
+2019-2022,spread6bp_gap10,Two factors >=50,8,9,1,8,11.11111111111111,1,15,True,False
+2019-2022,spread6bp_gap10_noncalendar,Baseline,2,167,4,163,2.395209580838323,3,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,Baseline,4,167,9,158,5.389221556886228,3,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,Baseline,8,167,17,150,10.179640718562874,3,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,Funding >=25,2,8,1,7,12.5,1,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,Funding >=25,4,8,2,6,25.0,2,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,Funding >=25,8,8,2,6,25.0,2,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System D >=50,2,4,0,4,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System D >=50,4,4,0,4,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System D >=50,8,4,0,4,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System B >=50,2,11,0,11,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System B >=50,4,11,0,11,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System B >=50,8,11,0,11,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System D >=75,2,0,0,0,,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System D >=75,4,0,0,0,,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System D >=75,8,0,0,0,,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System B >=75,2,2,0,2,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System B >=75,4,2,0,2,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System B >=75,8,2,0,2,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System D elevated and rising,2,7,1,6,14.285714285714286,1,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System D elevated and rising,4,7,1,6,14.285714285714286,1,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System D elevated and rising,8,7,1,6,14.285714285714286,1,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System B elevated and rising,2,15,0,15,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System B elevated and rising,4,15,0,15,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System B elevated and rising,8,15,0,15,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System D and internal repo,2,2,0,2,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System D and internal repo,4,2,0,2,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System D and internal repo,8,2,0,2,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System B and internal repo,2,4,0,4,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System B and internal repo,4,4,0,4,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System B and internal repo,8,4,0,4,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System D and TI,2,1,0,1,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System D and TI,4,1,0,1,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,System D and TI,8,1,0,1,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,Composite D >=20,2,16,0,16,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,Composite D >=20,4,16,1,15,6.25,1,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,Composite D >=20,8,16,2,14,12.5,2,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,Composite B >=20,2,19,0,19,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,Composite B >=20,4,19,0,19,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,Composite B >=20,8,19,1,18,5.2631578947368425,1,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,Two factors >=50,2,9,0,9,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,Two factors >=50,4,9,0,9,0.0,0,7,True,False
+2019-2022,spread6bp_gap10_noncalendar,Two factors >=50,8,9,0,9,0.0,0,7,True,False
+2019-2022,spread10bp_gap10,Baseline,2,167,8,159,4.790419161676646,5,13,True,False
+2019-2022,spread10bp_gap10,Baseline,4,167,16,151,9.580838323353293,7,13,True,False
+2019-2022,spread10bp_gap10,Baseline,8,167,25,142,14.970059880239521,7,13,True,False
+2019-2022,spread10bp_gap10,Funding >=25,2,8,1,7,12.5,1,13,True,False
+2019-2022,spread10bp_gap10,Funding >=25,4,8,2,6,25.0,2,13,True,False
+2019-2022,spread10bp_gap10,Funding >=25,8,8,4,4,50.0,4,13,True,False
+2019-2022,spread10bp_gap10,System D >=50,2,4,0,4,0.0,0,13,True,False
+2019-2022,spread10bp_gap10,System D >=50,4,4,0,4,0.0,0,13,True,False
+2019-2022,spread10bp_gap10,System D >=50,8,4,1,3,25.0,1,13,True,False
+2019-2022,spread10bp_gap10,System B >=50,2,11,0,11,0.0,0,13,True,False
+2019-2022,spread10bp_gap10,System B >=50,4,11,0,11,0.0,0,13,True,False
+2019-2022,spread10bp_gap10,System B >=50,8,11,1,10,9.090909090909092,1,13,True,False
+2019-2022,spread10bp_gap10,System D >=75,2,0,0,0,,0,13,True,False
+2019-2022,spread10bp_gap10,System D >=75,4,0,0,0,,0,13,True,False
+2019-2022,spread10bp_gap10,System D >=75,8,0,0,0,,0,13,True,False
+2019-2022,spread10bp_gap10,System B >=75,2,2,0,2,0.0,0,13,True,False
+2019-2022,spread10bp_gap10,System B >=75,4,2,0,2,0.0,0,13,True,False
+2019-2022,spread10bp_gap10,System B >=75,8,2,0,2,0.0,0,13,True,False
+2019-2022,spread10bp_gap10,System D elevated and rising,2,7,0,7,0.0,0,13,True,False
+2019-2022,spread10bp_gap10,System D elevated and rising,4,7,1,6,14.285714285714286,1,13,True,False
+2019-2022,spread10bp_gap10,System D elevated and rising,8,7,2,5,28.571428571428573,2,13,True,False
+2019-2022,spread10bp_gap10,System B elevated and rising,2,15,0,15,0.0,0,13,True,False
+2019-2022,spread10bp_gap10,System B elevated and rising,4,15,0,15,0.0,0,13,True,False
+2019-2022,spread10bp_gap10,System B elevated and rising,8,15,1,14,6.666666666666667,1,13,True,False
+2019-2022,spread10bp_gap10,System D and internal repo,2,2,0,2,0.0,0,13,True,False
+2019-2022,spread10bp_gap10,System D and internal repo,4,2,0,2,0.0,0,13,True,False
+2019-2022,spread10bp_gap10,System D and internal repo,8,2,1,1,50.0,1,13,True,False
+2019-2022,spread10bp_gap10,System B and internal repo,2,4,0,4,0.0,0,13,True,False
+2019-2022,spread10bp_gap10,System B and internal repo,4,4,0,4,0.0,0,13,True,False
+2019-2022,spread10bp_gap10,System B and internal repo,8,4,1,3,25.0,1,13,True,False
+2019-2022,spread10bp_gap10,System D and TI,2,1,0,1,0.0,0,13,True,False
+2019-2022,spread10bp_gap10,System D and TI,4,1,0,1,0.0,0,13,True,False
+2019-2022,spread10bp_gap10,System D and TI,8,1,0,1,0.0,0,13,True,False
+2019-2022,spread10bp_gap10,Composite D >=20,2,16,1,15,6.25,1,13,True,False
+2019-2022,spread10bp_gap10,Composite D >=20,4,16,3,13,18.75,2,13,True,False
+2019-2022,spread10bp_gap10,Composite D >=20,8,16,5,11,31.25,5,13,True,False
+2019-2022,spread10bp_gap10,Composite B >=20,2,19,1,18,5.2631578947368425,1,13,True,False
+2019-2022,spread10bp_gap10,Composite B >=20,4,19,2,17,10.526315789473685,2,13,True,False
+2019-2022,spread10bp_gap10,Composite B >=20,8,19,3,16,15.789473684210526,4,13,True,False
+2019-2022,spread10bp_gap10,Two factors >=50,2,9,0,9,0.0,0,13,True,False
+2019-2022,spread10bp_gap10,Two factors >=50,4,9,1,8,11.11111111111111,1,13,True,False
+2019-2022,spread10bp_gap10,Two factors >=50,8,9,1,8,11.11111111111111,2,13,True,False
+2019-2022,spread10bp_gap10_noncalendar,Baseline,2,167,2,165,1.1976047904191616,1,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,Baseline,4,167,6,161,3.592814371257485,2,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,Baseline,8,167,13,154,7.7844311377245505,2,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,Funding >=25,2,8,0,8,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,Funding >=25,4,8,0,8,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,Funding >=25,8,8,1,7,12.5,1,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System D >=50,2,4,0,4,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System D >=50,4,4,0,4,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System D >=50,8,4,0,4,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System B >=50,2,11,0,11,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System B >=50,4,11,0,11,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System B >=50,8,11,0,11,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System D >=75,2,0,0,0,,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System D >=75,4,0,0,0,,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System D >=75,8,0,0,0,,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System B >=75,2,2,0,2,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System B >=75,4,2,0,2,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System B >=75,8,2,0,2,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System D elevated and rising,2,7,0,7,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System D elevated and rising,4,7,1,6,14.285714285714286,1,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System D elevated and rising,8,7,1,6,14.285714285714286,1,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System B elevated and rising,2,15,0,15,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System B elevated and rising,4,15,0,15,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System B elevated and rising,8,15,0,15,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System D and internal repo,2,2,0,2,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System D and internal repo,4,2,0,2,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System D and internal repo,8,2,0,2,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System B and internal repo,2,4,0,4,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System B and internal repo,4,4,0,4,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System B and internal repo,8,4,0,4,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System D and TI,2,1,0,1,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System D and TI,4,1,0,1,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,System D and TI,8,1,0,1,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,Composite D >=20,2,16,0,16,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,Composite D >=20,4,16,0,16,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,Composite D >=20,8,16,1,15,6.25,1,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,Composite B >=20,2,19,0,19,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,Composite B >=20,4,19,0,19,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,Composite B >=20,8,19,0,19,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,Two factors >=50,2,9,0,9,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,Two factors >=50,4,9,0,9,0.0,0,4,True,False
+2019-2022,spread10bp_gap10_noncalendar,Two factors >=50,8,9,0,9,0.0,0,4,True,False
+2019-2022,spread10bp_persistent_gap10,Baseline,2,167,2,165,1.1976047904191616,1,6,True,False
+2019-2022,spread10bp_persistent_gap10,Baseline,4,167,5,162,2.9940119760479043,2,6,True,False
+2019-2022,spread10bp_persistent_gap10,Baseline,8,167,11,156,6.586826347305389,2,6,True,False
+2019-2022,spread10bp_persistent_gap10,Funding >=25,2,8,1,7,12.5,1,6,True,False
+2019-2022,spread10bp_persistent_gap10,Funding >=25,4,8,1,7,12.5,1,6,True,False
+2019-2022,spread10bp_persistent_gap10,Funding >=25,8,8,3,5,37.5,2,6,True,False
+2019-2022,spread10bp_persistent_gap10,System D >=50,2,4,0,4,0.0,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,System D >=50,4,4,0,4,0.0,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,System D >=50,8,4,1,3,25.0,1,6,True,False
+2019-2022,spread10bp_persistent_gap10,System B >=50,2,11,0,11,0.0,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,System B >=50,4,11,0,11,0.0,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,System B >=50,8,11,1,10,9.090909090909092,1,6,True,False
+2019-2022,spread10bp_persistent_gap10,System D >=75,2,0,0,0,,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,System D >=75,4,0,0,0,,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,System D >=75,8,0,0,0,,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,System B >=75,2,2,0,2,0.0,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,System B >=75,4,2,0,2,0.0,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,System B >=75,8,2,0,2,0.0,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,System D elevated and rising,2,7,0,7,0.0,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,System D elevated and rising,4,7,1,6,14.285714285714286,1,6,True,False
+2019-2022,spread10bp_persistent_gap10,System D elevated and rising,8,7,2,5,28.571428571428573,2,6,True,False
+2019-2022,spread10bp_persistent_gap10,System B elevated and rising,2,15,0,15,0.0,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,System B elevated and rising,4,15,0,15,0.0,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,System B elevated and rising,8,15,1,14,6.666666666666667,1,6,True,False
+2019-2022,spread10bp_persistent_gap10,System D and internal repo,2,2,0,2,0.0,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,System D and internal repo,4,2,0,2,0.0,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,System D and internal repo,8,2,1,1,50.0,1,6,True,False
+2019-2022,spread10bp_persistent_gap10,System B and internal repo,2,4,0,4,0.0,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,System B and internal repo,4,4,0,4,0.0,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,System B and internal repo,8,4,1,3,25.0,1,6,True,False
+2019-2022,spread10bp_persistent_gap10,System D and TI,2,1,0,1,0.0,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,System D and TI,4,1,0,1,0.0,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,System D and TI,8,1,0,1,0.0,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,Composite D >=20,2,16,1,15,6.25,1,6,True,False
+2019-2022,spread10bp_persistent_gap10,Composite D >=20,4,16,2,14,12.5,1,6,True,False
+2019-2022,spread10bp_persistent_gap10,Composite D >=20,8,16,4,12,25.0,2,6,True,False
+2019-2022,spread10bp_persistent_gap10,Composite B >=20,2,19,1,18,5.2631578947368425,1,6,True,False
+2019-2022,spread10bp_persistent_gap10,Composite B >=20,4,19,1,18,5.2631578947368425,1,6,True,False
+2019-2022,spread10bp_persistent_gap10,Composite B >=20,8,19,2,17,10.526315789473685,1,6,True,False
+2019-2022,spread10bp_persistent_gap10,Two factors >=50,2,9,0,9,0.0,0,6,True,False
+2019-2022,spread10bp_persistent_gap10,Two factors >=50,4,9,1,8,11.11111111111111,1,6,True,False
+2019-2022,spread10bp_persistent_gap10,Two factors >=50,8,9,1,8,11.11111111111111,1,6,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,Baseline,2,167,0,167,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,Baseline,4,167,2,165,1.1976047904191616,1,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,Baseline,8,167,5,162,2.9940119760479043,1,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,Funding >=25,2,8,0,8,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,Funding >=25,4,8,0,8,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,Funding >=25,8,8,1,7,12.5,1,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System D >=50,2,4,0,4,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System D >=50,4,4,0,4,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System D >=50,8,4,0,4,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System B >=50,2,11,0,11,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System B >=50,4,11,0,11,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System B >=50,8,11,0,11,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System D >=75,2,0,0,0,,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System D >=75,4,0,0,0,,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System D >=75,8,0,0,0,,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System B >=75,2,2,0,2,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System B >=75,4,2,0,2,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System B >=75,8,2,0,2,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System D elevated and rising,2,7,0,7,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System D elevated and rising,4,7,1,6,14.285714285714286,1,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System D elevated and rising,8,7,1,6,14.285714285714286,1,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System B elevated and rising,2,15,0,15,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System B elevated and rising,4,15,0,15,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System B elevated and rising,8,15,0,15,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System D and internal repo,2,2,0,2,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System D and internal repo,4,2,0,2,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System D and internal repo,8,2,0,2,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System B and internal repo,2,4,0,4,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System B and internal repo,4,4,0,4,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System B and internal repo,8,4,0,4,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System D and TI,2,1,0,1,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System D and TI,4,1,0,1,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,System D and TI,8,1,0,1,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,Composite D >=20,2,16,0,16,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,Composite D >=20,4,16,0,16,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,Composite D >=20,8,16,1,15,6.25,1,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,Composite B >=20,2,19,0,19,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,Composite B >=20,4,19,0,19,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,Composite B >=20,8,19,0,19,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,Two factors >=50,2,9,0,9,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,Two factors >=50,4,9,0,9,0.0,0,2,True,False
+2019-2022,spread10bp_persistent_gap10_noncalendar,Two factors >=50,8,9,0,9,0.0,0,2,True,False
+2023-2026,score50_original,Baseline,2,144,13,131,9.027777777777779,10,33,True,False
+2023-2026,score50_original,Baseline,4,144,25,119,17.36111111111111,12,33,True,False
+2023-2026,score50_original,Baseline,8,144,50,94,34.72222222222222,20,33,True,False
+2023-2026,score50_original,Funding >=25,2,7,2,5,28.571428571428573,3,33,True,False
+2023-2026,score50_original,Funding >=25,4,7,2,5,28.571428571428573,3,33,True,False
+2023-2026,score50_original,Funding >=25,8,7,5,2,71.42857142857143,5,33,True,False
+2023-2026,score50_original,System D >=50,2,61,4,57,6.557377049180328,4,33,True,False
+2023-2026,score50_original,System D >=50,4,61,8,53,13.114754098360656,6,33,True,False
+2023-2026,score50_original,System D >=50,8,61,20,41,32.78688524590164,15,33,True,False
+2023-2026,score50_original,System B >=50,2,53,4,49,7.547169811320755,4,33,True,False
+2023-2026,score50_original,System B >=50,4,53,8,45,15.09433962264151,7,33,True,False
+2023-2026,score50_original,System B >=50,8,53,18,35,33.9622641509434,16,33,True,False
+2023-2026,score50_original,System D >=75,2,14,0,14,0.0,0,33,True,False
+2023-2026,score50_original,System D >=75,4,14,0,14,0.0,0,33,True,False
+2023-2026,score50_original,System D >=75,8,14,2,12,14.285714285714286,2,33,True,False
+2023-2026,score50_original,System B >=75,2,18,0,18,0.0,0,33,True,False
+2023-2026,score50_original,System B >=75,4,18,0,18,0.0,0,33,True,False
+2023-2026,score50_original,System B >=75,8,18,3,15,16.666666666666668,3,33,True,False
+2023-2026,score50_original,System D elevated and rising,2,23,3,20,13.043478260869565,2,33,True,False
+2023-2026,score50_original,System D elevated and rising,4,23,4,19,17.391304347826086,3,33,True,False
+2023-2026,score50_original,System D elevated and rising,8,23,9,14,39.130434782608695,11,33,True,False
+2023-2026,score50_original,System B elevated and rising,2,36,5,31,13.88888888888889,3,33,True,False
+2023-2026,score50_original,System B elevated and rising,4,36,6,30,16.666666666666668,5,33,True,False
+2023-2026,score50_original,System B elevated and rising,8,36,11,25,30.555555555555557,13,33,True,False
+2023-2026,score50_original,System D and internal repo,2,6,0,6,0.0,0,33,True,False
+2023-2026,score50_original,System D and internal repo,4,6,2,4,33.333333333333336,2,33,True,False
+2023-2026,score50_original,System D and internal repo,8,6,4,2,66.66666666666667,3,33,True,False
+2023-2026,score50_original,System B and internal repo,2,3,0,3,0.0,0,33,True,False
+2023-2026,score50_original,System B and internal repo,4,3,2,1,66.66666666666667,2,33,True,False
+2023-2026,score50_original,System B and internal repo,8,3,3,0,100.0,3,33,True,False
+2023-2026,score50_original,System D and TI,2,4,0,4,0.0,0,33,True,False
+2023-2026,score50_original,System D and TI,4,4,0,4,0.0,0,33,True,False
+2023-2026,score50_original,System D and TI,8,4,2,2,50.0,2,33,True,False
+2023-2026,score50_original,Composite D >=20,2,13,0,13,0.0,0,33,True,False
+2023-2026,score50_original,Composite D >=20,4,13,1,12,7.6923076923076925,1,33,True,False
+2023-2026,score50_original,Composite D >=20,8,13,4,9,30.76923076923077,3,33,True,False
+2023-2026,score50_original,Composite B >=20,2,13,0,13,0.0,0,33,True,False
+2023-2026,score50_original,Composite B >=20,4,13,1,12,7.6923076923076925,1,33,True,False
+2023-2026,score50_original,Composite B >=20,8,13,4,9,30.76923076923077,3,33,True,False
+2023-2026,score50_original,Two factors >=50,2,1,0,1,0.0,0,33,True,False
+2023-2026,score50_original,Two factors >=50,4,1,0,1,0.0,0,33,True,False
+2023-2026,score50_original,Two factors >=50,8,1,0,1,0.0,0,33,True,False
+2023-2026,score50_original_noncalendar,Baseline,2,144,7,137,4.861111111111111,5,20,True,False
+2023-2026,score50_original_noncalendar,Baseline,4,144,15,129,10.416666666666666,6,20,True,False
+2023-2026,score50_original_noncalendar,Baseline,8,144,34,110,23.61111111111111,11,20,True,False
+2023-2026,score50_original_noncalendar,Funding >=25,2,7,1,6,14.285714285714286,1,20,True,False
+2023-2026,score50_original_noncalendar,Funding >=25,4,7,1,6,14.285714285714286,1,20,True,False
+2023-2026,score50_original_noncalendar,Funding >=25,8,7,3,4,42.857142857142854,2,20,True,False
+2023-2026,score50_original_noncalendar,System D >=50,2,61,1,60,1.639344262295082,1,20,True,False
+2023-2026,score50_original_noncalendar,System D >=50,4,61,3,58,4.918032786885246,2,20,True,False
+2023-2026,score50_original_noncalendar,System D >=50,8,61,11,50,18.0327868852459,8,20,True,False
+2023-2026,score50_original_noncalendar,System B >=50,2,53,1,52,1.8867924528301887,1,20,True,False
+2023-2026,score50_original_noncalendar,System B >=50,4,53,4,49,7.547169811320755,3,20,True,False
+2023-2026,score50_original_noncalendar,System B >=50,8,53,10,43,18.867924528301888,8,20,True,False
+2023-2026,score50_original_noncalendar,System D >=75,2,14,0,14,0.0,0,20,True,False
+2023-2026,score50_original_noncalendar,System D >=75,4,14,0,14,0.0,0,20,True,False
+2023-2026,score50_original_noncalendar,System D >=75,8,14,2,12,14.285714285714286,1,20,True,False
+2023-2026,score50_original_noncalendar,System B >=75,2,18,0,18,0.0,0,20,True,False
+2023-2026,score50_original_noncalendar,System B >=75,4,18,0,18,0.0,0,20,True,False
+2023-2026,score50_original_noncalendar,System B >=75,8,18,2,16,11.11111111111111,1,20,True,False
+2023-2026,score50_original_noncalendar,System D elevated and rising,2,23,0,23,0.0,0,20,True,False
+2023-2026,score50_original_noncalendar,System D elevated and rising,4,23,1,22,4.3478260869565215,1,20,True,False
+2023-2026,score50_original_noncalendar,System D elevated and rising,8,23,7,16,30.434782608695652,7,20,True,False
+2023-2026,score50_original_noncalendar,System B elevated and rising,2,36,2,34,5.555555555555555,1,20,True,False
+2023-2026,score50_original_noncalendar,System B elevated and rising,4,36,4,32,11.11111111111111,2,20,True,False
+2023-2026,score50_original_noncalendar,System B elevated and rising,8,36,7,29,19.444444444444443,7,20,True,False
+2023-2026,score50_original_noncalendar,System D and internal repo,2,6,0,6,0.0,0,20,True,False
+2023-2026,score50_original_noncalendar,System D and internal repo,4,6,1,5,16.666666666666668,1,20,True,False
+2023-2026,score50_original_noncalendar,System D and internal repo,8,6,2,4,33.333333333333336,1,20,True,False
+2023-2026,score50_original_noncalendar,System B and internal repo,2,3,0,3,0.0,0,20,True,False
+2023-2026,score50_original_noncalendar,System B and internal repo,4,3,1,2,33.333333333333336,1,20,True,False
+2023-2026,score50_original_noncalendar,System B and internal repo,8,3,2,1,66.66666666666667,1,20,True,False
+2023-2026,score50_original_noncalendar,System D and TI,2,4,0,4,0.0,0,20,True,False
+2023-2026,score50_original_noncalendar,System D and TI,4,4,0,4,0.0,0,20,True,False
+2023-2026,score50_original_noncalendar,System D and TI,8,4,0,4,0.0,0,20,True,False
+2023-2026,score50_original_noncalendar,Composite D >=20,2,13,0,13,0.0,0,20,True,False
+2023-2026,score50_original_noncalendar,Composite D >=20,4,13,0,13,0.0,0,20,True,False
+2023-2026,score50_original_noncalendar,Composite D >=20,8,13,1,12,7.6923076923076925,1,20,True,False
+2023-2026,score50_original_noncalendar,Composite B >=20,2,13,0,13,0.0,0,20,True,False
+2023-2026,score50_original_noncalendar,Composite B >=20,4,13,0,13,0.0,0,20,True,False
+2023-2026,score50_original_noncalendar,Composite B >=20,8,13,1,12,7.6923076923076925,1,20,True,False
+2023-2026,score50_original_noncalendar,Two factors >=50,2,1,0,1,0.0,0,20,True,False
+2023-2026,score50_original_noncalendar,Two factors >=50,4,1,0,1,0.0,0,20,True,False
+2023-2026,score50_original_noncalendar,Two factors >=50,8,1,0,1,0.0,0,20,True,False
+2023-2026,score50_gap5,Baseline,2,144,13,131,9.027777777777779,8,20,True,False
+2023-2026,score50_gap5,Baseline,4,144,25,119,17.36111111111111,9,20,True,False
+2023-2026,score50_gap5,Baseline,8,144,50,94,34.72222222222222,12,20,True,False
+2023-2026,score50_gap5,Funding >=25,2,7,2,5,28.571428571428573,2,20,True,False
+2023-2026,score50_gap5,Funding >=25,4,7,2,5,28.571428571428573,2,20,True,False
+2023-2026,score50_gap5,Funding >=25,8,7,5,2,71.42857142857143,4,20,True,False
+2023-2026,score50_gap5,System D >=50,2,61,4,57,6.557377049180328,3,20,True,False
+2023-2026,score50_gap5,System D >=50,4,61,8,53,13.114754098360656,4,20,True,False
+2023-2026,score50_gap5,System D >=50,8,61,20,41,32.78688524590164,7,20,True,False
+2023-2026,score50_gap5,System B >=50,2,53,4,49,7.547169811320755,3,20,True,False
+2023-2026,score50_gap5,System B >=50,4,53,8,45,15.09433962264151,5,20,True,False
+2023-2026,score50_gap5,System B >=50,8,53,18,35,33.9622641509434,8,20,True,False
+2023-2026,score50_gap5,System D >=75,2,14,0,14,0.0,0,20,True,False
+2023-2026,score50_gap5,System D >=75,4,14,0,14,0.0,0,20,True,False
+2023-2026,score50_gap5,System D >=75,8,14,2,12,14.285714285714286,1,20,True,False
+2023-2026,score50_gap5,System B >=75,2,18,0,18,0.0,0,20,True,False
+2023-2026,score50_gap5,System B >=75,4,18,0,18,0.0,0,20,True,False
+2023-2026,score50_gap5,System B >=75,8,18,3,15,16.666666666666668,2,20,True,False
+2023-2026,score50_gap5,System D elevated and rising,2,23,3,20,13.043478260869565,2,20,True,False
+2023-2026,score50_gap5,System D elevated and rising,4,23,4,19,17.391304347826086,2,20,True,False
+2023-2026,score50_gap5,System D elevated and rising,8,23,9,14,39.130434782608695,5,20,True,False
+2023-2026,score50_gap5,System B elevated and rising,2,36,5,31,13.88888888888889,3,20,True,False
+2023-2026,score50_gap5,System B elevated and rising,4,36,6,30,16.666666666666668,4,20,True,False
+2023-2026,score50_gap5,System B elevated and rising,8,36,11,25,30.555555555555557,7,20,True,False
+2023-2026,score50_gap5,System D and internal repo,2,6,0,6,0.0,0,20,True,False
+2023-2026,score50_gap5,System D and internal repo,4,6,2,4,33.333333333333336,2,20,True,False
+2023-2026,score50_gap5,System D and internal repo,8,6,4,2,66.66666666666667,2,20,True,False
+2023-2026,score50_gap5,System B and internal repo,2,3,0,3,0.0,0,20,True,False
+2023-2026,score50_gap5,System B and internal repo,4,3,2,1,66.66666666666667,2,20,True,False
+2023-2026,score50_gap5,System B and internal repo,8,3,3,0,100.0,2,20,True,False
+2023-2026,score50_gap5,System D and TI,2,4,0,4,0.0,0,20,True,False
+2023-2026,score50_gap5,System D and TI,4,4,0,4,0.0,0,20,True,False
+2023-2026,score50_gap5,System D and TI,8,4,2,2,50.0,2,20,True,False
+2023-2026,score50_gap5,Composite D >=20,2,13,0,13,0.0,0,20,True,False
+2023-2026,score50_gap5,Composite D >=20,4,13,1,12,7.6923076923076925,1,20,True,False
+2023-2026,score50_gap5,Composite D >=20,8,13,4,9,30.76923076923077,3,20,True,False
+2023-2026,score50_gap5,Composite B >=20,2,13,0,13,0.0,0,20,True,False
+2023-2026,score50_gap5,Composite B >=20,4,13,1,12,7.6923076923076925,1,20,True,False
+2023-2026,score50_gap5,Composite B >=20,8,13,4,9,30.76923076923077,3,20,True,False
+2023-2026,score50_gap5,Two factors >=50,2,1,0,1,0.0,0,20,True,False
+2023-2026,score50_gap5,Two factors >=50,4,1,0,1,0.0,0,20,True,False
+2023-2026,score50_gap5,Two factors >=50,8,1,0,1,0.0,0,20,True,False
+2023-2026,score50_gap5_noncalendar,Baseline,2,144,6,138,4.166666666666667,4,10,True,False
+2023-2026,score50_gap5_noncalendar,Baseline,4,144,11,133,7.638888888888889,4,10,True,False
+2023-2026,score50_gap5_noncalendar,Baseline,8,144,24,120,16.666666666666668,6,10,True,False
+2023-2026,score50_gap5_noncalendar,Funding >=25,2,7,0,7,0.0,0,10,True,False
+2023-2026,score50_gap5_noncalendar,Funding >=25,4,7,0,7,0.0,0,10,True,False
+2023-2026,score50_gap5_noncalendar,Funding >=25,8,7,1,6,14.285714285714286,1,10,True,False
+2023-2026,score50_gap5_noncalendar,System D >=50,2,61,1,60,1.639344262295082,1,10,True,False
+2023-2026,score50_gap5_noncalendar,System D >=50,4,61,2,59,3.278688524590164,1,10,True,False
+2023-2026,score50_gap5_noncalendar,System D >=50,8,61,7,54,11.475409836065573,3,10,True,False
+2023-2026,score50_gap5_noncalendar,System B >=50,2,53,1,52,1.8867924528301887,1,10,True,False
+2023-2026,score50_gap5_noncalendar,System B >=50,4,53,3,50,5.660377358490566,2,10,True,False
+2023-2026,score50_gap5_noncalendar,System B >=50,8,53,7,46,13.20754716981132,3,10,True,False
+2023-2026,score50_gap5_noncalendar,System D >=75,2,14,0,14,0.0,0,10,True,False
+2023-2026,score50_gap5_noncalendar,System D >=75,4,14,0,14,0.0,0,10,True,False
+2023-2026,score50_gap5_noncalendar,System D >=75,8,14,2,12,14.285714285714286,1,10,True,False
+2023-2026,score50_gap5_noncalendar,System B >=75,2,18,0,18,0.0,0,10,True,False
+2023-2026,score50_gap5_noncalendar,System B >=75,4,18,0,18,0.0,0,10,True,False
+2023-2026,score50_gap5_noncalendar,System B >=75,8,18,2,16,11.11111111111111,1,10,True,False
+2023-2026,score50_gap5_noncalendar,System D elevated and rising,2,23,0,23,0.0,0,10,True,False
+2023-2026,score50_gap5_noncalendar,System D elevated and rising,4,23,0,23,0.0,0,10,True,False
+2023-2026,score50_gap5_noncalendar,System D elevated and rising,8,23,2,21,8.695652173913043,2,10,True,False
+2023-2026,score50_gap5_noncalendar,System B elevated and rising,2,36,2,34,5.555555555555555,1,10,True,False
+2023-2026,score50_gap5_noncalendar,System B elevated and rising,4,36,3,33,8.333333333333334,1,10,True,False
+2023-2026,score50_gap5_noncalendar,System B elevated and rising,8,36,4,32,11.11111111111111,2,10,True,False
+2023-2026,score50_gap5_noncalendar,System D and internal repo,2,6,0,6,0.0,0,10,True,False
+2023-2026,score50_gap5_noncalendar,System D and internal repo,4,6,1,5,16.666666666666668,1,10,True,False
+2023-2026,score50_gap5_noncalendar,System D and internal repo,8,6,2,4,33.333333333333336,1,10,True,False
+2023-2026,score50_gap5_noncalendar,System B and internal repo,2,3,0,3,0.0,0,10,True,False
+2023-2026,score50_gap5_noncalendar,System B and internal repo,4,3,1,2,33.333333333333336,1,10,True,False
+2023-2026,score50_gap5_noncalendar,System B and internal repo,8,3,2,1,66.66666666666667,1,10,True,False
+2023-2026,score50_gap5_noncalendar,System D and TI,2,4,0,4,0.0,0,10,True,False
+2023-2026,score50_gap5_noncalendar,System D and TI,4,4,0,4,0.0,0,10,True,False
+2023-2026,score50_gap5_noncalendar,System D and TI,8,4,0,4,0.0,0,10,True,False
+2023-2026,score50_gap5_noncalendar,Composite D >=20,2,13,0,13,0.0,0,10,True,False
+2023-2026,score50_gap5_noncalendar,Composite D >=20,4,13,0,13,0.0,0,10,True,False
+2023-2026,score50_gap5_noncalendar,Composite D >=20,8,13,1,12,7.6923076923076925,1,10,True,False
+2023-2026,score50_gap5_noncalendar,Composite B >=20,2,13,0,13,0.0,0,10,True,False
+2023-2026,score50_gap5_noncalendar,Composite B >=20,4,13,0,13,0.0,0,10,True,False
+2023-2026,score50_gap5_noncalendar,Composite B >=20,8,13,1,12,7.6923076923076925,1,10,True,False
+2023-2026,score50_gap5_noncalendar,Two factors >=50,2,1,0,1,0.0,0,10,True,False
+2023-2026,score50_gap5_noncalendar,Two factors >=50,4,1,0,1,0.0,0,10,True,False
+2023-2026,score50_gap5_noncalendar,Two factors >=50,8,1,0,1,0.0,0,10,True,False
+2023-2026,score50_gap10,Baseline,2,144,11,133,7.638888888888889,6,15,True,False
+2023-2026,score50_gap10,Baseline,4,144,23,121,15.972222222222221,7,15,True,False
+2023-2026,score50_gap10,Baseline,8,144,49,95,34.02777777777778,9,15,True,False
+2023-2026,score50_gap10,Funding >=25,2,7,1,6,14.285714285714286,1,15,True,False
+2023-2026,score50_gap10,Funding >=25,4,7,1,6,14.285714285714286,1,15,True,False
+2023-2026,score50_gap10,Funding >=25,8,7,4,3,57.142857142857146,3,15,True,False
+2023-2026,score50_gap10,System D >=50,2,61,4,57,6.557377049180328,3,15,True,False
+2023-2026,score50_gap10,System D >=50,4,61,8,53,13.114754098360656,4,15,True,False
+2023-2026,score50_gap10,System D >=50,8,61,20,41,32.78688524590164,6,15,True,False
+2023-2026,score50_gap10,System B >=50,2,53,4,49,7.547169811320755,3,15,True,False
+2023-2026,score50_gap10,System B >=50,4,53,8,45,15.09433962264151,5,15,True,False
+2023-2026,score50_gap10,System B >=50,8,53,18,35,33.9622641509434,6,15,True,False
+2023-2026,score50_gap10,System D >=75,2,14,0,14,0.0,0,15,True,False
+2023-2026,score50_gap10,System D >=75,4,14,0,14,0.0,0,15,True,False
+2023-2026,score50_gap10,System D >=75,8,14,2,12,14.285714285714286,1,15,True,False
+2023-2026,score50_gap10,System B >=75,2,18,0,18,0.0,0,15,True,False
+2023-2026,score50_gap10,System B >=75,4,18,0,18,0.0,0,15,True,False
+2023-2026,score50_gap10,System B >=75,8,18,3,15,16.666666666666668,2,15,True,False
+2023-2026,score50_gap10,System D elevated and rising,2,23,3,20,13.043478260869565,2,15,True,False
+2023-2026,score50_gap10,System D elevated and rising,4,23,4,19,17.391304347826086,2,15,True,False
+2023-2026,score50_gap10,System D elevated and rising,8,23,9,14,39.130434782608695,5,15,True,False
+2023-2026,score50_gap10,System B elevated and rising,2,36,5,31,13.88888888888889,3,15,True,False
+2023-2026,score50_gap10,System B elevated and rising,4,36,6,30,16.666666666666668,3,15,True,False
+2023-2026,score50_gap10,System B elevated and rising,8,36,11,25,30.555555555555557,6,15,True,False
+2023-2026,score50_gap10,System D and internal repo,2,6,0,6,0.0,0,15,True,False
+2023-2026,score50_gap10,System D and internal repo,4,6,2,4,33.333333333333336,2,15,True,False
+2023-2026,score50_gap10,System D and internal repo,8,6,4,2,66.66666666666667,2,15,True,False
+2023-2026,score50_gap10,System B and internal repo,2,3,0,3,0.0,0,15,True,False
+2023-2026,score50_gap10,System B and internal repo,4,3,2,1,66.66666666666667,2,15,True,False
+2023-2026,score50_gap10,System B and internal repo,8,3,3,0,100.0,2,15,True,False
+2023-2026,score50_gap10,System D and TI,2,4,0,4,0.0,0,15,True,False
+2023-2026,score50_gap10,System D and TI,4,4,0,4,0.0,0,15,True,False
+2023-2026,score50_gap10,System D and TI,8,4,2,2,50.0,2,15,True,False
+2023-2026,score50_gap10,Composite D >=20,2,13,0,13,0.0,0,15,True,False
+2023-2026,score50_gap10,Composite D >=20,4,13,1,12,7.6923076923076925,1,15,True,False
+2023-2026,score50_gap10,Composite D >=20,8,13,4,9,30.76923076923077,3,15,True,False
+2023-2026,score50_gap10,Composite B >=20,2,13,0,13,0.0,0,15,True,False
+2023-2026,score50_gap10,Composite B >=20,4,13,1,12,7.6923076923076925,1,15,True,False
+2023-2026,score50_gap10,Composite B >=20,8,13,4,9,30.76923076923077,3,15,True,False
+2023-2026,score50_gap10,Two factors >=50,2,1,0,1,0.0,0,15,True,False
+2023-2026,score50_gap10,Two factors >=50,4,1,0,1,0.0,0,15,True,False
+2023-2026,score50_gap10,Two factors >=50,8,1,0,1,0.0,0,15,True,False
+2023-2026,score50_gap10_noncalendar,Baseline,2,144,5,139,3.4722222222222223,3,7,True,False
+2023-2026,score50_gap10_noncalendar,Baseline,4,144,10,134,6.944444444444445,3,7,True,False
+2023-2026,score50_gap10_noncalendar,Baseline,8,144,22,122,15.277777777777779,4,7,True,False
+2023-2026,score50_gap10_noncalendar,Funding >=25,2,7,0,7,0.0,0,7,True,False
+2023-2026,score50_gap10_noncalendar,Funding >=25,4,7,0,7,0.0,0,7,True,False
+2023-2026,score50_gap10_noncalendar,Funding >=25,8,7,1,6,14.285714285714286,1,7,True,False
+2023-2026,score50_gap10_noncalendar,System D >=50,2,61,1,60,1.639344262295082,1,7,True,False
+2023-2026,score50_gap10_noncalendar,System D >=50,4,61,2,59,3.278688524590164,1,7,True,False
+2023-2026,score50_gap10_noncalendar,System D >=50,8,61,6,55,9.836065573770492,2,7,True,False
+2023-2026,score50_gap10_noncalendar,System B >=50,2,53,1,52,1.8867924528301887,1,7,True,False
+2023-2026,score50_gap10_noncalendar,System B >=50,4,53,3,50,5.660377358490566,2,7,True,False
+2023-2026,score50_gap10_noncalendar,System B >=50,8,53,6,47,11.320754716981131,2,7,True,False
+2023-2026,score50_gap10_noncalendar,System D >=75,2,14,0,14,0.0,0,7,True,False
+2023-2026,score50_gap10_noncalendar,System D >=75,4,14,0,14,0.0,0,7,True,False
+2023-2026,score50_gap10_noncalendar,System D >=75,8,14,2,12,14.285714285714286,1,7,True,False
+2023-2026,score50_gap10_noncalendar,System B >=75,2,18,0,18,0.0,0,7,True,False
+2023-2026,score50_gap10_noncalendar,System B >=75,4,18,0,18,0.0,0,7,True,False
+2023-2026,score50_gap10_noncalendar,System B >=75,8,18,2,16,11.11111111111111,1,7,True,False
+2023-2026,score50_gap10_noncalendar,System D elevated and rising,2,23,0,23,0.0,0,7,True,False
+2023-2026,score50_gap10_noncalendar,System D elevated and rising,4,23,0,23,0.0,0,7,True,False
+2023-2026,score50_gap10_noncalendar,System D elevated and rising,8,23,2,21,8.695652173913043,2,7,True,False
+2023-2026,score50_gap10_noncalendar,System B elevated and rising,2,36,2,34,5.555555555555555,1,7,True,False
+2023-2026,score50_gap10_noncalendar,System B elevated and rising,4,36,3,33,8.333333333333334,1,7,True,False
+2023-2026,score50_gap10_noncalendar,System B elevated and rising,8,36,4,32,11.11111111111111,2,7,True,False
+2023-2026,score50_gap10_noncalendar,System D and internal repo,2,6,0,6,0.0,0,7,True,False
+2023-2026,score50_gap10_noncalendar,System D and internal repo,4,6,1,5,16.666666666666668,1,7,True,False
+2023-2026,score50_gap10_noncalendar,System D and internal repo,8,6,2,4,33.333333333333336,1,7,True,False
+2023-2026,score50_gap10_noncalendar,System B and internal repo,2,3,0,3,0.0,0,7,True,False
+2023-2026,score50_gap10_noncalendar,System B and internal repo,4,3,1,2,33.333333333333336,1,7,True,False
+2023-2026,score50_gap10_noncalendar,System B and internal repo,8,3,2,1,66.66666666666667,1,7,True,False
+2023-2026,score50_gap10_noncalendar,System D and TI,2,4,0,4,0.0,0,7,True,False
+2023-2026,score50_gap10_noncalendar,System D and TI,4,4,0,4,0.0,0,7,True,False
+2023-2026,score50_gap10_noncalendar,System D and TI,8,4,0,4,0.0,0,7,True,False
+2023-2026,score50_gap10_noncalendar,Composite D >=20,2,13,0,13,0.0,0,7,True,False
+2023-2026,score50_gap10_noncalendar,Composite D >=20,4,13,0,13,0.0,0,7,True,False
+2023-2026,score50_gap10_noncalendar,Composite D >=20,8,13,1,12,7.6923076923076925,1,7,True,False
+2023-2026,score50_gap10_noncalendar,Composite B >=20,2,13,0,13,0.0,0,7,True,False
+2023-2026,score50_gap10_noncalendar,Composite B >=20,4,13,0,13,0.0,0,7,True,False
+2023-2026,score50_gap10_noncalendar,Composite B >=20,8,13,1,12,7.6923076923076925,1,7,True,False
+2023-2026,score50_gap10_noncalendar,Two factors >=50,2,1,0,1,0.0,0,7,True,False
+2023-2026,score50_gap10_noncalendar,Two factors >=50,4,1,0,1,0.0,0,7,True,False
+2023-2026,score50_gap10_noncalendar,Two factors >=50,8,1,0,1,0.0,0,7,True,False
+2023-2026,spread6bp_gap10,Baseline,2,144,11,133,7.638888888888889,6,15,True,False
+2023-2026,spread6bp_gap10,Baseline,4,144,23,121,15.972222222222221,7,15,True,False
+2023-2026,spread6bp_gap10,Baseline,8,144,49,95,34.02777777777778,9,15,True,False
+2023-2026,spread6bp_gap10,Funding >=25,2,7,1,6,14.285714285714286,1,15,True,False
+2023-2026,spread6bp_gap10,Funding >=25,4,7,1,6,14.285714285714286,1,15,True,False
+2023-2026,spread6bp_gap10,Funding >=25,8,7,4,3,57.142857142857146,3,15,True,False
+2023-2026,spread6bp_gap10,System D >=50,2,61,4,57,6.557377049180328,3,15,True,False
+2023-2026,spread6bp_gap10,System D >=50,4,61,8,53,13.114754098360656,4,15,True,False
+2023-2026,spread6bp_gap10,System D >=50,8,61,20,41,32.78688524590164,6,15,True,False
+2023-2026,spread6bp_gap10,System B >=50,2,53,4,49,7.547169811320755,3,15,True,False
+2023-2026,spread6bp_gap10,System B >=50,4,53,8,45,15.09433962264151,5,15,True,False
+2023-2026,spread6bp_gap10,System B >=50,8,53,18,35,33.9622641509434,6,15,True,False
+2023-2026,spread6bp_gap10,System D >=75,2,14,0,14,0.0,0,15,True,False
+2023-2026,spread6bp_gap10,System D >=75,4,14,0,14,0.0,0,15,True,False
+2023-2026,spread6bp_gap10,System D >=75,8,14,2,12,14.285714285714286,1,15,True,False
+2023-2026,spread6bp_gap10,System B >=75,2,18,0,18,0.0,0,15,True,False
+2023-2026,spread6bp_gap10,System B >=75,4,18,0,18,0.0,0,15,True,False
+2023-2026,spread6bp_gap10,System B >=75,8,18,3,15,16.666666666666668,2,15,True,False
+2023-2026,spread6bp_gap10,System D elevated and rising,2,23,3,20,13.043478260869565,2,15,True,False
+2023-2026,spread6bp_gap10,System D elevated and rising,4,23,4,19,17.391304347826086,2,15,True,False
+2023-2026,spread6bp_gap10,System D elevated and rising,8,23,9,14,39.130434782608695,5,15,True,False
+2023-2026,spread6bp_gap10,System B elevated and rising,2,36,5,31,13.88888888888889,3,15,True,False
+2023-2026,spread6bp_gap10,System B elevated and rising,4,36,6,30,16.666666666666668,3,15,True,False
+2023-2026,spread6bp_gap10,System B elevated and rising,8,36,11,25,30.555555555555557,6,15,True,False
+2023-2026,spread6bp_gap10,System D and internal repo,2,6,0,6,0.0,0,15,True,False
+2023-2026,spread6bp_gap10,System D and internal repo,4,6,2,4,33.333333333333336,2,15,True,False
+2023-2026,spread6bp_gap10,System D and internal repo,8,6,4,2,66.66666666666667,2,15,True,False
+2023-2026,spread6bp_gap10,System B and internal repo,2,3,0,3,0.0,0,15,True,False
+2023-2026,spread6bp_gap10,System B and internal repo,4,3,2,1,66.66666666666667,2,15,True,False
+2023-2026,spread6bp_gap10,System B and internal repo,8,3,3,0,100.0,2,15,True,False
+2023-2026,spread6bp_gap10,System D and TI,2,4,0,4,0.0,0,15,True,False
+2023-2026,spread6bp_gap10,System D and TI,4,4,0,4,0.0,0,15,True,False
+2023-2026,spread6bp_gap10,System D and TI,8,4,2,2,50.0,2,15,True,False
+2023-2026,spread6bp_gap10,Composite D >=20,2,13,0,13,0.0,0,15,True,False
+2023-2026,spread6bp_gap10,Composite D >=20,4,13,1,12,7.6923076923076925,1,15,True,False
+2023-2026,spread6bp_gap10,Composite D >=20,8,13,4,9,30.76923076923077,3,15,True,False
+2023-2026,spread6bp_gap10,Composite B >=20,2,13,0,13,0.0,0,15,True,False
+2023-2026,spread6bp_gap10,Composite B >=20,4,13,1,12,7.6923076923076925,1,15,True,False
+2023-2026,spread6bp_gap10,Composite B >=20,8,13,4,9,30.76923076923077,3,15,True,False
+2023-2026,spread6bp_gap10,Two factors >=50,2,1,0,1,0.0,0,15,True,False
+2023-2026,spread6bp_gap10,Two factors >=50,4,1,0,1,0.0,0,15,True,False
+2023-2026,spread6bp_gap10,Two factors >=50,8,1,0,1,0.0,0,15,True,False
+2023-2026,spread6bp_gap10_noncalendar,Baseline,2,144,5,139,3.4722222222222223,3,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,Baseline,4,144,10,134,6.944444444444445,3,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,Baseline,8,144,22,122,15.277777777777779,4,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,Funding >=25,2,7,0,7,0.0,0,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,Funding >=25,4,7,0,7,0.0,0,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,Funding >=25,8,7,1,6,14.285714285714286,1,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System D >=50,2,61,1,60,1.639344262295082,1,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System D >=50,4,61,2,59,3.278688524590164,1,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System D >=50,8,61,6,55,9.836065573770492,2,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System B >=50,2,53,1,52,1.8867924528301887,1,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System B >=50,4,53,3,50,5.660377358490566,2,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System B >=50,8,53,6,47,11.320754716981131,2,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System D >=75,2,14,0,14,0.0,0,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System D >=75,4,14,0,14,0.0,0,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System D >=75,8,14,2,12,14.285714285714286,1,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System B >=75,2,18,0,18,0.0,0,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System B >=75,4,18,0,18,0.0,0,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System B >=75,8,18,2,16,11.11111111111111,1,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System D elevated and rising,2,23,0,23,0.0,0,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System D elevated and rising,4,23,0,23,0.0,0,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System D elevated and rising,8,23,2,21,8.695652173913043,2,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System B elevated and rising,2,36,2,34,5.555555555555555,1,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System B elevated and rising,4,36,3,33,8.333333333333334,1,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System B elevated and rising,8,36,4,32,11.11111111111111,2,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System D and internal repo,2,6,0,6,0.0,0,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System D and internal repo,4,6,1,5,16.666666666666668,1,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System D and internal repo,8,6,2,4,33.333333333333336,1,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System B and internal repo,2,3,0,3,0.0,0,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System B and internal repo,4,3,1,2,33.333333333333336,1,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System B and internal repo,8,3,2,1,66.66666666666667,1,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System D and TI,2,4,0,4,0.0,0,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System D and TI,4,4,0,4,0.0,0,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,System D and TI,8,4,0,4,0.0,0,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,Composite D >=20,2,13,0,13,0.0,0,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,Composite D >=20,4,13,0,13,0.0,0,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,Composite D >=20,8,13,1,12,7.6923076923076925,1,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,Composite B >=20,2,13,0,13,0.0,0,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,Composite B >=20,4,13,0,13,0.0,0,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,Composite B >=20,8,13,1,12,7.6923076923076925,1,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,Two factors >=50,2,1,0,1,0.0,0,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,Two factors >=50,4,1,0,1,0.0,0,7,True,False
+2023-2026,spread6bp_gap10_noncalendar,Two factors >=50,8,1,0,1,0.0,0,7,True,False
+2023-2026,spread10bp_gap10,Baseline,2,144,3,141,2.0833333333333335,2,13,True,False
+2023-2026,spread10bp_gap10,Baseline,4,144,9,135,6.25,3,13,True,False
+2023-2026,spread10bp_gap10,Baseline,8,144,22,122,15.277777777777779,5,13,True,False
+2023-2026,spread10bp_gap10,Funding >=25,2,7,0,7,0.0,0,13,True,False
+2023-2026,spread10bp_gap10,Funding >=25,4,7,0,7,0.0,0,13,True,False
+2023-2026,spread10bp_gap10,Funding >=25,8,7,0,7,0.0,0,13,True,False
+2023-2026,spread10bp_gap10,System D >=50,2,61,1,60,1.639344262295082,1,13,True,False
+2023-2026,spread10bp_gap10,System D >=50,4,61,5,56,8.19672131147541,2,13,True,False
+2023-2026,spread10bp_gap10,System D >=50,8,61,9,52,14.754098360655737,5,13,True,False
+2023-2026,spread10bp_gap10,System B >=50,2,53,2,51,3.7735849056603774,1,13,True,False
+2023-2026,spread10bp_gap10,System B >=50,4,53,4,49,7.547169811320755,2,13,True,False
+2023-2026,spread10bp_gap10,System B >=50,8,53,6,47,11.320754716981131,4,13,True,False
+2023-2026,spread10bp_gap10,System D >=75,2,14,0,14,0.0,0,13,True,False
+2023-2026,spread10bp_gap10,System D >=75,4,14,0,14,0.0,0,13,True,False
+2023-2026,spread10bp_gap10,System D >=75,8,14,0,14,0.0,0,13,True,False
+2023-2026,spread10bp_gap10,System B >=75,2,18,0,18,0.0,0,13,True,False
+2023-2026,spread10bp_gap10,System B >=75,4,18,0,18,0.0,0,13,True,False
+2023-2026,spread10bp_gap10,System B >=75,8,18,0,18,0.0,0,13,True,False
+2023-2026,spread10bp_gap10,System D elevated and rising,2,23,1,22,4.3478260869565215,1,13,True,False
+2023-2026,spread10bp_gap10,System D elevated and rising,4,23,3,20,13.043478260869565,2,13,True,False
+2023-2026,spread10bp_gap10,System D elevated and rising,8,23,5,18,21.73913043478261,4,13,True,False
+2023-2026,spread10bp_gap10,System B elevated and rising,2,36,2,34,5.555555555555555,1,13,True,False
+2023-2026,spread10bp_gap10,System B elevated and rising,4,36,3,33,8.333333333333334,2,13,True,False
+2023-2026,spread10bp_gap10,System B elevated and rising,8,36,4,32,11.11111111111111,4,13,True,False
+2023-2026,spread10bp_gap10,System D and internal repo,2,6,0,6,0.0,0,13,True,False
+2023-2026,spread10bp_gap10,System D and internal repo,4,6,1,5,16.666666666666668,1,13,True,False
+2023-2026,spread10bp_gap10,System D and internal repo,8,6,2,4,33.333333333333336,1,13,True,False
+2023-2026,spread10bp_gap10,System B and internal repo,2,3,0,3,0.0,0,13,True,False
+2023-2026,spread10bp_gap10,System B and internal repo,4,3,1,2,33.333333333333336,1,13,True,False
+2023-2026,spread10bp_gap10,System B and internal repo,8,3,1,2,33.333333333333336,1,13,True,False
+2023-2026,spread10bp_gap10,System D and TI,2,4,0,4,0.0,0,13,True,False
+2023-2026,spread10bp_gap10,System D and TI,4,4,0,4,0.0,0,13,True,False
+2023-2026,spread10bp_gap10,System D and TI,8,4,1,3,25.0,1,13,True,False
+2023-2026,spread10bp_gap10,Composite D >=20,2,13,0,13,0.0,0,13,True,False
+2023-2026,spread10bp_gap10,Composite D >=20,4,13,1,12,7.6923076923076925,1,13,True,False
+2023-2026,spread10bp_gap10,Composite D >=20,8,13,2,11,15.384615384615385,1,13,True,False
+2023-2026,spread10bp_gap10,Composite B >=20,2,13,0,13,0.0,0,13,True,False
+2023-2026,spread10bp_gap10,Composite B >=20,4,13,1,12,7.6923076923076925,1,13,True,False
+2023-2026,spread10bp_gap10,Composite B >=20,8,13,2,11,15.384615384615385,1,13,True,False
+2023-2026,spread10bp_gap10,Two factors >=50,2,1,0,1,0.0,0,13,True,False
+2023-2026,spread10bp_gap10,Two factors >=50,4,1,0,1,0.0,0,13,True,False
+2023-2026,spread10bp_gap10,Two factors >=50,8,1,0,1,0.0,0,13,True,False
+2023-2026,spread10bp_gap10_noncalendar,Baseline,2,144,0,144,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,Baseline,4,144,2,142,1.3888888888888888,1,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,Baseline,8,144,7,137,4.861111111111111,2,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,Funding >=25,2,7,0,7,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,Funding >=25,4,7,0,7,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,Funding >=25,8,7,0,7,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System D >=50,2,61,0,61,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System D >=50,4,61,2,59,3.278688524590164,1,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System D >=50,8,61,3,58,4.918032786885246,2,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System B >=50,2,53,0,53,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System B >=50,4,53,1,52,1.8867924528301887,1,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System B >=50,8,53,2,51,3.7735849056603774,2,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System D >=75,2,14,0,14,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System D >=75,4,14,0,14,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System D >=75,8,14,0,14,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System B >=75,2,18,0,18,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System B >=75,4,18,0,18,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System B >=75,8,18,0,18,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System D elevated and rising,2,23,0,23,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System D elevated and rising,4,23,2,21,8.695652173913043,1,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System D elevated and rising,8,23,3,20,13.043478260869565,1,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System B elevated and rising,2,36,0,36,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System B elevated and rising,4,36,1,35,2.7777777777777777,1,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System B elevated and rising,8,36,1,35,2.7777777777777777,1,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System D and internal repo,2,6,0,6,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System D and internal repo,4,6,0,6,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System D and internal repo,8,6,0,6,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System B and internal repo,2,3,0,3,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System B and internal repo,4,3,0,3,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System B and internal repo,8,3,0,3,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System D and TI,2,4,0,4,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System D and TI,4,4,0,4,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,System D and TI,8,4,0,4,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,Composite D >=20,2,13,0,13,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,Composite D >=20,4,13,0,13,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,Composite D >=20,8,13,0,13,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,Composite B >=20,2,13,0,13,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,Composite B >=20,4,13,0,13,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,Composite B >=20,8,13,0,13,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,Two factors >=50,2,1,0,1,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,Two factors >=50,4,1,0,1,0.0,0,4,True,False
+2023-2026,spread10bp_gap10_noncalendar,Two factors >=50,8,1,0,1,0.0,0,4,True,False
+2023-2026,spread10bp_persistent_gap10,Baseline,2,144,3,141,2.0833333333333335,2,6,True,False
+2023-2026,spread10bp_persistent_gap10,Baseline,4,144,7,137,4.861111111111111,2,6,True,False
+2023-2026,spread10bp_persistent_gap10,Baseline,8,144,21,123,14.583333333333334,4,6,True,False
+2023-2026,spread10bp_persistent_gap10,Funding >=25,2,7,0,7,0.0,0,6,True,False
+2023-2026,spread10bp_persistent_gap10,Funding >=25,4,7,0,7,0.0,0,6,True,False
+2023-2026,spread10bp_persistent_gap10,Funding >=25,8,7,0,7,0.0,0,6,True,False
+2023-2026,spread10bp_persistent_gap10,System D >=50,2,61,1,60,1.639344262295082,1,6,True,False
+2023-2026,spread10bp_persistent_gap10,System D >=50,4,61,3,58,4.918032786885246,1,6,True,False
+2023-2026,spread10bp_persistent_gap10,System D >=50,8,61,9,52,14.754098360655737,4,6,True,False
+2023-2026,spread10bp_persistent_gap10,System B >=50,2,53,2,51,3.7735849056603774,1,6,True,False
+2023-2026,spread10bp_persistent_gap10,System B >=50,4,53,3,50,5.660377358490566,1,6,True,False
+2023-2026,spread10bp_persistent_gap10,System B >=50,8,53,6,47,11.320754716981131,3,6,True,False
+2023-2026,spread10bp_persistent_gap10,System D >=75,2,14,0,14,0.0,0,6,True,False
+2023-2026,spread10bp_persistent_gap10,System D >=75,4,14,0,14,0.0,0,6,True,False
+2023-2026,spread10bp_persistent_gap10,System D >=75,8,14,0,14,0.0,0,6,True,False
+2023-2026,spread10bp_persistent_gap10,System B >=75,2,18,0,18,0.0,0,6,True,False
+2023-2026,spread10bp_persistent_gap10,System B >=75,4,18,0,18,0.0,0,6,True,False
+2023-2026,spread10bp_persistent_gap10,System B >=75,8,18,0,18,0.0,0,6,True,False
+2023-2026,spread10bp_persistent_gap10,System D elevated and rising,2,23,1,22,4.3478260869565215,1,6,True,False
+2023-2026,spread10bp_persistent_gap10,System D elevated and rising,4,23,1,22,4.3478260869565215,1,6,True,False
+2023-2026,spread10bp_persistent_gap10,System D elevated and rising,8,23,5,18,21.73913043478261,3,6,True,False
+2023-2026,spread10bp_persistent_gap10,System B elevated and rising,2,36,2,34,5.555555555555555,1,6,True,False
+2023-2026,spread10bp_persistent_gap10,System B elevated and rising,4,36,2,34,5.555555555555555,1,6,True,False
+2023-2026,spread10bp_persistent_gap10,System B elevated and rising,8,36,4,32,11.11111111111111,3,6,True,False
+2023-2026,spread10bp_persistent_gap10,System D and internal repo,2,6,0,6,0.0,0,6,True,False
+2023-2026,spread10bp_persistent_gap10,System D and internal repo,4,6,1,5,16.666666666666668,1,6,True,False
+2023-2026,spread10bp_persistent_gap10,System D and internal repo,8,6,2,4,33.333333333333336,1,6,True,False
+2023-2026,spread10bp_persistent_gap10,System B and internal repo,2,3,0,3,0.0,0,6,True,False
+2023-2026,spread10bp_persistent_gap10,System B and internal repo,4,3,1,2,33.333333333333336,1,6,True,False
+2023-2026,spread10bp_persistent_gap10,System B and internal repo,8,3,1,2,33.333333333333336,1,6,True,False
+2023-2026,spread10bp_persistent_gap10,System D and TI,2,4,0,4,0.0,0,6,True,False
+2023-2026,spread10bp_persistent_gap10,System D and TI,4,4,0,4,0.0,0,6,True,False
+2023-2026,spread10bp_persistent_gap10,System D and TI,8,4,1,3,25.0,1,6,True,False
+2023-2026,spread10bp_persistent_gap10,Composite D >=20,2,13,0,13,0.0,0,6,True,False
+2023-2026,spread10bp_persistent_gap10,Composite D >=20,4,13,1,12,7.6923076923076925,1,6,True,False
+2023-2026,spread10bp_persistent_gap10,Composite D >=20,8,13,2,11,15.384615384615385,1,6,True,False
+2023-2026,spread10bp_persistent_gap10,Composite B >=20,2,13,0,13,0.0,0,6,True,False
+2023-2026,spread10bp_persistent_gap10,Composite B >=20,4,13,1,12,7.6923076923076925,1,6,True,False
+2023-2026,spread10bp_persistent_gap10,Composite B >=20,8,13,2,11,15.384615384615385,1,6,True,False
+2023-2026,spread10bp_persistent_gap10,Two factors >=50,2,1,0,1,0.0,0,6,True,False
+2023-2026,spread10bp_persistent_gap10,Two factors >=50,4,1,0,1,0.0,0,6,True,False
+2023-2026,spread10bp_persistent_gap10,Two factors >=50,8,1,0,1,0.0,0,6,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,Baseline,2,144,0,144,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,Baseline,4,144,0,144,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,Baseline,8,144,2,142,1.3888888888888888,1,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,Funding >=25,2,7,0,7,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,Funding >=25,4,7,0,7,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,Funding >=25,8,7,0,7,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System D >=50,2,61,0,61,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System D >=50,4,61,0,61,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System D >=50,8,61,1,60,1.639344262295082,1,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System B >=50,2,53,0,53,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System B >=50,4,53,0,53,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System B >=50,8,53,1,52,1.8867924528301887,1,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System D >=75,2,14,0,14,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System D >=75,4,14,0,14,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System D >=75,8,14,0,14,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System B >=75,2,18,0,18,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System B >=75,4,18,0,18,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System B >=75,8,18,0,18,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System D elevated and rising,2,23,0,23,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System D elevated and rising,4,23,0,23,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System D elevated and rising,8,23,0,23,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System B elevated and rising,2,36,0,36,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System B elevated and rising,4,36,0,36,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System B elevated and rising,8,36,0,36,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System D and internal repo,2,6,0,6,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System D and internal repo,4,6,0,6,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System D and internal repo,8,6,0,6,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System B and internal repo,2,3,0,3,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System B and internal repo,4,3,0,3,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System B and internal repo,8,3,0,3,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System D and TI,2,4,0,4,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System D and TI,4,4,0,4,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,System D and TI,8,4,0,4,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,Composite D >=20,2,13,0,13,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,Composite D >=20,4,13,0,13,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,Composite D >=20,8,13,0,13,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,Composite B >=20,2,13,0,13,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,Composite B >=20,4,13,0,13,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,Composite B >=20,8,13,0,13,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,Two factors >=50,2,1,0,1,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,Two factors >=50,4,1,0,1,0.0,0,2,True,False
+2023-2026,spread10bp_persistent_gap10_noncalendar,Two factors >=50,8,1,0,1,0.0,0,2,True,False

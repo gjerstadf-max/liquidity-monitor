@@ -1,0 +1,1651 @@
+outcome,target,period,condition,horizon_weeks,signals,positive_signals,non_event_signals,event_rate_pct,episodes_captured,reachable_episodes,episode_capture_pct,out_of_sample_validated,research_only
+elevated_6bp,all_episodes,All,Baseline,2,277,17,260,6.137184115523466,10,10,100.0,False,True
+elevated_6bp,all_episodes,All,Funding >=25,2,10,3,7,30.0,3,10,30.0,False,True
+elevated_6bp,all_episodes,All,System D >=50,2,59,4,55,6.779661016949152,3,10,30.0,False,True
+elevated_6bp,all_episodes,All,System B >=50,2,57,4,53,7.017543859649122,3,10,30.0,False,True
+elevated_6bp,all_episodes,All,System D elevated and rising,2,26,4,22,15.384615384615385,3,10,30.0,False,True
+elevated_6bp,all_episodes,All,System B elevated and rising,2,45,5,40,11.11111111111111,3,10,30.0,False,True
+elevated_6bp,all_episodes,All,Internal repo >=40,2,36,3,33,8.333333333333334,2,10,20.0,False,True
+elevated_6bp,all_episodes,All,System D and internal repo,2,7,0,7,0.0,0,10,0.0,False,True
+elevated_6bp,all_episodes,All,System B and internal repo,2,6,0,6,0.0,0,10,0.0,False,True
+elevated_6bp,all_episodes,All,Composite D >=20,2,26,1,25,3.8461538461538463,1,10,10.0,False,True
+elevated_6bp,all_episodes,All,Composite B >=20,2,29,1,28,3.4482758620689653,1,10,10.0,False,True
+elevated_6bp,all_episodes,All,Baseline,4,277,28,249,10.108303249097473,10,10,100.0,False,True
+elevated_6bp,all_episodes,All,Funding >=25,4,10,4,6,40.0,4,10,40.0,False,True
+elevated_6bp,all_episodes,All,System D >=50,4,59,7,52,11.864406779661017,3,10,30.0,False,True
+elevated_6bp,all_episodes,All,System B >=50,4,57,7,50,12.280701754385966,4,10,40.0,False,True
+elevated_6bp,all_episodes,All,System D elevated and rising,4,26,5,21,19.23076923076923,3,10,30.0,False,True
+elevated_6bp,all_episodes,All,System B elevated and rising,4,45,6,39,13.333333333333334,3,10,30.0,False,True
+elevated_6bp,all_episodes,All,Internal repo >=40,4,36,5,31,13.88888888888889,4,10,40.0,False,True
+elevated_6bp,all_episodes,All,System D and internal repo,4,7,2,5,28.571428571428573,2,10,20.0,False,True
+elevated_6bp,all_episodes,All,System B and internal repo,4,6,2,4,33.333333333333336,2,10,20.0,False,True
+elevated_6bp,all_episodes,All,Composite D >=20,4,26,3,23,11.538461538461538,3,10,30.0,False,True
+elevated_6bp,all_episodes,All,Composite B >=20,4,29,2,27,6.896551724137931,2,10,20.0,False,True
+elevated_6bp,all_episodes,All,Baseline,8,277,56,221,20.216606498194945,14,14,100.0,False,True
+elevated_6bp,all_episodes,All,Funding >=25,8,10,7,3,70.0,6,14,42.857142857142854,False,True
+elevated_6bp,all_episodes,All,System D >=50,8,59,17,42,28.8135593220339,5,14,35.714285714285715,False,True
+elevated_6bp,all_episodes,All,System B >=50,8,57,16,41,28.07017543859649,6,14,42.857142857142854,False,True
+elevated_6bp,all_episodes,All,System D elevated and rising,8,26,9,17,34.61538461538461,5,14,35.714285714285715,False,True
+elevated_6bp,all_episodes,All,System B elevated and rising,8,45,9,36,20.0,4,14,28.571428571428573,False,True
+elevated_6bp,all_episodes,All,Internal repo >=40,8,36,8,28,22.22222222222222,5,14,35.714285714285715,False,True
+elevated_6bp,all_episodes,All,System D and internal repo,8,7,4,3,57.142857142857146,2,14,14.285714285714286,False,True
+elevated_6bp,all_episodes,All,System B and internal repo,8,6,3,3,50.0,2,14,14.285714285714286,False,True
+elevated_6bp,all_episodes,All,Composite D >=20,8,26,7,19,26.923076923076923,6,14,42.857142857142854,False,True
+elevated_6bp,all_episodes,All,Composite B >=20,8,29,6,23,20.689655172413794,5,14,35.714285714285715,False,True
+elevated_6bp,all_episodes,2019-2022,Baseline,2,143,7,136,4.895104895104895,4,4,100.0,False,True
+elevated_6bp,all_episodes,2019-2022,Funding >=25,2,4,2,2,50.0,2,4,50.0,False,True
+elevated_6bp,all_episodes,2019-2022,System D >=50,2,1,0,1,0.0,0,4,0.0,False,True
+elevated_6bp,all_episodes,2019-2022,System B >=50,2,9,0,9,0.0,0,4,0.0,False,True
+elevated_6bp,all_episodes,2019-2022,System D elevated and rising,2,6,1,5,16.666666666666668,1,4,25.0,False,True
+elevated_6bp,all_episodes,2019-2022,System B elevated and rising,2,14,0,14,0.0,0,4,0.0,False,True
+elevated_6bp,all_episodes,2019-2022,Internal repo >=40,2,12,3,9,25.0,2,4,50.0,False,True
+elevated_6bp,all_episodes,2019-2022,System D and internal repo,2,1,0,1,0.0,0,4,0.0,False,True
+elevated_6bp,all_episodes,2019-2022,System B and internal repo,2,3,0,3,0.0,0,4,0.0,False,True
+elevated_6bp,all_episodes,2019-2022,Composite D >=20,2,13,1,12,7.6923076923076925,1,4,25.0,False,True
+elevated_6bp,all_episodes,2019-2022,Composite B >=20,2,16,1,15,6.25,1,4,25.0,False,True
+elevated_6bp,all_episodes,2019-2022,Baseline,4,143,10,133,6.993006993006993,4,4,100.0,False,True
+elevated_6bp,all_episodes,2019-2022,Funding >=25,4,4,3,1,75.0,3,4,75.0,False,True
+elevated_6bp,all_episodes,2019-2022,System D >=50,4,1,0,1,0.0,0,4,0.0,False,True
+elevated_6bp,all_episodes,2019-2022,System B >=50,4,9,0,9,0.0,0,4,0.0,False,True
+elevated_6bp,all_episodes,2019-2022,System D elevated and rising,4,6,1,5,16.666666666666668,1,4,25.0,False,True
+elevated_6bp,all_episodes,2019-2022,System B elevated and rising,4,14,0,14,0.0,0,4,0.0,False,True
+elevated_6bp,all_episodes,2019-2022,Internal repo >=40,4,12,3,9,25.0,2,4,50.0,False,True
+elevated_6bp,all_episodes,2019-2022,System D and internal repo,4,1,0,1,0.0,0,4,0.0,False,True
+elevated_6bp,all_episodes,2019-2022,System B and internal repo,4,3,0,3,0.0,0,4,0.0,False,True
+elevated_6bp,all_episodes,2019-2022,Composite D >=20,4,13,2,11,15.384615384615385,2,4,50.0,False,True
+elevated_6bp,all_episodes,2019-2022,Composite B >=20,4,16,1,15,6.25,1,4,25.0,False,True
+elevated_6bp,all_episodes,2019-2022,Baseline,8,143,17,126,11.888111888111888,5,5,100.0,False,True
+elevated_6bp,all_episodes,2019-2022,Funding >=25,8,4,3,1,75.0,3,5,60.0,False,True
+elevated_6bp,all_episodes,2019-2022,System D >=50,8,1,0,1,0.0,0,5,0.0,False,True
+elevated_6bp,all_episodes,2019-2022,System B >=50,8,9,0,9,0.0,0,5,0.0,False,True
+elevated_6bp,all_episodes,2019-2022,System D elevated and rising,8,6,1,5,16.666666666666668,1,5,20.0,False,True
+elevated_6bp,all_episodes,2019-2022,System B elevated and rising,8,14,0,14,0.0,0,5,0.0,False,True
+elevated_6bp,all_episodes,2019-2022,Internal repo >=40,8,12,4,8,33.333333333333336,3,5,60.0,False,True
+elevated_6bp,all_episodes,2019-2022,System D and internal repo,8,1,0,1,0.0,0,5,0.0,False,True
+elevated_6bp,all_episodes,2019-2022,System B and internal repo,8,3,0,3,0.0,0,5,0.0,False,True
+elevated_6bp,all_episodes,2019-2022,Composite D >=20,8,13,3,10,23.076923076923077,3,5,60.0,False,True
+elevated_6bp,all_episodes,2019-2022,Composite B >=20,8,16,2,14,12.5,2,5,40.0,False,True
+elevated_6bp,all_episodes,2023-2026,Baseline,2,126,10,116,7.936507936507937,6,6,100.0,False,True
+elevated_6bp,all_episodes,2023-2026,Funding >=25,2,6,1,5,16.666666666666668,1,6,16.666666666666668,False,True
+elevated_6bp,all_episodes,2023-2026,System D >=50,2,56,4,52,7.142857142857143,3,6,50.0,False,True
+elevated_6bp,all_episodes,2023-2026,System B >=50,2,48,4,44,8.333333333333334,3,6,50.0,False,True
+elevated_6bp,all_episodes,2023-2026,System D elevated and rising,2,20,3,17,15.0,2,6,33.333333333333336,False,True
+elevated_6bp,all_episodes,2023-2026,System B elevated and rising,2,31,5,26,16.129032258064516,3,6,50.0,False,True
+elevated_6bp,all_episodes,2023-2026,Internal repo >=40,2,19,0,19,0.0,0,6,0.0,False,True
+elevated_6bp,all_episodes,2023-2026,System D and internal repo,2,6,0,6,0.0,0,6,0.0,False,True
+elevated_6bp,all_episodes,2023-2026,System B and internal repo,2,3,0,3,0.0,0,6,0.0,False,True
+elevated_6bp,all_episodes,2023-2026,Composite D >=20,2,13,0,13,0.0,0,6,0.0,False,True
+elevated_6bp,all_episodes,2023-2026,Composite B >=20,2,13,0,13,0.0,0,6,0.0,False,True
+elevated_6bp,all_episodes,2023-2026,Baseline,4,126,18,108,14.285714285714286,6,6,100.0,False,True
+elevated_6bp,all_episodes,2023-2026,Funding >=25,4,6,1,5,16.666666666666668,1,6,16.666666666666668,False,True
+elevated_6bp,all_episodes,2023-2026,System D >=50,4,56,7,49,12.5,3,6,50.0,False,True
+elevated_6bp,all_episodes,2023-2026,System B >=50,4,48,7,41,14.583333333333334,4,6,66.66666666666667,False,True
+elevated_6bp,all_episodes,2023-2026,System D elevated and rising,4,20,4,16,20.0,2,6,33.333333333333336,False,True
+elevated_6bp,all_episodes,2023-2026,System B elevated and rising,4,31,6,25,19.35483870967742,3,6,50.0,False,True
+elevated_6bp,all_episodes,2023-2026,Internal repo >=40,4,19,2,17,10.526315789473685,2,6,33.333333333333336,False,True
+elevated_6bp,all_episodes,2023-2026,System D and internal repo,4,6,2,4,33.333333333333336,2,6,33.333333333333336,False,True
+elevated_6bp,all_episodes,2023-2026,System B and internal repo,4,3,2,1,66.66666666666667,2,6,33.333333333333336,False,True
+elevated_6bp,all_episodes,2023-2026,Composite D >=20,4,13,1,12,7.6923076923076925,1,6,16.666666666666668,False,True
+elevated_6bp,all_episodes,2023-2026,Composite B >=20,4,13,1,12,7.6923076923076925,1,6,16.666666666666668,False,True
+elevated_6bp,all_episodes,2023-2026,Baseline,8,126,39,87,30.952380952380953,9,9,100.0,False,True
+elevated_6bp,all_episodes,2023-2026,Funding >=25,8,6,4,2,66.66666666666667,3,9,33.333333333333336,False,True
+elevated_6bp,all_episodes,2023-2026,System D >=50,8,56,17,39,30.357142857142858,5,9,55.55555555555556,False,True
+elevated_6bp,all_episodes,2023-2026,System B >=50,8,48,16,32,33.333333333333336,6,9,66.66666666666667,False,True
+elevated_6bp,all_episodes,2023-2026,System D elevated and rising,8,20,8,12,40.0,4,9,44.44444444444444,False,True
+elevated_6bp,all_episodes,2023-2026,System B elevated and rising,8,31,9,22,29.032258064516128,4,9,44.44444444444444,False,True
+elevated_6bp,all_episodes,2023-2026,Internal repo >=40,8,19,4,15,21.05263157894737,2,9,22.22222222222222,False,True
+elevated_6bp,all_episodes,2023-2026,System D and internal repo,8,6,4,2,66.66666666666667,2,9,22.22222222222222,False,True
+elevated_6bp,all_episodes,2023-2026,System B and internal repo,8,3,3,0,100.0,2,9,22.22222222222222,False,True
+elevated_6bp,all_episodes,2023-2026,Composite D >=20,8,13,4,9,30.76923076923077,3,9,33.333333333333336,False,True
+elevated_6bp,all_episodes,2023-2026,Composite B >=20,8,13,4,9,30.76923076923077,3,9,33.333333333333336,False,True
+elevated_6bp,all_episodes,Calendar origins,Baseline,2,83,7,76,8.433734939759036,7,7,100.0,False,True
+elevated_6bp,all_episodes,Calendar origins,Funding >=25,2,7,2,5,28.571428571428573,2,7,28.571428571428573,False,True
+elevated_6bp,all_episodes,Calendar origins,System D >=50,2,18,2,16,11.11111111111111,2,7,28.571428571428573,False,True
+elevated_6bp,all_episodes,Calendar origins,System B >=50,2,20,2,18,10.0,2,7,28.571428571428573,False,True
+elevated_6bp,all_episodes,Calendar origins,System D elevated and rising,2,11,3,8,27.272727272727273,3,7,42.857142857142854,False,True
+elevated_6bp,all_episodes,Calendar origins,System B elevated and rising,2,15,2,13,13.333333333333334,2,7,28.571428571428573,False,True
+elevated_6bp,all_episodes,Calendar origins,Internal repo >=40,2,17,1,16,5.882352941176471,1,7,14.285714285714286,False,True
+elevated_6bp,all_episodes,Calendar origins,System D and internal repo,2,5,0,5,0.0,0,7,0.0,False,True
+elevated_6bp,all_episodes,Calendar origins,System B and internal repo,2,4,0,4,0.0,0,7,0.0,False,True
+elevated_6bp,all_episodes,Calendar origins,Composite D >=20,2,10,1,9,10.0,1,7,14.285714285714286,False,True
+elevated_6bp,all_episodes,Calendar origins,Composite B >=20,2,11,1,10,9.090909090909092,1,7,14.285714285714286,False,True
+elevated_6bp,all_episodes,Calendar origins,Baseline,4,83,10,73,12.048192771084338,9,9,100.0,False,True
+elevated_6bp,all_episodes,Calendar origins,Funding >=25,4,7,2,5,28.571428571428573,2,9,22.22222222222222,False,True
+elevated_6bp,all_episodes,Calendar origins,System D >=50,4,18,4,14,22.22222222222222,3,9,33.333333333333336,False,True
+elevated_6bp,all_episodes,Calendar origins,System B >=50,4,20,5,15,25.0,4,9,44.44444444444444,False,True
+elevated_6bp,all_episodes,Calendar origins,System D elevated and rising,4,11,3,8,27.272727272727273,3,9,33.333333333333336,False,True
+elevated_6bp,all_episodes,Calendar origins,System B elevated and rising,4,15,3,12,20.0,3,9,33.333333333333336,False,True
+elevated_6bp,all_episodes,Calendar origins,Internal repo >=40,4,17,3,14,17.647058823529413,3,9,33.333333333333336,False,True
+elevated_6bp,all_episodes,Calendar origins,System D and internal repo,4,5,2,3,40.0,2,9,22.22222222222222,False,True
+elevated_6bp,all_episodes,Calendar origins,System B and internal repo,4,4,2,2,50.0,2,9,22.22222222222222,False,True
+elevated_6bp,all_episodes,Calendar origins,Composite D >=20,4,10,2,8,20.0,2,9,22.22222222222222,False,True
+elevated_6bp,all_episodes,Calendar origins,Composite B >=20,4,11,2,9,18.181818181818183,2,9,22.22222222222222,False,True
+elevated_6bp,all_episodes,Calendar origins,Baseline,8,83,17,66,20.481927710843372,12,12,100.0,False,True
+elevated_6bp,all_episodes,Calendar origins,Funding >=25,8,7,4,3,57.142857142857146,4,12,33.333333333333336,False,True
+elevated_6bp,all_episodes,Calendar origins,System D >=50,8,18,5,13,27.77777777777778,3,12,25.0,False,True
+elevated_6bp,all_episodes,Calendar origins,System B >=50,8,20,6,14,30.0,4,12,33.333333333333336,False,True
+elevated_6bp,all_episodes,Calendar origins,System D elevated and rising,8,11,4,7,36.36363636363637,4,12,33.333333333333336,False,True
+elevated_6bp,all_episodes,Calendar origins,System B elevated and rising,8,15,3,12,20.0,3,12,25.0,False,True
+elevated_6bp,all_episodes,Calendar origins,Internal repo >=40,8,17,4,13,23.529411764705884,3,12,25.0,False,True
+elevated_6bp,all_episodes,Calendar origins,System D and internal repo,8,5,3,2,60.0,2,12,16.666666666666668,False,True
+elevated_6bp,all_episodes,Calendar origins,System B and internal repo,8,4,3,1,75.0,2,12,16.666666666666668,False,True
+elevated_6bp,all_episodes,Calendar origins,Composite D >=20,8,10,3,7,30.0,3,12,25.0,False,True
+elevated_6bp,all_episodes,Calendar origins,Composite B >=20,8,11,3,8,27.272727272727273,3,12,25.0,False,True
+elevated_6bp,all_episodes,Noncalendar origins,Baseline,2,194,10,184,5.154639175257732,9,9,100.0,False,True
+elevated_6bp,all_episodes,Noncalendar origins,Funding >=25,2,3,1,2,33.333333333333336,1,9,11.11111111111111,False,True
+elevated_6bp,all_episodes,Noncalendar origins,System D >=50,2,41,2,39,4.878048780487805,2,9,22.22222222222222,False,True
+elevated_6bp,all_episodes,Noncalendar origins,System B >=50,2,37,2,35,5.405405405405405,2,9,22.22222222222222,False,True
+elevated_6bp,all_episodes,Noncalendar origins,System D elevated and rising,2,15,1,14,6.666666666666667,1,9,11.11111111111111,False,True
+elevated_6bp,all_episodes,Noncalendar origins,System B elevated and rising,2,30,3,27,10.0,2,9,22.22222222222222,False,True
+elevated_6bp,all_episodes,Noncalendar origins,Internal repo >=40,2,19,2,17,10.526315789473685,2,9,22.22222222222222,False,True
+elevated_6bp,all_episodes,Noncalendar origins,System D and internal repo,2,2,0,2,0.0,0,9,0.0,False,True
+elevated_6bp,all_episodes,Noncalendar origins,System B and internal repo,2,2,0,2,0.0,0,9,0.0,False,True
+elevated_6bp,all_episodes,Noncalendar origins,Composite D >=20,2,16,0,16,0.0,0,9,0.0,False,True
+elevated_6bp,all_episodes,Noncalendar origins,Composite B >=20,2,18,0,18,0.0,0,9,0.0,False,True
+elevated_6bp,all_episodes,Noncalendar origins,Baseline,4,194,18,176,9.278350515463918,10,10,100.0,False,True
+elevated_6bp,all_episodes,Noncalendar origins,Funding >=25,4,3,2,1,66.66666666666667,2,10,20.0,False,True
+elevated_6bp,all_episodes,Noncalendar origins,System D >=50,4,41,3,38,7.317073170731708,3,10,30.0,False,True
+elevated_6bp,all_episodes,Noncalendar origins,System B >=50,4,37,2,35,5.405405405405405,2,10,20.0,False,True
+elevated_6bp,all_episodes,Noncalendar origins,System D elevated and rising,4,15,2,13,13.333333333333334,1,10,10.0,False,True
+elevated_6bp,all_episodes,Noncalendar origins,System B elevated and rising,4,30,3,27,10.0,2,10,20.0,False,True
+elevated_6bp,all_episodes,Noncalendar origins,Internal repo >=40,4,19,2,17,10.526315789473685,2,10,20.0,False,True
+elevated_6bp,all_episodes,Noncalendar origins,System D and internal repo,4,2,0,2,0.0,0,10,0.0,False,True
+elevated_6bp,all_episodes,Noncalendar origins,System B and internal repo,4,2,0,2,0.0,0,10,0.0,False,True
+elevated_6bp,all_episodes,Noncalendar origins,Composite D >=20,4,16,1,15,6.25,1,10,10.0,False,True
+elevated_6bp,all_episodes,Noncalendar origins,Composite B >=20,4,18,0,18,0.0,0,10,0.0,False,True
+elevated_6bp,all_episodes,Noncalendar origins,Baseline,8,194,39,155,20.103092783505154,14,14,100.0,False,True
+elevated_6bp,all_episodes,Noncalendar origins,Funding >=25,8,3,3,0,100.0,3,14,21.428571428571427,False,True
+elevated_6bp,all_episodes,Noncalendar origins,System D >=50,8,41,12,29,29.26829268292683,5,14,35.714285714285715,False,True
+elevated_6bp,all_episodes,Noncalendar origins,System B >=50,8,37,10,27,27.027027027027028,4,14,28.571428571428573,False,True
+elevated_6bp,all_episodes,Noncalendar origins,System D elevated and rising,8,15,5,10,33.333333333333336,2,14,14.285714285714286,False,True
+elevated_6bp,all_episodes,Noncalendar origins,System B elevated and rising,8,30,6,24,20.0,3,14,21.428571428571427,False,True
+elevated_6bp,all_episodes,Noncalendar origins,Internal repo >=40,8,19,4,15,21.05263157894737,4,14,28.571428571428573,False,True
+elevated_6bp,all_episodes,Noncalendar origins,System D and internal repo,8,2,1,1,50.0,1,14,7.142857142857143,False,True
+elevated_6bp,all_episodes,Noncalendar origins,System B and internal repo,8,2,0,2,0.0,0,14,0.0,False,True
+elevated_6bp,all_episodes,Noncalendar origins,Composite D >=20,8,16,4,12,25.0,4,14,28.571428571428573,False,True
+elevated_6bp,all_episodes,Noncalendar origins,Composite B >=20,8,18,3,15,16.666666666666668,3,14,21.428571428571427,False,True
+elevated_6bp,noncalendar_onsets,All,Baseline,2,277,3,274,1.0830324909747293,2,2,100.0,False,True
+elevated_6bp,noncalendar_onsets,All,Funding >=25,2,10,0,10,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,System D >=50,2,59,0,59,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,System B >=50,2,57,0,57,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,System D elevated and rising,2,26,0,26,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,System B elevated and rising,2,45,2,43,4.444444444444445,1,2,50.0,False,True
+elevated_6bp,noncalendar_onsets,All,Internal repo >=40,2,36,0,36,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,System D and internal repo,2,7,0,7,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,System B and internal repo,2,6,0,6,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,Composite D >=20,2,26,0,26,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,Composite B >=20,2,29,0,29,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,Baseline,4,277,7,270,2.527075812274368,2,2,100.0,False,True
+elevated_6bp,noncalendar_onsets,All,Funding >=25,4,10,0,10,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,System D >=50,4,59,0,59,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,System B >=50,4,57,1,56,1.7543859649122806,1,2,50.0,False,True
+elevated_6bp,noncalendar_onsets,All,System D elevated and rising,4,26,0,26,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,System B elevated and rising,4,45,3,42,6.666666666666667,1,2,50.0,False,True
+elevated_6bp,noncalendar_onsets,All,Internal repo >=40,4,36,0,36,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,System D and internal repo,4,7,0,7,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,System B and internal repo,4,6,0,6,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,Composite D >=20,4,26,0,26,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,Composite B >=20,4,29,0,29,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,Baseline,8,277,16,261,5.776173285198556,4,4,100.0,False,True
+elevated_6bp,noncalendar_onsets,All,Funding >=25,8,10,1,9,10.0,1,4,25.0,False,True
+elevated_6bp,noncalendar_onsets,All,System D >=50,8,59,0,59,0.0,0,4,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,System B >=50,8,57,1,56,1.7543859649122806,1,4,25.0,False,True
+elevated_6bp,noncalendar_onsets,All,System D elevated and rising,8,26,1,25,3.8461538461538463,1,4,25.0,False,True
+elevated_6bp,noncalendar_onsets,All,System B elevated and rising,8,45,3,42,6.666666666666667,1,4,25.0,False,True
+elevated_6bp,noncalendar_onsets,All,Internal repo >=40,8,36,1,35,2.7777777777777777,1,4,25.0,False,True
+elevated_6bp,noncalendar_onsets,All,System D and internal repo,8,7,0,7,0.0,0,4,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,System B and internal repo,8,6,0,6,0.0,0,4,0.0,False,True
+elevated_6bp,noncalendar_onsets,All,Composite D >=20,8,26,1,25,3.8461538461538463,1,4,25.0,False,True
+elevated_6bp,noncalendar_onsets,All,Composite B >=20,8,29,1,28,3.4482758620689653,1,4,25.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,Baseline,2,143,1,142,0.6993006993006993,1,1,100.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,Funding >=25,2,4,0,4,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,System D >=50,2,1,0,1,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,System B >=50,2,9,0,9,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,System D elevated and rising,2,6,0,6,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,System B elevated and rising,2,14,0,14,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,Internal repo >=40,2,12,0,12,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,System D and internal repo,2,1,0,1,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,System B and internal repo,2,3,0,3,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,Composite D >=20,2,13,0,13,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,Composite B >=20,2,16,0,16,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,Baseline,4,143,3,140,2.097902097902098,1,1,100.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,Funding >=25,4,4,0,4,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,System D >=50,4,1,0,1,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,System B >=50,4,9,0,9,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,System D elevated and rising,4,6,0,6,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,System B elevated and rising,4,14,0,14,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,Internal repo >=40,4,12,0,12,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,System D and internal repo,4,1,0,1,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,System B and internal repo,4,3,0,3,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,Composite D >=20,4,13,0,13,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,Composite B >=20,4,16,0,16,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,Baseline,8,143,9,134,6.293706293706293,2,2,100.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,Funding >=25,8,4,0,4,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,System D >=50,8,1,0,1,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,System B >=50,8,9,0,9,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,System D elevated and rising,8,6,0,6,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,System B elevated and rising,8,14,0,14,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,Internal repo >=40,8,12,1,11,8.333333333333334,1,2,50.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,System D and internal repo,8,1,0,1,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,System B and internal repo,8,3,0,3,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,Composite D >=20,8,13,1,12,7.6923076923076925,1,2,50.0,False,True
+elevated_6bp,noncalendar_onsets,2019-2022,Composite B >=20,8,16,1,15,6.25,1,2,50.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,Baseline,2,126,2,124,1.5873015873015872,1,1,100.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,Funding >=25,2,6,0,6,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,System D >=50,2,56,0,56,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,System B >=50,2,48,0,48,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,System D elevated and rising,2,20,0,20,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,System B elevated and rising,2,31,2,29,6.451612903225806,1,1,100.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,Internal repo >=40,2,19,0,19,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,System D and internal repo,2,6,0,6,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,System B and internal repo,2,3,0,3,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,Composite D >=20,2,13,0,13,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,Composite B >=20,2,13,0,13,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,Baseline,4,126,4,122,3.1746031746031744,1,1,100.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,Funding >=25,4,6,0,6,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,System D >=50,4,56,0,56,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,System B >=50,4,48,1,47,2.0833333333333335,1,1,100.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,System D elevated and rising,4,20,0,20,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,System B elevated and rising,4,31,3,28,9.67741935483871,1,1,100.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,Internal repo >=40,4,19,0,19,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,System D and internal repo,4,6,0,6,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,System B and internal repo,4,3,0,3,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,Composite D >=20,4,13,0,13,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,Composite B >=20,4,13,0,13,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,Baseline,8,126,7,119,5.555555555555555,2,2,100.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,Funding >=25,8,6,1,5,16.666666666666668,1,2,50.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,System D >=50,8,56,0,56,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,System B >=50,8,48,1,47,2.0833333333333335,1,2,50.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,System D elevated and rising,8,20,1,19,5.0,1,2,50.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,System B elevated and rising,8,31,3,28,9.67741935483871,1,2,50.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,Internal repo >=40,8,19,0,19,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,System D and internal repo,8,6,0,6,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,System B and internal repo,8,3,0,3,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,Composite D >=20,8,13,0,13,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,2023-2026,Composite B >=20,8,13,0,13,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,Baseline,2,83,1,82,1.2048192771084338,1,1,100.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,Funding >=25,2,7,0,7,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,System D >=50,2,18,0,18,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,System B >=50,2,20,0,20,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,System D elevated and rising,2,11,0,11,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,System B elevated and rising,2,15,0,15,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,Internal repo >=40,2,17,0,17,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,System D and internal repo,2,5,0,5,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,System B and internal repo,2,4,0,4,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,Composite D >=20,2,10,0,10,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,Composite B >=20,2,11,0,11,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,Baseline,4,83,2,81,2.4096385542168677,2,2,100.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,Funding >=25,4,7,0,7,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,System D >=50,4,18,0,18,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,System B >=50,4,20,1,19,5.0,1,2,50.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,System D elevated and rising,4,11,0,11,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,System B elevated and rising,4,15,1,14,6.666666666666667,1,2,50.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,Internal repo >=40,4,17,0,17,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,System D and internal repo,4,5,0,5,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,System B and internal repo,4,4,0,4,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,Composite D >=20,4,10,0,10,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,Composite B >=20,4,11,0,11,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,Baseline,8,83,4,79,4.819277108433735,3,3,100.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,Funding >=25,8,7,1,6,14.285714285714286,1,3,33.333333333333336,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,System D >=50,8,18,0,18,0.0,0,3,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,System B >=50,8,20,1,19,5.0,1,3,33.333333333333336,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,System D elevated and rising,8,11,1,10,9.090909090909092,1,3,33.333333333333336,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,System B elevated and rising,8,15,1,14,6.666666666666667,1,3,33.333333333333336,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,Internal repo >=40,8,17,0,17,0.0,0,3,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,System D and internal repo,8,5,0,5,0.0,0,3,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,System B and internal repo,8,4,0,4,0.0,0,3,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,Composite D >=20,8,10,0,10,0.0,0,3,0.0,False,True
+elevated_6bp,noncalendar_onsets,Calendar origins,Composite B >=20,8,11,0,11,0.0,0,3,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,Baseline,2,194,2,192,1.0309278350515463,1,1,100.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,Funding >=25,2,3,0,3,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,System D >=50,2,41,0,41,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,System B >=50,2,37,0,37,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,System D elevated and rising,2,15,0,15,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,System B elevated and rising,2,30,2,28,6.666666666666667,1,1,100.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,Internal repo >=40,2,19,0,19,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,System D and internal repo,2,2,0,2,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,System B and internal repo,2,2,0,2,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,Composite D >=20,2,16,0,16,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,Composite B >=20,2,18,0,18,0.0,0,1,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,Baseline,4,194,5,189,2.577319587628866,2,2,100.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,Funding >=25,4,3,0,3,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,System D >=50,4,41,0,41,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,System B >=50,4,37,0,37,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,System D elevated and rising,4,15,0,15,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,System B elevated and rising,4,30,2,28,6.666666666666667,1,2,50.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,Internal repo >=40,4,19,0,19,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,System D and internal repo,4,2,0,2,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,System B and internal repo,4,2,0,2,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,Composite D >=20,4,16,0,16,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,Composite B >=20,4,18,0,18,0.0,0,2,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,Baseline,8,194,12,182,6.185567010309279,4,4,100.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,Funding >=25,8,3,0,3,0.0,0,4,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,System D >=50,8,41,0,41,0.0,0,4,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,System B >=50,8,37,0,37,0.0,0,4,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,System D elevated and rising,8,15,0,15,0.0,0,4,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,System B elevated and rising,8,30,2,28,6.666666666666667,1,4,25.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,Internal repo >=40,8,19,1,18,5.2631578947368425,1,4,25.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,System D and internal repo,8,2,0,2,0.0,0,4,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,System B and internal repo,8,2,0,2,0.0,0,4,0.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,Composite D >=20,8,16,1,15,6.25,1,4,25.0,False,True
+elevated_6bp,noncalendar_onsets,Noncalendar origins,Composite B >=20,8,18,1,17,5.555555555555555,1,4,25.0,False,True
+material_10bp,all_episodes,All,Baseline,2,297,11,286,3.7037037037037037,7,7,100.0,False,True
+material_10bp,all_episodes,All,Funding >=25,2,11,1,10,9.090909090909092,1,7,14.285714285714286,False,True
+material_10bp,all_episodes,All,System D >=50,2,63,1,62,1.5873015873015872,1,7,14.285714285714286,False,True
+material_10bp,all_episodes,All,System B >=50,2,61,2,59,3.278688524590164,1,7,14.285714285714286,False,True
+material_10bp,all_episodes,All,System D elevated and rising,2,29,1,28,3.4482758620689653,1,7,14.285714285714286,False,True
+material_10bp,all_episodes,All,System B elevated and rising,2,49,2,47,4.081632653061225,1,7,14.285714285714286,False,True
+material_10bp,all_episodes,All,Internal repo >=40,2,39,2,37,5.128205128205129,2,7,28.571428571428573,False,True
+material_10bp,all_episodes,All,System D and internal repo,2,7,0,7,0.0,0,7,0.0,False,True
+material_10bp,all_episodes,All,System B and internal repo,2,6,0,6,0.0,0,7,0.0,False,True
+material_10bp,all_episodes,All,Composite D >=20,2,27,1,26,3.7037037037037037,1,7,14.285714285714286,False,True
+material_10bp,all_episodes,All,Composite B >=20,2,29,1,28,3.4482758620689653,1,7,14.285714285714286,False,True
+material_10bp,all_episodes,All,Baseline,4,297,23,274,7.744107744107744,9,9,100.0,False,True
+material_10bp,all_episodes,All,Funding >=25,4,11,1,10,9.090909090909092,1,9,11.11111111111111,False,True
+material_10bp,all_episodes,All,System D >=50,4,63,5,58,7.936507936507937,2,9,22.22222222222222,False,True
+material_10bp,all_episodes,All,System B >=50,4,61,4,57,6.557377049180328,2,9,22.22222222222222,False,True
+material_10bp,all_episodes,All,System D elevated and rising,4,29,4,25,13.793103448275861,3,9,33.333333333333336,False,True
+material_10bp,all_episodes,All,System B elevated and rising,4,49,3,46,6.122448979591836,2,9,22.22222222222222,False,True
+material_10bp,all_episodes,All,Internal repo >=40,4,39,4,35,10.256410256410257,4,9,44.44444444444444,False,True
+material_10bp,all_episodes,All,System D and internal repo,4,7,1,6,14.285714285714286,1,9,11.11111111111111,False,True
+material_10bp,all_episodes,All,System B and internal repo,4,6,1,5,16.666666666666668,1,9,11.11111111111111,False,True
+material_10bp,all_episodes,All,Composite D >=20,4,27,4,23,14.814814814814815,3,9,33.333333333333336,False,True
+material_10bp,all_episodes,All,Composite B >=20,4,29,3,26,10.344827586206897,3,9,33.333333333333336,False,True
+material_10bp,all_episodes,All,Baseline,8,297,43,254,14.478114478114477,12,12,100.0,False,True
+material_10bp,all_episodes,All,Funding >=25,8,11,2,9,18.181818181818183,3,12,25.0,False,True
+material_10bp,all_episodes,All,System D >=50,8,63,9,54,14.285714285714286,5,12,41.666666666666664,False,True
+material_10bp,all_episodes,All,System B >=50,8,61,6,55,9.836065573770492,4,12,33.333333333333336,False,True
+material_10bp,all_episodes,All,System D elevated and rising,8,29,6,23,20.689655172413794,5,12,41.666666666666664,False,True
+material_10bp,all_episodes,All,System B elevated and rising,8,49,4,45,8.16326530612245,4,12,33.333333333333336,False,True
+material_10bp,all_episodes,All,Internal repo >=40,8,39,6,33,15.384615384615385,6,12,50.0,False,True
+material_10bp,all_episodes,All,System D and internal repo,8,7,2,5,28.571428571428573,1,12,8.333333333333334,False,True
+material_10bp,all_episodes,All,System B and internal repo,8,6,1,5,16.666666666666668,1,12,8.333333333333334,False,True
+material_10bp,all_episodes,All,Composite D >=20,8,27,6,21,22.22222222222222,6,12,50.0,False,True
+material_10bp,all_episodes,All,Composite B >=20,8,29,4,25,13.793103448275861,5,12,41.666666666666664,False,True
+material_10bp,all_episodes,2019-2022,Baseline,2,150,8,142,5.333333333333333,5,5,100.0,False,True
+material_10bp,all_episodes,2019-2022,Funding >=25,2,4,1,3,25.0,1,5,20.0,False,True
+material_10bp,all_episodes,2019-2022,System D >=50,2,1,0,1,0.0,0,5,0.0,False,True
+material_10bp,all_episodes,2019-2022,System B >=50,2,9,0,9,0.0,0,5,0.0,False,True
+material_10bp,all_episodes,2019-2022,System D elevated and rising,2,6,0,6,0.0,0,5,0.0,False,True
+material_10bp,all_episodes,2019-2022,System B elevated and rising,2,14,0,14,0.0,0,5,0.0,False,True
+material_10bp,all_episodes,2019-2022,Internal repo >=40,2,15,2,13,13.333333333333334,2,5,40.0,False,True
+material_10bp,all_episodes,2019-2022,System D and internal repo,2,1,0,1,0.0,0,5,0.0,False,True
+material_10bp,all_episodes,2019-2022,System B and internal repo,2,3,0,3,0.0,0,5,0.0,False,True
+material_10bp,all_episodes,2019-2022,Composite D >=20,2,14,1,13,7.142857142857143,1,5,20.0,False,True
+material_10bp,all_episodes,2019-2022,Composite B >=20,2,16,1,15,6.25,1,5,20.0,False,True
+material_10bp,all_episodes,2019-2022,Baseline,4,150,14,136,9.333333333333334,6,6,100.0,False,True
+material_10bp,all_episodes,2019-2022,Funding >=25,4,4,1,3,25.0,1,6,16.666666666666668,False,True
+material_10bp,all_episodes,2019-2022,System D >=50,4,1,0,1,0.0,0,6,0.0,False,True
+material_10bp,all_episodes,2019-2022,System B >=50,4,9,0,9,0.0,0,6,0.0,False,True
+material_10bp,all_episodes,2019-2022,System D elevated and rising,4,6,1,5,16.666666666666668,1,6,16.666666666666668,False,True
+material_10bp,all_episodes,2019-2022,System B elevated and rising,4,14,0,14,0.0,0,6,0.0,False,True
+material_10bp,all_episodes,2019-2022,Internal repo >=40,4,15,3,12,20.0,3,6,50.0,False,True
+material_10bp,all_episodes,2019-2022,System D and internal repo,4,1,0,1,0.0,0,6,0.0,False,True
+material_10bp,all_episodes,2019-2022,System B and internal repo,4,3,0,3,0.0,0,6,0.0,False,True
+material_10bp,all_episodes,2019-2022,Composite D >=20,4,14,3,11,21.428571428571427,2,6,33.333333333333336,False,True
+material_10bp,all_episodes,2019-2022,Composite B >=20,4,16,2,14,12.5,2,6,33.333333333333336,False,True
+material_10bp,all_episodes,2019-2022,Baseline,8,150,21,129,14.0,7,7,100.0,False,True
+material_10bp,all_episodes,2019-2022,Funding >=25,8,4,2,2,50.0,3,7,42.857142857142854,False,True
+material_10bp,all_episodes,2019-2022,System D >=50,8,1,0,1,0.0,0,7,0.0,False,True
+material_10bp,all_episodes,2019-2022,System B >=50,8,9,0,9,0.0,0,7,0.0,False,True
+material_10bp,all_episodes,2019-2022,System D elevated and rising,8,6,1,5,16.666666666666668,1,7,14.285714285714286,False,True
+material_10bp,all_episodes,2019-2022,System B elevated and rising,8,14,0,14,0.0,0,7,0.0,False,True
+material_10bp,all_episodes,2019-2022,Internal repo >=40,8,15,4,11,26.666666666666668,5,7,71.42857142857143,False,True
+material_10bp,all_episodes,2019-2022,System D and internal repo,8,1,0,1,0.0,0,7,0.0,False,True
+material_10bp,all_episodes,2019-2022,System B and internal repo,8,3,0,3,0.0,0,7,0.0,False,True
+material_10bp,all_episodes,2019-2022,Composite D >=20,8,14,4,10,28.571428571428573,5,7,71.42857142857143,False,True
+material_10bp,all_episodes,2019-2022,Composite B >=20,8,16,2,14,12.5,4,7,57.142857142857146,False,True
+material_10bp,all_episodes,2023-2026,Baseline,2,139,3,136,2.158273381294964,2,2,100.0,False,True
+material_10bp,all_episodes,2023-2026,Funding >=25,2,7,0,7,0.0,0,2,0.0,False,True
+material_10bp,all_episodes,2023-2026,System D >=50,2,60,1,59,1.6666666666666667,1,2,50.0,False,True
+material_10bp,all_episodes,2023-2026,System B >=50,2,52,2,50,3.8461538461538463,1,2,50.0,False,True
+material_10bp,all_episodes,2023-2026,System D elevated and rising,2,23,1,22,4.3478260869565215,1,2,50.0,False,True
+material_10bp,all_episodes,2023-2026,System B elevated and rising,2,35,2,33,5.714285714285714,1,2,50.0,False,True
+material_10bp,all_episodes,2023-2026,Internal repo >=40,2,19,0,19,0.0,0,2,0.0,False,True
+material_10bp,all_episodes,2023-2026,System D and internal repo,2,6,0,6,0.0,0,2,0.0,False,True
+material_10bp,all_episodes,2023-2026,System B and internal repo,2,3,0,3,0.0,0,2,0.0,False,True
+material_10bp,all_episodes,2023-2026,Composite D >=20,2,13,0,13,0.0,0,2,0.0,False,True
+material_10bp,all_episodes,2023-2026,Composite B >=20,2,13,0,13,0.0,0,2,0.0,False,True
+material_10bp,all_episodes,2023-2026,Baseline,4,139,9,130,6.474820143884892,3,3,100.0,False,True
+material_10bp,all_episodes,2023-2026,Funding >=25,4,7,0,7,0.0,0,3,0.0,False,True
+material_10bp,all_episodes,2023-2026,System D >=50,4,60,5,55,8.333333333333334,2,3,66.66666666666667,False,True
+material_10bp,all_episodes,2023-2026,System B >=50,4,52,4,48,7.6923076923076925,2,3,66.66666666666667,False,True
+material_10bp,all_episodes,2023-2026,System D elevated and rising,4,23,3,20,13.043478260869565,2,3,66.66666666666667,False,True
+material_10bp,all_episodes,2023-2026,System B elevated and rising,4,35,3,32,8.571428571428571,2,3,66.66666666666667,False,True
+material_10bp,all_episodes,2023-2026,Internal repo >=40,4,19,1,18,5.2631578947368425,1,3,33.333333333333336,False,True
+material_10bp,all_episodes,2023-2026,System D and internal repo,4,6,1,5,16.666666666666668,1,3,33.333333333333336,False,True
+material_10bp,all_episodes,2023-2026,System B and internal repo,4,3,1,2,33.333333333333336,1,3,33.333333333333336,False,True
+material_10bp,all_episodes,2023-2026,Composite D >=20,4,13,1,12,7.6923076923076925,1,3,33.333333333333336,False,True
+material_10bp,all_episodes,2023-2026,Composite B >=20,4,13,1,12,7.6923076923076925,1,3,33.333333333333336,False,True
+material_10bp,all_episodes,2023-2026,Baseline,8,139,22,117,15.827338129496402,5,5,100.0,False,True
+material_10bp,all_episodes,2023-2026,Funding >=25,8,7,0,7,0.0,0,5,0.0,False,True
+material_10bp,all_episodes,2023-2026,System D >=50,8,60,9,51,15.0,5,5,100.0,False,True
+material_10bp,all_episodes,2023-2026,System B >=50,8,52,6,46,11.538461538461538,4,5,80.0,False,True
+material_10bp,all_episodes,2023-2026,System D elevated and rising,8,23,5,18,21.73913043478261,4,5,80.0,False,True
+material_10bp,all_episodes,2023-2026,System B elevated and rising,8,35,4,31,11.428571428571429,4,5,80.0,False,True
+material_10bp,all_episodes,2023-2026,Internal repo >=40,8,19,2,17,10.526315789473685,1,5,20.0,False,True
+material_10bp,all_episodes,2023-2026,System D and internal repo,8,6,2,4,33.333333333333336,1,5,20.0,False,True
+material_10bp,all_episodes,2023-2026,System B and internal repo,8,3,1,2,33.333333333333336,1,5,20.0,False,True
+material_10bp,all_episodes,2023-2026,Composite D >=20,8,13,2,11,15.384615384615385,1,5,20.0,False,True
+material_10bp,all_episodes,2023-2026,Composite B >=20,8,13,2,11,15.384615384615385,1,5,20.0,False,True
+material_10bp,all_episodes,Calendar origins,Baseline,2,85,4,81,4.705882352941177,4,4,100.0,False,True
+material_10bp,all_episodes,Calendar origins,Funding >=25,2,8,1,7,12.5,1,4,25.0,False,True
+material_10bp,all_episodes,Calendar origins,System D >=50,2,18,1,17,5.555555555555555,1,4,25.0,False,True
+material_10bp,all_episodes,Calendar origins,System B >=50,2,20,1,19,5.0,1,4,25.0,False,True
+material_10bp,all_episodes,Calendar origins,System D elevated and rising,2,11,1,10,9.090909090909092,1,4,25.0,False,True
+material_10bp,all_episodes,Calendar origins,System B elevated and rising,2,15,1,14,6.666666666666667,1,4,25.0,False,True
+material_10bp,all_episodes,Calendar origins,Internal repo >=40,2,17,0,17,0.0,0,4,0.0,False,True
+material_10bp,all_episodes,Calendar origins,System D and internal repo,2,5,0,5,0.0,0,4,0.0,False,True
+material_10bp,all_episodes,Calendar origins,System B and internal repo,2,4,0,4,0.0,0,4,0.0,False,True
+material_10bp,all_episodes,Calendar origins,Composite D >=20,2,10,1,9,10.0,1,4,25.0,False,True
+material_10bp,all_episodes,Calendar origins,Composite B >=20,2,11,1,10,9.090909090909092,1,4,25.0,False,True
+material_10bp,all_episodes,Calendar origins,Baseline,4,85,7,78,8.235294117647058,6,6,100.0,False,True
+material_10bp,all_episodes,Calendar origins,Funding >=25,4,8,1,7,12.5,1,6,16.666666666666668,False,True
+material_10bp,all_episodes,Calendar origins,System D >=50,4,18,3,15,16.666666666666668,2,6,33.333333333333336,False,True
+material_10bp,all_episodes,Calendar origins,System B >=50,4,20,3,17,15.0,2,6,33.333333333333336,False,True
+material_10bp,all_episodes,Calendar origins,System D elevated and rising,4,11,3,8,27.272727272727273,3,6,50.0,False,True
+material_10bp,all_episodes,Calendar origins,System B elevated and rising,4,15,2,13,13.333333333333334,2,6,33.333333333333336,False,True
+material_10bp,all_episodes,Calendar origins,Internal repo >=40,4,17,1,16,5.882352941176471,1,6,16.666666666666668,False,True
+material_10bp,all_episodes,Calendar origins,System D and internal repo,4,5,1,4,20.0,1,6,16.666666666666668,False,True
+material_10bp,all_episodes,Calendar origins,System B and internal repo,4,4,1,3,25.0,1,6,16.666666666666668,False,True
+material_10bp,all_episodes,Calendar origins,Composite D >=20,4,10,2,8,20.0,2,6,33.333333333333336,False,True
+material_10bp,all_episodes,Calendar origins,Composite B >=20,4,11,2,9,18.181818181818183,2,6,33.333333333333336,False,True
+material_10bp,all_episodes,Calendar origins,Baseline,8,85,11,74,12.941176470588236,10,10,100.0,False,True
+material_10bp,all_episodes,Calendar origins,Funding >=25,8,8,1,7,12.5,2,10,20.0,False,True
+material_10bp,all_episodes,Calendar origins,System D >=50,8,18,3,15,16.666666666666668,3,10,30.0,False,True
+material_10bp,all_episodes,Calendar origins,System B >=50,8,20,3,17,15.0,3,10,30.0,False,True
+material_10bp,all_episodes,Calendar origins,System D elevated and rising,8,11,3,8,27.272727272727273,4,10,40.0,False,True
+material_10bp,all_episodes,Calendar origins,System B elevated and rising,8,15,2,13,13.333333333333334,3,10,30.0,False,True
+material_10bp,all_episodes,Calendar origins,Internal repo >=40,8,17,1,16,5.882352941176471,1,10,10.0,False,True
+material_10bp,all_episodes,Calendar origins,System D and internal repo,8,5,1,4,20.0,1,10,10.0,False,True
+material_10bp,all_episodes,Calendar origins,System B and internal repo,8,4,1,3,25.0,1,10,10.0,False,True
+material_10bp,all_episodes,Calendar origins,Composite D >=20,8,10,2,8,20.0,3,10,30.0,False,True
+material_10bp,all_episodes,Calendar origins,Composite B >=20,8,11,2,9,18.181818181818183,3,10,30.0,False,True
+material_10bp,all_episodes,Noncalendar origins,Baseline,2,212,7,205,3.30188679245283,6,6,100.0,False,True
+material_10bp,all_episodes,Noncalendar origins,Funding >=25,2,3,0,3,0.0,0,6,0.0,False,True
+material_10bp,all_episodes,Noncalendar origins,System D >=50,2,45,0,45,0.0,0,6,0.0,False,True
+material_10bp,all_episodes,Noncalendar origins,System B >=50,2,41,1,40,2.4390243902439024,1,6,16.666666666666668,False,True
+material_10bp,all_episodes,Noncalendar origins,System D elevated and rising,2,18,0,18,0.0,0,6,0.0,False,True
+material_10bp,all_episodes,Noncalendar origins,System B elevated and rising,2,34,1,33,2.9411764705882355,1,6,16.666666666666668,False,True
+material_10bp,all_episodes,Noncalendar origins,Internal repo >=40,2,22,2,20,9.090909090909092,2,6,33.333333333333336,False,True
+material_10bp,all_episodes,Noncalendar origins,System D and internal repo,2,2,0,2,0.0,0,6,0.0,False,True
+material_10bp,all_episodes,Noncalendar origins,System B and internal repo,2,2,0,2,0.0,0,6,0.0,False,True
+material_10bp,all_episodes,Noncalendar origins,Composite D >=20,2,17,0,17,0.0,0,6,0.0,False,True
+material_10bp,all_episodes,Noncalendar origins,Composite B >=20,2,18,0,18,0.0,0,6,0.0,False,True
+material_10bp,all_episodes,Noncalendar origins,Baseline,4,212,16,196,7.547169811320755,9,9,100.0,False,True
+material_10bp,all_episodes,Noncalendar origins,Funding >=25,4,3,0,3,0.0,0,9,0.0,False,True
+material_10bp,all_episodes,Noncalendar origins,System D >=50,4,45,2,43,4.444444444444445,2,9,22.22222222222222,False,True
+material_10bp,all_episodes,Noncalendar origins,System B >=50,4,41,1,40,2.4390243902439024,1,9,11.11111111111111,False,True
+material_10bp,all_episodes,Noncalendar origins,System D elevated and rising,4,18,1,17,5.555555555555555,1,9,11.11111111111111,False,True
+material_10bp,all_episodes,Noncalendar origins,System B elevated and rising,4,34,1,33,2.9411764705882355,1,9,11.11111111111111,False,True
+material_10bp,all_episodes,Noncalendar origins,Internal repo >=40,4,22,3,19,13.636363636363637,3,9,33.333333333333336,False,True
+material_10bp,all_episodes,Noncalendar origins,System D and internal repo,4,2,0,2,0.0,0,9,0.0,False,True
+material_10bp,all_episodes,Noncalendar origins,System B and internal repo,4,2,0,2,0.0,0,9,0.0,False,True
+material_10bp,all_episodes,Noncalendar origins,Composite D >=20,4,17,2,15,11.764705882352942,2,9,22.22222222222222,False,True
+material_10bp,all_episodes,Noncalendar origins,Composite B >=20,4,18,1,17,5.555555555555555,1,9,11.11111111111111,False,True
+material_10bp,all_episodes,Noncalendar origins,Baseline,8,212,32,180,15.09433962264151,12,12,100.0,False,True
+material_10bp,all_episodes,Noncalendar origins,Funding >=25,8,3,1,2,33.333333333333336,1,12,8.333333333333334,False,True
+material_10bp,all_episodes,Noncalendar origins,System D >=50,8,45,6,39,13.333333333333334,5,12,41.666666666666664,False,True
+material_10bp,all_episodes,Noncalendar origins,System B >=50,8,41,3,38,7.317073170731708,2,12,16.666666666666668,False,True
+material_10bp,all_episodes,Noncalendar origins,System D elevated and rising,8,18,3,15,16.666666666666668,3,12,25.0,False,True
+material_10bp,all_episodes,Noncalendar origins,System B elevated and rising,8,34,2,32,5.882352941176471,2,12,16.666666666666668,False,True
+material_10bp,all_episodes,Noncalendar origins,Internal repo >=40,8,22,5,17,22.727272727272727,6,12,50.0,False,True
+material_10bp,all_episodes,Noncalendar origins,System D and internal repo,8,2,1,1,50.0,1,12,8.333333333333334,False,True
+material_10bp,all_episodes,Noncalendar origins,System B and internal repo,8,2,0,2,0.0,0,12,0.0,False,True
+material_10bp,all_episodes,Noncalendar origins,Composite D >=20,8,17,4,13,23.529411764705884,6,12,50.0,False,True
+material_10bp,all_episodes,Noncalendar origins,Composite B >=20,8,18,2,16,11.11111111111111,3,12,25.0,False,True
+material_10bp,noncalendar_onsets,All,Baseline,2,297,0,297,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,All,Funding >=25,2,11,0,11,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,All,System D >=50,2,63,0,63,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,All,System B >=50,2,61,0,61,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,All,System D elevated and rising,2,29,0,29,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,All,System B elevated and rising,2,49,0,49,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,All,Internal repo >=40,2,39,0,39,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,All,System D and internal repo,2,7,0,7,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,All,System B and internal repo,2,6,0,6,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,All,Composite D >=20,2,27,0,27,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,All,Composite B >=20,2,29,0,29,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,All,Baseline,4,297,4,293,1.3468013468013469,2,2,100.0,False,True
+material_10bp,noncalendar_onsets,All,Funding >=25,4,11,0,11,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,All,System D >=50,4,63,2,61,3.1746031746031744,1,2,50.0,False,True
+material_10bp,noncalendar_onsets,All,System B >=50,4,61,1,60,1.639344262295082,1,2,50.0,False,True
+material_10bp,noncalendar_onsets,All,System D elevated and rising,4,29,3,26,10.344827586206897,2,2,100.0,False,True
+material_10bp,noncalendar_onsets,All,System B elevated and rising,4,49,1,48,2.0408163265306123,1,2,50.0,False,True
+material_10bp,noncalendar_onsets,All,Internal repo >=40,4,39,0,39,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,All,System D and internal repo,4,7,0,7,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,All,System B and internal repo,4,6,0,6,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,All,Composite D >=20,4,27,0,27,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,All,Composite B >=20,4,29,0,29,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,All,Baseline,8,297,11,286,3.7037037037037037,3,3,100.0,False,True
+material_10bp,noncalendar_onsets,All,Funding >=25,8,11,1,10,9.090909090909092,1,3,33.333333333333336,False,True
+material_10bp,noncalendar_onsets,All,System D >=50,8,63,3,60,4.761904761904762,2,3,66.66666666666667,False,True
+material_10bp,noncalendar_onsets,All,System B >=50,8,61,2,59,3.278688524590164,2,3,66.66666666666667,False,True
+material_10bp,noncalendar_onsets,All,System D elevated and rising,8,29,4,25,13.793103448275861,2,3,66.66666666666667,False,True
+material_10bp,noncalendar_onsets,All,System B elevated and rising,8,49,1,48,2.0408163265306123,1,3,33.333333333333336,False,True
+material_10bp,noncalendar_onsets,All,Internal repo >=40,8,39,0,39,0.0,0,3,0.0,False,True
+material_10bp,noncalendar_onsets,All,System D and internal repo,8,7,0,7,0.0,0,3,0.0,False,True
+material_10bp,noncalendar_onsets,All,System B and internal repo,8,6,0,6,0.0,0,3,0.0,False,True
+material_10bp,noncalendar_onsets,All,Composite D >=20,8,27,1,26,3.7037037037037037,1,3,33.333333333333336,False,True
+material_10bp,noncalendar_onsets,All,Composite B >=20,8,29,0,29,0.0,0,3,0.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,Baseline,2,150,0,150,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2019-2022,Funding >=25,2,4,0,4,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2019-2022,System D >=50,2,1,0,1,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2019-2022,System B >=50,2,9,0,9,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2019-2022,System D elevated and rising,2,6,0,6,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2019-2022,System B elevated and rising,2,14,0,14,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2019-2022,Internal repo >=40,2,15,0,15,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2019-2022,System D and internal repo,2,1,0,1,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2019-2022,System B and internal repo,2,3,0,3,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2019-2022,Composite D >=20,2,14,0,14,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2019-2022,Composite B >=20,2,16,0,16,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2019-2022,Baseline,4,150,2,148,1.3333333333333333,1,1,100.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,Funding >=25,4,4,0,4,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,System D >=50,4,1,0,1,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,System B >=50,4,9,0,9,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,System D elevated and rising,4,6,1,5,16.666666666666668,1,1,100.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,System B elevated and rising,4,14,0,14,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,Internal repo >=40,4,15,0,15,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,System D and internal repo,4,1,0,1,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,System B and internal repo,4,3,0,3,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,Composite D >=20,4,14,0,14,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,Composite B >=20,4,16,0,16,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,Baseline,8,150,4,146,2.6666666666666665,1,1,100.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,Funding >=25,8,4,1,3,25.0,1,1,100.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,System D >=50,8,1,0,1,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,System B >=50,8,9,0,9,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,System D elevated and rising,8,6,1,5,16.666666666666668,1,1,100.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,System B elevated and rising,8,14,0,14,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,Internal repo >=40,8,15,0,15,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,System D and internal repo,8,1,0,1,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,System B and internal repo,8,3,0,3,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,Composite D >=20,8,14,1,13,7.142857142857143,1,1,100.0,False,True
+material_10bp,noncalendar_onsets,2019-2022,Composite B >=20,8,16,0,16,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,Baseline,2,139,0,139,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2023-2026,Funding >=25,2,7,0,7,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2023-2026,System D >=50,2,60,0,60,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2023-2026,System B >=50,2,52,0,52,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2023-2026,System D elevated and rising,2,23,0,23,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2023-2026,System B elevated and rising,2,35,0,35,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2023-2026,Internal repo >=40,2,19,0,19,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2023-2026,System D and internal repo,2,6,0,6,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2023-2026,System B and internal repo,2,3,0,3,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2023-2026,Composite D >=20,2,13,0,13,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2023-2026,Composite B >=20,2,13,0,13,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,2023-2026,Baseline,4,139,2,137,1.4388489208633093,1,1,100.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,Funding >=25,4,7,0,7,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,System D >=50,4,60,2,58,3.3333333333333335,1,1,100.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,System B >=50,4,52,1,51,1.9230769230769231,1,1,100.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,System D elevated and rising,4,23,2,21,8.695652173913043,1,1,100.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,System B elevated and rising,4,35,1,34,2.857142857142857,1,1,100.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,Internal repo >=40,4,19,0,19,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,System D and internal repo,4,6,0,6,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,System B and internal repo,4,3,0,3,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,Composite D >=20,4,13,0,13,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,Composite B >=20,4,13,0,13,0.0,0,1,0.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,Baseline,8,139,7,132,5.0359712230215825,2,2,100.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,Funding >=25,8,7,0,7,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,System D >=50,8,60,3,57,5.0,2,2,100.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,System B >=50,8,52,2,50,3.8461538461538463,2,2,100.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,System D elevated and rising,8,23,3,20,13.043478260869565,1,2,50.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,System B elevated and rising,8,35,1,34,2.857142857142857,1,2,50.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,Internal repo >=40,8,19,0,19,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,System D and internal repo,8,6,0,6,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,System B and internal repo,8,3,0,3,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,Composite D >=20,8,13,0,13,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,2023-2026,Composite B >=20,8,13,0,13,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,Baseline,2,85,0,85,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Calendar origins,Funding >=25,2,8,0,8,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Calendar origins,System D >=50,2,18,0,18,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Calendar origins,System B >=50,2,20,0,20,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Calendar origins,System D elevated and rising,2,11,0,11,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Calendar origins,System B elevated and rising,2,15,0,15,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Calendar origins,Internal repo >=40,2,17,0,17,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Calendar origins,System D and internal repo,2,5,0,5,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Calendar origins,System B and internal repo,2,4,0,4,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Calendar origins,Composite D >=20,2,10,0,10,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Calendar origins,Composite B >=20,2,11,0,11,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Calendar origins,Baseline,4,85,2,83,2.3529411764705883,2,2,100.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,Funding >=25,4,8,0,8,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,System D >=50,4,18,1,17,5.555555555555555,1,2,50.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,System B >=50,4,20,1,19,5.0,1,2,50.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,System D elevated and rising,4,11,2,9,18.181818181818183,2,2,100.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,System B elevated and rising,4,15,1,14,6.666666666666667,1,2,50.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,Internal repo >=40,4,17,0,17,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,System D and internal repo,4,5,0,5,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,System B and internal repo,4,4,0,4,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,Composite D >=20,4,10,0,10,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,Composite B >=20,4,11,0,11,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,Baseline,8,85,2,83,2.3529411764705883,2,2,100.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,Funding >=25,8,8,0,8,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,System D >=50,8,18,1,17,5.555555555555555,1,2,50.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,System B >=50,8,20,1,19,5.0,1,2,50.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,System D elevated and rising,8,11,2,9,18.181818181818183,2,2,100.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,System B elevated and rising,8,15,1,14,6.666666666666667,1,2,50.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,Internal repo >=40,8,17,0,17,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,System D and internal repo,8,5,0,5,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,System B and internal repo,8,4,0,4,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,Composite D >=20,8,10,0,10,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Calendar origins,Composite B >=20,8,11,0,11,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,Baseline,2,212,0,212,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,Funding >=25,2,3,0,3,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,System D >=50,2,45,0,45,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,System B >=50,2,41,0,41,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,System D elevated and rising,2,18,0,18,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,System B elevated and rising,2,34,0,34,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,Internal repo >=40,2,22,0,22,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,System D and internal repo,2,2,0,2,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,System B and internal repo,2,2,0,2,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,Composite D >=20,2,17,0,17,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,Composite B >=20,2,18,0,18,0.0,0,0,,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,Baseline,4,212,2,210,0.9433962264150944,2,2,100.0,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,Funding >=25,4,3,0,3,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,System D >=50,4,45,1,44,2.2222222222222223,1,2,50.0,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,System B >=50,4,41,0,41,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,System D elevated and rising,4,18,1,17,5.555555555555555,1,2,50.0,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,System B elevated and rising,4,34,0,34,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,Internal repo >=40,4,22,0,22,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,System D and internal repo,4,2,0,2,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,System B and internal repo,4,2,0,2,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,Composite D >=20,4,17,0,17,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,Composite B >=20,4,18,0,18,0.0,0,2,0.0,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,Baseline,8,212,9,203,4.245283018867925,3,3,100.0,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,Funding >=25,8,3,1,2,33.333333333333336,1,3,33.333333333333336,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,System D >=50,8,45,2,43,4.444444444444445,2,3,66.66666666666667,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,System B >=50,8,41,1,40,2.4390243902439024,1,3,33.333333333333336,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,System D elevated and rising,8,18,2,16,11.11111111111111,1,3,33.333333333333336,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,System B elevated and rising,8,34,0,34,0.0,0,3,0.0,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,Internal repo >=40,8,22,0,22,0.0,0,3,0.0,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,System D and internal repo,8,2,0,2,0.0,0,3,0.0,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,System B and internal repo,8,2,0,2,0.0,0,3,0.0,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,Composite D >=20,8,17,1,16,5.882352941176471,1,3,33.333333333333336,False,True
+material_10bp,noncalendar_onsets,Noncalendar origins,Composite B >=20,8,18,0,18,0.0,0,3,0.0,False,True
+persistent_10bp,all_episodes,All,Baseline,2,297,5,292,1.6835016835016836,3,3,100.0,False,True
+persistent_10bp,all_episodes,All,Funding >=25,2,11,1,10,9.090909090909092,1,3,33.333333333333336,False,True
+persistent_10bp,all_episodes,All,System D >=50,2,63,1,62,1.5873015873015872,1,3,33.333333333333336,False,True
+persistent_10bp,all_episodes,All,System B >=50,2,61,2,59,3.278688524590164,1,3,33.333333333333336,False,True
+persistent_10bp,all_episodes,All,System D elevated and rising,2,29,1,28,3.4482758620689653,1,3,33.333333333333336,False,True
+persistent_10bp,all_episodes,All,System B elevated and rising,2,49,2,47,4.081632653061225,1,3,33.333333333333336,False,True
+persistent_10bp,all_episodes,All,Internal repo >=40,2,39,1,38,2.5641025641025643,1,3,33.333333333333336,False,True
+persistent_10bp,all_episodes,All,System D and internal repo,2,7,0,7,0.0,0,3,0.0,False,True
+persistent_10bp,all_episodes,All,System B and internal repo,2,6,0,6,0.0,0,3,0.0,False,True
+persistent_10bp,all_episodes,All,Composite D >=20,2,27,1,26,3.7037037037037037,1,3,33.333333333333336,False,True
+persistent_10bp,all_episodes,All,Composite B >=20,2,29,1,28,3.4482758620689653,1,3,33.333333333333336,False,True
+persistent_10bp,all_episodes,All,Baseline,4,297,12,285,4.040404040404041,4,4,100.0,False,True
+persistent_10bp,all_episodes,All,Funding >=25,4,11,1,10,9.090909090909092,1,4,25.0,False,True
+persistent_10bp,all_episodes,All,System D >=50,4,63,3,60,4.761904761904762,1,4,25.0,False,True
+persistent_10bp,all_episodes,All,System B >=50,4,61,3,58,4.918032786885246,1,4,25.0,False,True
+persistent_10bp,all_episodes,All,System D elevated and rising,4,29,2,27,6.896551724137931,2,4,50.0,False,True
+persistent_10bp,all_episodes,All,System B elevated and rising,4,49,2,47,4.081632653061225,1,4,25.0,False,True
+persistent_10bp,all_episodes,All,Internal repo >=40,4,39,2,37,5.128205128205129,2,4,50.0,False,True
+persistent_10bp,all_episodes,All,System D and internal repo,4,7,1,6,14.285714285714286,1,4,25.0,False,True
+persistent_10bp,all_episodes,All,System B and internal repo,4,6,1,5,16.666666666666668,1,4,25.0,False,True
+persistent_10bp,all_episodes,All,Composite D >=20,4,27,3,24,11.11111111111111,2,4,50.0,False,True
+persistent_10bp,all_episodes,All,Composite B >=20,4,29,2,27,6.896551724137931,2,4,50.0,False,True
+persistent_10bp,all_episodes,All,Baseline,8,297,30,267,10.1010101010101,6,6,100.0,False,True
+persistent_10bp,all_episodes,All,Funding >=25,8,11,2,9,18.181818181818183,2,6,33.333333333333336,False,True
+persistent_10bp,all_episodes,All,System D >=50,8,63,9,54,14.285714285714286,4,6,66.66666666666667,False,True
+persistent_10bp,all_episodes,All,System B >=50,8,61,6,55,9.836065573770492,3,6,50.0,False,True
+persistent_10bp,all_episodes,All,System D elevated and rising,8,29,6,23,20.689655172413794,4,6,66.66666666666667,False,True
+persistent_10bp,all_episodes,All,System B elevated and rising,8,49,4,45,8.16326530612245,3,6,50.0,False,True
+persistent_10bp,all_episodes,All,Internal repo >=40,8,39,4,35,10.256410256410257,2,6,33.333333333333336,False,True
+persistent_10bp,all_episodes,All,System D and internal repo,8,7,2,5,28.571428571428573,1,6,16.666666666666668,False,True
+persistent_10bp,all_episodes,All,System B and internal repo,8,6,1,5,16.666666666666668,1,6,16.666666666666668,False,True
+persistent_10bp,all_episodes,All,Composite D >=20,8,27,5,22,18.51851851851852,3,6,50.0,False,True
+persistent_10bp,all_episodes,All,Composite B >=20,8,29,3,26,10.344827586206897,2,6,33.333333333333336,False,True
+persistent_10bp,all_episodes,2019-2022,Baseline,2,150,2,148,1.3333333333333333,1,1,100.0,False,True
+persistent_10bp,all_episodes,2019-2022,Funding >=25,2,4,1,3,25.0,1,1,100.0,False,True
+persistent_10bp,all_episodes,2019-2022,System D >=50,2,1,0,1,0.0,0,1,0.0,False,True
+persistent_10bp,all_episodes,2019-2022,System B >=50,2,9,0,9,0.0,0,1,0.0,False,True
+persistent_10bp,all_episodes,2019-2022,System D elevated and rising,2,6,0,6,0.0,0,1,0.0,False,True
+persistent_10bp,all_episodes,2019-2022,System B elevated and rising,2,14,0,14,0.0,0,1,0.0,False,True
+persistent_10bp,all_episodes,2019-2022,Internal repo >=40,2,15,1,14,6.666666666666667,1,1,100.0,False,True
+persistent_10bp,all_episodes,2019-2022,System D and internal repo,2,1,0,1,0.0,0,1,0.0,False,True
+persistent_10bp,all_episodes,2019-2022,System B and internal repo,2,3,0,3,0.0,0,1,0.0,False,True
+persistent_10bp,all_episodes,2019-2022,Composite D >=20,2,14,1,13,7.142857142857143,1,1,100.0,False,True
+persistent_10bp,all_episodes,2019-2022,Composite B >=20,2,16,1,15,6.25,1,1,100.0,False,True
+persistent_10bp,all_episodes,2019-2022,Baseline,4,150,5,145,3.3333333333333335,2,2,100.0,False,True
+persistent_10bp,all_episodes,2019-2022,Funding >=25,4,4,1,3,25.0,1,2,50.0,False,True
+persistent_10bp,all_episodes,2019-2022,System D >=50,4,1,0,1,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,2019-2022,System B >=50,4,9,0,9,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,2019-2022,System D elevated and rising,4,6,1,5,16.666666666666668,1,2,50.0,False,True
+persistent_10bp,all_episodes,2019-2022,System B elevated and rising,4,14,0,14,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,2019-2022,Internal repo >=40,4,15,1,14,6.666666666666667,1,2,50.0,False,True
+persistent_10bp,all_episodes,2019-2022,System D and internal repo,4,1,0,1,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,2019-2022,System B and internal repo,4,3,0,3,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,2019-2022,Composite D >=20,4,14,2,12,14.285714285714286,1,2,50.0,False,True
+persistent_10bp,all_episodes,2019-2022,Composite B >=20,4,16,1,15,6.25,1,2,50.0,False,True
+persistent_10bp,all_episodes,2019-2022,Baseline,8,150,9,141,6.0,2,2,100.0,False,True
+persistent_10bp,all_episodes,2019-2022,Funding >=25,8,4,2,2,50.0,2,2,100.0,False,True
+persistent_10bp,all_episodes,2019-2022,System D >=50,8,1,0,1,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,2019-2022,System B >=50,8,9,0,9,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,2019-2022,System D elevated and rising,8,6,1,5,16.666666666666668,1,2,50.0,False,True
+persistent_10bp,all_episodes,2019-2022,System B elevated and rising,8,14,0,14,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,2019-2022,Internal repo >=40,8,15,2,13,13.333333333333334,1,2,50.0,False,True
+persistent_10bp,all_episodes,2019-2022,System D and internal repo,8,1,0,1,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,2019-2022,System B and internal repo,8,3,0,3,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,2019-2022,Composite D >=20,8,14,3,11,21.428571428571427,2,2,100.0,False,True
+persistent_10bp,all_episodes,2019-2022,Composite B >=20,8,16,1,15,6.25,1,2,50.0,False,True
+persistent_10bp,all_episodes,2023-2026,Baseline,2,139,3,136,2.158273381294964,2,2,100.0,False,True
+persistent_10bp,all_episodes,2023-2026,Funding >=25,2,7,0,7,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,2023-2026,System D >=50,2,60,1,59,1.6666666666666667,1,2,50.0,False,True
+persistent_10bp,all_episodes,2023-2026,System B >=50,2,52,2,50,3.8461538461538463,1,2,50.0,False,True
+persistent_10bp,all_episodes,2023-2026,System D elevated and rising,2,23,1,22,4.3478260869565215,1,2,50.0,False,True
+persistent_10bp,all_episodes,2023-2026,System B elevated and rising,2,35,2,33,5.714285714285714,1,2,50.0,False,True
+persistent_10bp,all_episodes,2023-2026,Internal repo >=40,2,19,0,19,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,2023-2026,System D and internal repo,2,6,0,6,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,2023-2026,System B and internal repo,2,3,0,3,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,2023-2026,Composite D >=20,2,13,0,13,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,2023-2026,Composite B >=20,2,13,0,13,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,2023-2026,Baseline,4,139,7,132,5.0359712230215825,2,2,100.0,False,True
+persistent_10bp,all_episodes,2023-2026,Funding >=25,4,7,0,7,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,2023-2026,System D >=50,4,60,3,57,5.0,1,2,50.0,False,True
+persistent_10bp,all_episodes,2023-2026,System B >=50,4,52,3,49,5.769230769230769,1,2,50.0,False,True
+persistent_10bp,all_episodes,2023-2026,System D elevated and rising,4,23,1,22,4.3478260869565215,1,2,50.0,False,True
+persistent_10bp,all_episodes,2023-2026,System B elevated and rising,4,35,2,33,5.714285714285714,1,2,50.0,False,True
+persistent_10bp,all_episodes,2023-2026,Internal repo >=40,4,19,1,18,5.2631578947368425,1,2,50.0,False,True
+persistent_10bp,all_episodes,2023-2026,System D and internal repo,4,6,1,5,16.666666666666668,1,2,50.0,False,True
+persistent_10bp,all_episodes,2023-2026,System B and internal repo,4,3,1,2,33.333333333333336,1,2,50.0,False,True
+persistent_10bp,all_episodes,2023-2026,Composite D >=20,4,13,1,12,7.6923076923076925,1,2,50.0,False,True
+persistent_10bp,all_episodes,2023-2026,Composite B >=20,4,13,1,12,7.6923076923076925,1,2,50.0,False,True
+persistent_10bp,all_episodes,2023-2026,Baseline,8,139,21,118,15.107913669064748,4,4,100.0,False,True
+persistent_10bp,all_episodes,2023-2026,Funding >=25,8,7,0,7,0.0,0,4,0.0,False,True
+persistent_10bp,all_episodes,2023-2026,System D >=50,8,60,9,51,15.0,4,4,100.0,False,True
+persistent_10bp,all_episodes,2023-2026,System B >=50,8,52,6,46,11.538461538461538,3,4,75.0,False,True
+persistent_10bp,all_episodes,2023-2026,System D elevated and rising,8,23,5,18,21.73913043478261,3,4,75.0,False,True
+persistent_10bp,all_episodes,2023-2026,System B elevated and rising,8,35,4,31,11.428571428571429,3,4,75.0,False,True
+persistent_10bp,all_episodes,2023-2026,Internal repo >=40,8,19,2,17,10.526315789473685,1,4,25.0,False,True
+persistent_10bp,all_episodes,2023-2026,System D and internal repo,8,6,2,4,33.333333333333336,1,4,25.0,False,True
+persistent_10bp,all_episodes,2023-2026,System B and internal repo,8,3,1,2,33.333333333333336,1,4,25.0,False,True
+persistent_10bp,all_episodes,2023-2026,Composite D >=20,8,13,2,11,15.384615384615385,1,4,25.0,False,True
+persistent_10bp,all_episodes,2023-2026,Composite B >=20,8,13,2,11,15.384615384615385,1,4,25.0,False,True
+persistent_10bp,all_episodes,Calendar origins,Baseline,2,85,2,83,2.3529411764705883,2,2,100.0,False,True
+persistent_10bp,all_episodes,Calendar origins,Funding >=25,2,8,1,7,12.5,1,2,50.0,False,True
+persistent_10bp,all_episodes,Calendar origins,System D >=50,2,18,1,17,5.555555555555555,1,2,50.0,False,True
+persistent_10bp,all_episodes,Calendar origins,System B >=50,2,20,1,19,5.0,1,2,50.0,False,True
+persistent_10bp,all_episodes,Calendar origins,System D elevated and rising,2,11,1,10,9.090909090909092,1,2,50.0,False,True
+persistent_10bp,all_episodes,Calendar origins,System B elevated and rising,2,15,1,14,6.666666666666667,1,2,50.0,False,True
+persistent_10bp,all_episodes,Calendar origins,Internal repo >=40,2,17,0,17,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,Calendar origins,System D and internal repo,2,5,0,5,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,Calendar origins,System B and internal repo,2,4,0,4,0.0,0,2,0.0,False,True
+persistent_10bp,all_episodes,Calendar origins,Composite D >=20,2,10,1,9,10.0,1,2,50.0,False,True
+persistent_10bp,all_episodes,Calendar origins,Composite B >=20,2,11,1,10,9.090909090909092,1,2,50.0,False,True
+persistent_10bp,all_episodes,Calendar origins,Baseline,4,85,4,81,4.705882352941177,3,3,100.0,False,True
+persistent_10bp,all_episodes,Calendar origins,Funding >=25,4,8,1,7,12.5,1,3,33.333333333333336,False,True
+persistent_10bp,all_episodes,Calendar origins,System D >=50,4,18,2,16,11.11111111111111,1,3,33.333333333333336,False,True
+persistent_10bp,all_episodes,Calendar origins,System B >=50,4,20,2,18,10.0,1,3,33.333333333333336,False,True
+persistent_10bp,all_episodes,Calendar origins,System D elevated and rising,4,11,2,9,18.181818181818183,2,3,66.66666666666667,False,True
+persistent_10bp,all_episodes,Calendar origins,System B elevated and rising,4,15,1,14,6.666666666666667,1,3,33.333333333333336,False,True
+persistent_10bp,all_episodes,Calendar origins,Internal repo >=40,4,17,1,16,5.882352941176471,1,3,33.333333333333336,False,True
+persistent_10bp,all_episodes,Calendar origins,System D and internal repo,4,5,1,4,20.0,1,3,33.333333333333336,False,True
+persistent_10bp,all_episodes,Calendar origins,System B and internal repo,4,4,1,3,25.0,1,3,33.333333333333336,False,True
+persistent_10bp,all_episodes,Calendar origins,Composite D >=20,4,10,2,8,20.0,2,3,66.66666666666667,False,True
+persistent_10bp,all_episodes,Calendar origins,Composite B >=20,4,11,2,9,18.181818181818183,2,3,66.66666666666667,False,True
+persistent_10bp,all_episodes,Calendar origins,Baseline,8,85,8,77,9.411764705882353,5,5,100.0,False,True
+persistent_10bp,all_episodes,Calendar origins,Funding >=25,8,8,1,7,12.5,1,5,20.0,False,True
+persistent_10bp,all_episodes,Calendar origins,System D >=50,8,18,3,15,16.666666666666668,2,5,40.0,False,True
+persistent_10bp,all_episodes,Calendar origins,System B >=50,8,20,3,17,15.0,2,5,40.0,False,True
+persistent_10bp,all_episodes,Calendar origins,System D elevated and rising,8,11,3,8,27.272727272727273,3,5,60.0,False,True
+persistent_10bp,all_episodes,Calendar origins,System B elevated and rising,8,15,2,13,13.333333333333334,2,5,40.0,False,True
+persistent_10bp,all_episodes,Calendar origins,Internal repo >=40,8,17,1,16,5.882352941176471,1,5,20.0,False,True
+persistent_10bp,all_episodes,Calendar origins,System D and internal repo,8,5,1,4,20.0,1,5,20.0,False,True
+persistent_10bp,all_episodes,Calendar origins,System B and internal repo,8,4,1,3,25.0,1,5,20.0,False,True
+persistent_10bp,all_episodes,Calendar origins,Composite D >=20,8,10,2,8,20.0,2,5,40.0,False,True
+persistent_10bp,all_episodes,Calendar origins,Composite B >=20,8,11,2,9,18.181818181818183,2,5,40.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,Baseline,2,212,3,209,1.4150943396226414,3,3,100.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,Funding >=25,2,3,0,3,0.0,0,3,0.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,System D >=50,2,45,0,45,0.0,0,3,0.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,System B >=50,2,41,1,40,2.4390243902439024,1,3,33.333333333333336,False,True
+persistent_10bp,all_episodes,Noncalendar origins,System D elevated and rising,2,18,0,18,0.0,0,3,0.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,System B elevated and rising,2,34,1,33,2.9411764705882355,1,3,33.333333333333336,False,True
+persistent_10bp,all_episodes,Noncalendar origins,Internal repo >=40,2,22,1,21,4.545454545454546,1,3,33.333333333333336,False,True
+persistent_10bp,all_episodes,Noncalendar origins,System D and internal repo,2,2,0,2,0.0,0,3,0.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,System B and internal repo,2,2,0,2,0.0,0,3,0.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,Composite D >=20,2,17,0,17,0.0,0,3,0.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,Composite B >=20,2,18,0,18,0.0,0,3,0.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,Baseline,4,212,8,204,3.7735849056603774,4,4,100.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,Funding >=25,4,3,0,3,0.0,0,4,0.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,System D >=50,4,45,1,44,2.2222222222222223,1,4,25.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,System B >=50,4,41,1,40,2.4390243902439024,1,4,25.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,System D elevated and rising,4,18,0,18,0.0,0,4,0.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,System B elevated and rising,4,34,1,33,2.9411764705882355,1,4,25.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,Internal repo >=40,4,22,1,21,4.545454545454546,1,4,25.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,System D and internal repo,4,2,0,2,0.0,0,4,0.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,System B and internal repo,4,2,0,2,0.0,0,4,0.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,Composite D >=20,4,17,1,16,5.882352941176471,1,4,25.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,Composite B >=20,4,18,0,18,0.0,0,4,0.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,Baseline,8,212,22,190,10.377358490566039,6,6,100.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,Funding >=25,8,3,1,2,33.333333333333336,1,6,16.666666666666668,False,True
+persistent_10bp,all_episodes,Noncalendar origins,System D >=50,8,45,6,39,13.333333333333334,4,6,66.66666666666667,False,True
+persistent_10bp,all_episodes,Noncalendar origins,System B >=50,8,41,3,38,7.317073170731708,2,6,33.333333333333336,False,True
+persistent_10bp,all_episodes,Noncalendar origins,System D elevated and rising,8,18,3,15,16.666666666666668,2,6,33.333333333333336,False,True
+persistent_10bp,all_episodes,Noncalendar origins,System B elevated and rising,8,34,2,32,5.882352941176471,2,6,33.333333333333336,False,True
+persistent_10bp,all_episodes,Noncalendar origins,Internal repo >=40,8,22,3,19,13.636363636363637,2,6,33.333333333333336,False,True
+persistent_10bp,all_episodes,Noncalendar origins,System D and internal repo,8,2,1,1,50.0,1,6,16.666666666666668,False,True
+persistent_10bp,all_episodes,Noncalendar origins,System B and internal repo,8,2,0,2,0.0,0,6,0.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,Composite D >=20,8,17,3,14,17.647058823529413,3,6,50.0,False,True
+persistent_10bp,all_episodes,Noncalendar origins,Composite B >=20,8,18,1,17,5.555555555555555,1,6,16.666666666666668,False,True
+persistent_10bp,noncalendar_onsets,All,Baseline,2,297,0,297,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,All,Funding >=25,2,11,0,11,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,All,System D >=50,2,63,0,63,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,All,System B >=50,2,61,0,61,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,All,System D elevated and rising,2,29,0,29,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,All,System B elevated and rising,2,49,0,49,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,All,Internal repo >=40,2,39,0,39,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,All,System D and internal repo,2,7,0,7,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,All,System B and internal repo,2,6,0,6,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,All,Composite D >=20,2,27,0,27,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,All,Composite B >=20,2,29,0,29,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,All,Baseline,4,297,2,295,0.6734006734006734,1,1,100.0,False,True
+persistent_10bp,noncalendar_onsets,All,Funding >=25,4,11,0,11,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,All,System D >=50,4,63,0,63,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,All,System B >=50,4,61,0,61,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,All,System D elevated and rising,4,29,1,28,3.4482758620689653,1,1,100.0,False,True
+persistent_10bp,noncalendar_onsets,All,System B elevated and rising,4,49,0,49,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,All,Internal repo >=40,4,39,0,39,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,All,System D and internal repo,4,7,0,7,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,All,System B and internal repo,4,6,0,6,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,All,Composite D >=20,4,27,0,27,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,All,Composite B >=20,4,29,0,29,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,All,Baseline,8,297,6,291,2.0202020202020203,2,2,100.0,False,True
+persistent_10bp,noncalendar_onsets,All,Funding >=25,8,11,1,10,9.090909090909092,1,2,50.0,False,True
+persistent_10bp,noncalendar_onsets,All,System D >=50,8,63,1,62,1.5873015873015872,1,2,50.0,False,True
+persistent_10bp,noncalendar_onsets,All,System B >=50,8,61,1,60,1.639344262295082,1,2,50.0,False,True
+persistent_10bp,noncalendar_onsets,All,System D elevated and rising,8,29,1,28,3.4482758620689653,1,2,50.0,False,True
+persistent_10bp,noncalendar_onsets,All,System B elevated and rising,8,49,0,49,0.0,0,2,0.0,False,True
+persistent_10bp,noncalendar_onsets,All,Internal repo >=40,8,39,0,39,0.0,0,2,0.0,False,True
+persistent_10bp,noncalendar_onsets,All,System D and internal repo,8,7,0,7,0.0,0,2,0.0,False,True
+persistent_10bp,noncalendar_onsets,All,System B and internal repo,8,6,0,6,0.0,0,2,0.0,False,True
+persistent_10bp,noncalendar_onsets,All,Composite D >=20,8,27,1,26,3.7037037037037037,1,2,50.0,False,True
+persistent_10bp,noncalendar_onsets,All,Composite B >=20,8,29,0,29,0.0,0,2,0.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,Baseline,2,150,0,150,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,Funding >=25,2,4,0,4,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,System D >=50,2,1,0,1,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,System B >=50,2,9,0,9,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,System D elevated and rising,2,6,0,6,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,System B elevated and rising,2,14,0,14,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,Internal repo >=40,2,15,0,15,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,System D and internal repo,2,1,0,1,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,System B and internal repo,2,3,0,3,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,Composite D >=20,2,14,0,14,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,Composite B >=20,2,16,0,16,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,Baseline,4,150,2,148,1.3333333333333333,1,1,100.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,Funding >=25,4,4,0,4,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,System D >=50,4,1,0,1,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,System B >=50,4,9,0,9,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,System D elevated and rising,4,6,1,5,16.666666666666668,1,1,100.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,System B elevated and rising,4,14,0,14,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,Internal repo >=40,4,15,0,15,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,System D and internal repo,4,1,0,1,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,System B and internal repo,4,3,0,3,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,Composite D >=20,4,14,0,14,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,Composite B >=20,4,16,0,16,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,Baseline,8,150,4,146,2.6666666666666665,1,1,100.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,Funding >=25,8,4,1,3,25.0,1,1,100.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,System D >=50,8,1,0,1,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,System B >=50,8,9,0,9,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,System D elevated and rising,8,6,1,5,16.666666666666668,1,1,100.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,System B elevated and rising,8,14,0,14,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,Internal repo >=40,8,15,0,15,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,System D and internal repo,8,1,0,1,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,System B and internal repo,8,3,0,3,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,Composite D >=20,8,14,1,13,7.142857142857143,1,1,100.0,False,True
+persistent_10bp,noncalendar_onsets,2019-2022,Composite B >=20,8,16,0,16,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,Baseline,2,139,0,139,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,Funding >=25,2,7,0,7,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,System D >=50,2,60,0,60,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,System B >=50,2,52,0,52,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,System D elevated and rising,2,23,0,23,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,System B elevated and rising,2,35,0,35,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,Internal repo >=40,2,19,0,19,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,System D and internal repo,2,6,0,6,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,System B and internal repo,2,3,0,3,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,Composite D >=20,2,13,0,13,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,Composite B >=20,2,13,0,13,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,Baseline,4,139,0,139,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,Funding >=25,4,7,0,7,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,System D >=50,4,60,0,60,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,System B >=50,4,52,0,52,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,System D elevated and rising,4,23,0,23,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,System B elevated and rising,4,35,0,35,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,Internal repo >=40,4,19,0,19,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,System D and internal repo,4,6,0,6,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,System B and internal repo,4,3,0,3,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,Composite D >=20,4,13,0,13,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,Composite B >=20,4,13,0,13,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,Baseline,8,139,2,137,1.4388489208633093,1,1,100.0,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,Funding >=25,8,7,0,7,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,System D >=50,8,60,1,59,1.6666666666666667,1,1,100.0,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,System B >=50,8,52,1,51,1.9230769230769231,1,1,100.0,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,System D elevated and rising,8,23,0,23,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,System B elevated and rising,8,35,0,35,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,Internal repo >=40,8,19,0,19,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,System D and internal repo,8,6,0,6,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,System B and internal repo,8,3,0,3,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,Composite D >=20,8,13,0,13,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,2023-2026,Composite B >=20,8,13,0,13,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,Baseline,2,85,0,85,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,Funding >=25,2,8,0,8,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,System D >=50,2,18,0,18,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,System B >=50,2,20,0,20,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,System D elevated and rising,2,11,0,11,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,System B elevated and rising,2,15,0,15,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,Internal repo >=40,2,17,0,17,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,System D and internal repo,2,5,0,5,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,System B and internal repo,2,4,0,4,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,Composite D >=20,2,10,0,10,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,Composite B >=20,2,11,0,11,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,Baseline,4,85,1,84,1.1764705882352942,1,1,100.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,Funding >=25,4,8,0,8,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,System D >=50,4,18,0,18,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,System B >=50,4,20,0,20,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,System D elevated and rising,4,11,1,10,9.090909090909092,1,1,100.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,System B elevated and rising,4,15,0,15,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,Internal repo >=40,4,17,0,17,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,System D and internal repo,4,5,0,5,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,System B and internal repo,4,4,0,4,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,Composite D >=20,4,10,0,10,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,Composite B >=20,4,11,0,11,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,Baseline,8,85,1,84,1.1764705882352942,1,1,100.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,Funding >=25,8,8,0,8,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,System D >=50,8,18,0,18,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,System B >=50,8,20,0,20,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,System D elevated and rising,8,11,1,10,9.090909090909092,1,1,100.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,System B elevated and rising,8,15,0,15,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,Internal repo >=40,8,17,0,17,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,System D and internal repo,8,5,0,5,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,System B and internal repo,8,4,0,4,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,Composite D >=20,8,10,0,10,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Calendar origins,Composite B >=20,8,11,0,11,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,Baseline,2,212,0,212,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,Funding >=25,2,3,0,3,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,System D >=50,2,45,0,45,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,System B >=50,2,41,0,41,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,System D elevated and rising,2,18,0,18,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,System B elevated and rising,2,34,0,34,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,Internal repo >=40,2,22,0,22,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,System D and internal repo,2,2,0,2,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,System B and internal repo,2,2,0,2,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,Composite D >=20,2,17,0,17,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,Composite B >=20,2,18,0,18,0.0,0,0,,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,Baseline,4,212,1,211,0.4716981132075472,1,1,100.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,Funding >=25,4,3,0,3,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,System D >=50,4,45,0,45,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,System B >=50,4,41,0,41,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,System D elevated and rising,4,18,0,18,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,System B elevated and rising,4,34,0,34,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,Internal repo >=40,4,22,0,22,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,System D and internal repo,4,2,0,2,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,System B and internal repo,4,2,0,2,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,Composite D >=20,4,17,0,17,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,Composite B >=20,4,18,0,18,0.0,0,1,0.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,Baseline,8,212,5,207,2.358490566037736,2,2,100.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,Funding >=25,8,3,1,2,33.333333333333336,1,2,50.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,System D >=50,8,45,1,44,2.2222222222222223,1,2,50.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,System B >=50,8,41,1,40,2.4390243902439024,1,2,50.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,System D elevated and rising,8,18,0,18,0.0,0,2,0.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,System B elevated and rising,8,34,0,34,0.0,0,2,0.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,Internal repo >=40,8,22,0,22,0.0,0,2,0.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,System D and internal repo,8,2,0,2,0.0,0,2,0.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,System B and internal repo,8,2,0,2,0.0,0,2,0.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,Composite D >=20,8,17,1,16,5.882352941176471,1,2,50.0,False,True
+persistent_10bp,noncalendar_onsets,Noncalendar origins,Composite B >=20,8,18,0,18,0.0,0,2,0.0,False,True
+severe_15bp,all_episodes,All,Baseline,2,297,8,289,2.6936026936026938,5,5,100.0,False,True
+severe_15bp,all_episodes,All,Funding >=25,2,11,1,10,9.090909090909092,1,5,20.0,False,True
+severe_15bp,all_episodes,All,System D >=50,2,63,1,62,1.5873015873015872,1,5,20.0,False,True
+severe_15bp,all_episodes,All,System B >=50,2,61,2,59,3.278688524590164,1,5,20.0,False,True
+severe_15bp,all_episodes,All,System D elevated and rising,2,29,1,28,3.4482758620689653,1,5,20.0,False,True
+severe_15bp,all_episodes,All,System B elevated and rising,2,49,2,47,4.081632653061225,1,5,20.0,False,True
+severe_15bp,all_episodes,All,Internal repo >=40,2,39,2,37,5.128205128205129,2,5,40.0,False,True
+severe_15bp,all_episodes,All,System D and internal repo,2,7,0,7,0.0,0,5,0.0,False,True
+severe_15bp,all_episodes,All,System B and internal repo,2,6,0,6,0.0,0,5,0.0,False,True
+severe_15bp,all_episodes,All,Composite D >=20,2,27,1,26,3.7037037037037037,1,5,20.0,False,True
+severe_15bp,all_episodes,All,Composite B >=20,2,29,1,28,3.4482758620689653,1,5,20.0,False,True
+severe_15bp,all_episodes,All,Baseline,4,297,18,279,6.0606060606060606,8,8,100.0,False,True
+severe_15bp,all_episodes,All,Funding >=25,4,11,1,10,9.090909090909092,1,8,12.5,False,True
+severe_15bp,all_episodes,All,System D >=50,4,63,5,58,7.936507936507937,2,8,25.0,False,True
+severe_15bp,all_episodes,All,System B >=50,4,61,4,57,6.557377049180328,2,8,25.0,False,True
+severe_15bp,all_episodes,All,System D elevated and rising,4,29,4,25,13.793103448275861,3,8,37.5,False,True
+severe_15bp,all_episodes,All,System B elevated and rising,4,49,3,46,6.122448979591836,2,8,25.0,False,True
+severe_15bp,all_episodes,All,Internal repo >=40,4,39,4,35,10.256410256410257,4,8,50.0,False,True
+severe_15bp,all_episodes,All,System D and internal repo,4,7,1,6,14.285714285714286,1,8,12.5,False,True
+severe_15bp,all_episodes,All,System B and internal repo,4,6,1,5,16.666666666666668,1,8,12.5,False,True
+severe_15bp,all_episodes,All,Composite D >=20,4,27,4,23,14.814814814814815,3,8,37.5,False,True
+severe_15bp,all_episodes,All,Composite B >=20,4,29,3,26,10.344827586206897,3,8,37.5,False,True
+severe_15bp,all_episodes,All,Baseline,8,297,34,263,11.447811447811448,12,12,100.0,False,True
+severe_15bp,all_episodes,All,Funding >=25,8,11,2,9,18.181818181818183,3,12,25.0,False,True
+severe_15bp,all_episodes,All,System D >=50,8,63,8,55,12.698412698412698,4,12,33.333333333333336,False,True
+severe_15bp,all_episodes,All,System B >=50,8,61,6,55,9.836065573770492,4,12,33.333333333333336,False,True
+severe_15bp,all_episodes,All,System D elevated and rising,8,29,5,24,17.24137931034483,5,12,41.666666666666664,False,True
+severe_15bp,all_episodes,All,System B elevated and rising,8,49,3,46,6.122448979591836,3,12,25.0,False,True
+severe_15bp,all_episodes,All,Internal repo >=40,8,39,6,33,15.384615384615385,6,12,50.0,False,True
+severe_15bp,all_episodes,All,System D and internal repo,8,7,2,5,28.571428571428573,1,12,8.333333333333334,False,True
+severe_15bp,all_episodes,All,System B and internal repo,8,6,1,5,16.666666666666668,1,12,8.333333333333334,False,True
+severe_15bp,all_episodes,All,Composite D >=20,8,27,6,21,22.22222222222222,6,12,50.0,False,True
+severe_15bp,all_episodes,All,Composite B >=20,8,29,4,25,13.793103448275861,5,12,41.666666666666664,False,True
+severe_15bp,all_episodes,2019-2022,Baseline,2,150,6,144,4.0,4,4,100.0,False,True
+severe_15bp,all_episodes,2019-2022,Funding >=25,2,4,1,3,25.0,1,4,25.0,False,True
+severe_15bp,all_episodes,2019-2022,System D >=50,2,1,0,1,0.0,0,4,0.0,False,True
+severe_15bp,all_episodes,2019-2022,System B >=50,2,9,0,9,0.0,0,4,0.0,False,True
+severe_15bp,all_episodes,2019-2022,System D elevated and rising,2,6,0,6,0.0,0,4,0.0,False,True
+severe_15bp,all_episodes,2019-2022,System B elevated and rising,2,14,0,14,0.0,0,4,0.0,False,True
+severe_15bp,all_episodes,2019-2022,Internal repo >=40,2,15,2,13,13.333333333333334,2,4,50.0,False,True
+severe_15bp,all_episodes,2019-2022,System D and internal repo,2,1,0,1,0.0,0,4,0.0,False,True
+severe_15bp,all_episodes,2019-2022,System B and internal repo,2,3,0,3,0.0,0,4,0.0,False,True
+severe_15bp,all_episodes,2019-2022,Composite D >=20,2,14,1,13,7.142857142857143,1,4,25.0,False,True
+severe_15bp,all_episodes,2019-2022,Composite B >=20,2,16,1,15,6.25,1,4,25.0,False,True
+severe_15bp,all_episodes,2019-2022,Baseline,4,150,12,138,8.0,6,6,100.0,False,True
+severe_15bp,all_episodes,2019-2022,Funding >=25,4,4,1,3,25.0,1,6,16.666666666666668,False,True
+severe_15bp,all_episodes,2019-2022,System D >=50,4,1,0,1,0.0,0,6,0.0,False,True
+severe_15bp,all_episodes,2019-2022,System B >=50,4,9,0,9,0.0,0,6,0.0,False,True
+severe_15bp,all_episodes,2019-2022,System D elevated and rising,4,6,1,5,16.666666666666668,1,6,16.666666666666668,False,True
+severe_15bp,all_episodes,2019-2022,System B elevated and rising,4,14,0,14,0.0,0,6,0.0,False,True
+severe_15bp,all_episodes,2019-2022,Internal repo >=40,4,15,3,12,20.0,3,6,50.0,False,True
+severe_15bp,all_episodes,2019-2022,System D and internal repo,4,1,0,1,0.0,0,6,0.0,False,True
+severe_15bp,all_episodes,2019-2022,System B and internal repo,4,3,0,3,0.0,0,6,0.0,False,True
+severe_15bp,all_episodes,2019-2022,Composite D >=20,4,14,3,11,21.428571428571427,2,6,33.333333333333336,False,True
+severe_15bp,all_episodes,2019-2022,Composite B >=20,4,16,2,14,12.5,2,6,33.333333333333336,False,True
+severe_15bp,all_episodes,2019-2022,Baseline,8,150,19,131,12.666666666666666,8,8,100.0,False,True
+severe_15bp,all_episodes,2019-2022,Funding >=25,8,4,2,2,50.0,3,8,37.5,False,True
+severe_15bp,all_episodes,2019-2022,System D >=50,8,1,0,1,0.0,0,8,0.0,False,True
+severe_15bp,all_episodes,2019-2022,System B >=50,8,9,0,9,0.0,0,8,0.0,False,True
+severe_15bp,all_episodes,2019-2022,System D elevated and rising,8,6,1,5,16.666666666666668,2,8,25.0,False,True
+severe_15bp,all_episodes,2019-2022,System B elevated and rising,8,14,0,14,0.0,0,8,0.0,False,True
+severe_15bp,all_episodes,2019-2022,Internal repo >=40,8,15,4,11,26.666666666666668,5,8,62.5,False,True
+severe_15bp,all_episodes,2019-2022,System D and internal repo,8,1,0,1,0.0,0,8,0.0,False,True
+severe_15bp,all_episodes,2019-2022,System B and internal repo,8,3,0,3,0.0,0,8,0.0,False,True
+severe_15bp,all_episodes,2019-2022,Composite D >=20,8,14,4,10,28.571428571428573,5,8,62.5,False,True
+severe_15bp,all_episodes,2019-2022,Composite B >=20,8,16,2,14,12.5,4,8,50.0,False,True
+severe_15bp,all_episodes,2023-2026,Baseline,2,139,2,137,1.4388489208633093,1,1,100.0,False,True
+severe_15bp,all_episodes,2023-2026,Funding >=25,2,7,0,7,0.0,0,1,0.0,False,True
+severe_15bp,all_episodes,2023-2026,System D >=50,2,60,1,59,1.6666666666666667,1,1,100.0,False,True
+severe_15bp,all_episodes,2023-2026,System B >=50,2,52,2,50,3.8461538461538463,1,1,100.0,False,True
+severe_15bp,all_episodes,2023-2026,System D elevated and rising,2,23,1,22,4.3478260869565215,1,1,100.0,False,True
+severe_15bp,all_episodes,2023-2026,System B elevated and rising,2,35,2,33,5.714285714285714,1,1,100.0,False,True
+severe_15bp,all_episodes,2023-2026,Internal repo >=40,2,19,0,19,0.0,0,1,0.0,False,True
+severe_15bp,all_episodes,2023-2026,System D and internal repo,2,6,0,6,0.0,0,1,0.0,False,True
+severe_15bp,all_episodes,2023-2026,System B and internal repo,2,3,0,3,0.0,0,1,0.0,False,True
+severe_15bp,all_episodes,2023-2026,Composite D >=20,2,13,0,13,0.0,0,1,0.0,False,True
+severe_15bp,all_episodes,2023-2026,Composite B >=20,2,13,0,13,0.0,0,1,0.0,False,True
+severe_15bp,all_episodes,2023-2026,Baseline,4,139,6,133,4.316546762589928,2,2,100.0,False,True
+severe_15bp,all_episodes,2023-2026,Funding >=25,4,7,0,7,0.0,0,2,0.0,False,True
+severe_15bp,all_episodes,2023-2026,System D >=50,4,60,5,55,8.333333333333334,2,2,100.0,False,True
+severe_15bp,all_episodes,2023-2026,System B >=50,4,52,4,48,7.6923076923076925,2,2,100.0,False,True
+severe_15bp,all_episodes,2023-2026,System D elevated and rising,4,23,3,20,13.043478260869565,2,2,100.0,False,True
+severe_15bp,all_episodes,2023-2026,System B elevated and rising,4,35,3,32,8.571428571428571,2,2,100.0,False,True
+severe_15bp,all_episodes,2023-2026,Internal repo >=40,4,19,1,18,5.2631578947368425,1,2,50.0,False,True
+severe_15bp,all_episodes,2023-2026,System D and internal repo,4,6,1,5,16.666666666666668,1,2,50.0,False,True
+severe_15bp,all_episodes,2023-2026,System B and internal repo,4,3,1,2,33.333333333333336,1,2,50.0,False,True
+severe_15bp,all_episodes,2023-2026,Composite D >=20,4,13,1,12,7.6923076923076925,1,2,50.0,False,True
+severe_15bp,all_episodes,2023-2026,Composite B >=20,4,13,1,12,7.6923076923076925,1,2,50.0,False,True
+severe_15bp,all_episodes,2023-2026,Baseline,8,139,15,124,10.79136690647482,4,4,100.0,False,True
+severe_15bp,all_episodes,2023-2026,Funding >=25,8,7,0,7,0.0,0,4,0.0,False,True
+severe_15bp,all_episodes,2023-2026,System D >=50,8,60,8,52,13.333333333333334,4,4,100.0,False,True
+severe_15bp,all_episodes,2023-2026,System B >=50,8,52,6,46,11.538461538461538,4,4,100.0,False,True
+severe_15bp,all_episodes,2023-2026,System D elevated and rising,8,23,4,19,17.391304347826086,3,4,75.0,False,True
+severe_15bp,all_episodes,2023-2026,System B elevated and rising,8,35,3,32,8.571428571428571,3,4,75.0,False,True
+severe_15bp,all_episodes,2023-2026,Internal repo >=40,8,19,2,17,10.526315789473685,1,4,25.0,False,True
+severe_15bp,all_episodes,2023-2026,System D and internal repo,8,6,2,4,33.333333333333336,1,4,25.0,False,True
+severe_15bp,all_episodes,2023-2026,System B and internal repo,8,3,1,2,33.333333333333336,1,4,25.0,False,True
+severe_15bp,all_episodes,2023-2026,Composite D >=20,8,13,2,11,15.384615384615385,1,4,25.0,False,True
+severe_15bp,all_episodes,2023-2026,Composite B >=20,8,13,2,11,15.384615384615385,1,4,25.0,False,True
+severe_15bp,all_episodes,Calendar origins,Baseline,2,85,3,82,3.5294117647058822,3,3,100.0,False,True
+severe_15bp,all_episodes,Calendar origins,Funding >=25,2,8,1,7,12.5,1,3,33.333333333333336,False,True
+severe_15bp,all_episodes,Calendar origins,System D >=50,2,18,1,17,5.555555555555555,1,3,33.333333333333336,False,True
+severe_15bp,all_episodes,Calendar origins,System B >=50,2,20,1,19,5.0,1,3,33.333333333333336,False,True
+severe_15bp,all_episodes,Calendar origins,System D elevated and rising,2,11,1,10,9.090909090909092,1,3,33.333333333333336,False,True
+severe_15bp,all_episodes,Calendar origins,System B elevated and rising,2,15,1,14,6.666666666666667,1,3,33.333333333333336,False,True
+severe_15bp,all_episodes,Calendar origins,Internal repo >=40,2,17,0,17,0.0,0,3,0.0,False,True
+severe_15bp,all_episodes,Calendar origins,System D and internal repo,2,5,0,5,0.0,0,3,0.0,False,True
+severe_15bp,all_episodes,Calendar origins,System B and internal repo,2,4,0,4,0.0,0,3,0.0,False,True
+severe_15bp,all_episodes,Calendar origins,Composite D >=20,2,10,1,9,10.0,1,3,33.333333333333336,False,True
+severe_15bp,all_episodes,Calendar origins,Composite B >=20,2,11,1,10,9.090909090909092,1,3,33.333333333333336,False,True
+severe_15bp,all_episodes,Calendar origins,Baseline,4,85,7,78,8.235294117647058,6,6,100.0,False,True
+severe_15bp,all_episodes,Calendar origins,Funding >=25,4,8,1,7,12.5,1,6,16.666666666666668,False,True
+severe_15bp,all_episodes,Calendar origins,System D >=50,4,18,3,15,16.666666666666668,2,6,33.333333333333336,False,True
+severe_15bp,all_episodes,Calendar origins,System B >=50,4,20,3,17,15.0,2,6,33.333333333333336,False,True
+severe_15bp,all_episodes,Calendar origins,System D elevated and rising,4,11,3,8,27.272727272727273,3,6,50.0,False,True
+severe_15bp,all_episodes,Calendar origins,System B elevated and rising,4,15,2,13,13.333333333333334,2,6,33.333333333333336,False,True
+severe_15bp,all_episodes,Calendar origins,Internal repo >=40,4,17,1,16,5.882352941176471,1,6,16.666666666666668,False,True
+severe_15bp,all_episodes,Calendar origins,System D and internal repo,4,5,1,4,20.0,1,6,16.666666666666668,False,True
+severe_15bp,all_episodes,Calendar origins,System B and internal repo,4,4,1,3,25.0,1,6,16.666666666666668,False,True
+severe_15bp,all_episodes,Calendar origins,Composite D >=20,4,10,2,8,20.0,2,6,33.333333333333336,False,True
+severe_15bp,all_episodes,Calendar origins,Composite B >=20,4,11,2,9,18.181818181818183,2,6,33.333333333333336,False,True
+severe_15bp,all_episodes,Calendar origins,Baseline,8,85,10,75,11.764705882352942,10,10,100.0,False,True
+severe_15bp,all_episodes,Calendar origins,Funding >=25,8,8,1,7,12.5,2,10,20.0,False,True
+severe_15bp,all_episodes,Calendar origins,System D >=50,8,18,3,15,16.666666666666668,3,10,30.0,False,True
+severe_15bp,all_episodes,Calendar origins,System B >=50,8,20,3,17,15.0,3,10,30.0,False,True
+severe_15bp,all_episodes,Calendar origins,System D elevated and rising,8,11,3,8,27.272727272727273,5,10,50.0,False,True
+severe_15bp,all_episodes,Calendar origins,System B elevated and rising,8,15,2,13,13.333333333333334,3,10,30.0,False,True
+severe_15bp,all_episodes,Calendar origins,Internal repo >=40,8,17,1,16,5.882352941176471,1,10,10.0,False,True
+severe_15bp,all_episodes,Calendar origins,System D and internal repo,8,5,1,4,20.0,1,10,10.0,False,True
+severe_15bp,all_episodes,Calendar origins,System B and internal repo,8,4,1,3,25.0,1,10,10.0,False,True
+severe_15bp,all_episodes,Calendar origins,Composite D >=20,8,10,2,8,20.0,3,10,30.0,False,True
+severe_15bp,all_episodes,Calendar origins,Composite B >=20,8,11,2,9,18.181818181818183,3,10,30.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,Baseline,2,212,5,207,2.358490566037736,4,4,100.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,Funding >=25,2,3,0,3,0.0,0,4,0.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,System D >=50,2,45,0,45,0.0,0,4,0.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,System B >=50,2,41,1,40,2.4390243902439024,1,4,25.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,System D elevated and rising,2,18,0,18,0.0,0,4,0.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,System B elevated and rising,2,34,1,33,2.9411764705882355,1,4,25.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,Internal repo >=40,2,22,2,20,9.090909090909092,2,4,50.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,System D and internal repo,2,2,0,2,0.0,0,4,0.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,System B and internal repo,2,2,0,2,0.0,0,4,0.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,Composite D >=20,2,17,0,17,0.0,0,4,0.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,Composite B >=20,2,18,0,18,0.0,0,4,0.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,Baseline,4,212,11,201,5.188679245283019,8,8,100.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,Funding >=25,4,3,0,3,0.0,0,8,0.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,System D >=50,4,45,2,43,4.444444444444445,2,8,25.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,System B >=50,4,41,1,40,2.4390243902439024,1,8,12.5,False,True
+severe_15bp,all_episodes,Noncalendar origins,System D elevated and rising,4,18,1,17,5.555555555555555,1,8,12.5,False,True
+severe_15bp,all_episodes,Noncalendar origins,System B elevated and rising,4,34,1,33,2.9411764705882355,1,8,12.5,False,True
+severe_15bp,all_episodes,Noncalendar origins,Internal repo >=40,4,22,3,19,13.636363636363637,3,8,37.5,False,True
+severe_15bp,all_episodes,Noncalendar origins,System D and internal repo,4,2,0,2,0.0,0,8,0.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,System B and internal repo,4,2,0,2,0.0,0,8,0.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,Composite D >=20,4,17,2,15,11.764705882352942,2,8,25.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,Composite B >=20,4,18,1,17,5.555555555555555,1,8,12.5,False,True
+severe_15bp,all_episodes,Noncalendar origins,Baseline,8,212,24,188,11.320754716981131,12,12,100.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,Funding >=25,8,3,1,2,33.333333333333336,1,12,8.333333333333334,False,True
+severe_15bp,all_episodes,Noncalendar origins,System D >=50,8,45,5,40,11.11111111111111,4,12,33.333333333333336,False,True
+severe_15bp,all_episodes,Noncalendar origins,System B >=50,8,41,3,38,7.317073170731708,2,12,16.666666666666668,False,True
+severe_15bp,all_episodes,Noncalendar origins,System D elevated and rising,8,18,2,16,11.11111111111111,2,12,16.666666666666668,False,True
+severe_15bp,all_episodes,Noncalendar origins,System B elevated and rising,8,34,1,33,2.9411764705882355,1,12,8.333333333333334,False,True
+severe_15bp,all_episodes,Noncalendar origins,Internal repo >=40,8,22,5,17,22.727272727272727,6,12,50.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,System D and internal repo,8,2,1,1,50.0,1,12,8.333333333333334,False,True
+severe_15bp,all_episodes,Noncalendar origins,System B and internal repo,8,2,0,2,0.0,0,12,0.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,Composite D >=20,8,17,4,13,23.529411764705884,6,12,50.0,False,True
+severe_15bp,all_episodes,Noncalendar origins,Composite B >=20,8,18,2,16,11.11111111111111,3,12,25.0,False,True
+severe_15bp,noncalendar_onsets,All,Baseline,2,297,0,297,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,All,Funding >=25,2,11,0,11,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,All,System D >=50,2,63,0,63,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,All,System B >=50,2,61,0,61,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,All,System D elevated and rising,2,29,0,29,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,All,System B elevated and rising,2,49,0,49,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,All,Internal repo >=40,2,39,0,39,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,All,System D and internal repo,2,7,0,7,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,All,System B and internal repo,2,6,0,6,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,All,Composite D >=20,2,27,0,27,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,All,Composite B >=20,2,29,0,29,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,All,Baseline,4,297,6,291,2.0202020202020203,3,3,100.0,False,True
+severe_15bp,noncalendar_onsets,All,Funding >=25,4,11,0,11,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,All,System D >=50,4,63,2,61,3.1746031746031744,1,3,33.333333333333336,False,True
+severe_15bp,noncalendar_onsets,All,System B >=50,4,61,1,60,1.639344262295082,1,3,33.333333333333336,False,True
+severe_15bp,noncalendar_onsets,All,System D elevated and rising,4,29,3,26,10.344827586206897,2,3,66.66666666666667,False,True
+severe_15bp,noncalendar_onsets,All,System B elevated and rising,4,49,1,48,2.0408163265306123,1,3,33.333333333333336,False,True
+severe_15bp,noncalendar_onsets,All,Internal repo >=40,4,39,0,39,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,All,System D and internal repo,4,7,0,7,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,All,System B and internal repo,4,6,0,6,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,All,Composite D >=20,4,27,0,27,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,All,Composite B >=20,4,29,0,29,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,All,Baseline,8,297,17,280,5.723905723905724,5,5,100.0,False,True
+severe_15bp,noncalendar_onsets,All,Funding >=25,8,11,1,10,9.090909090909092,1,5,20.0,False,True
+severe_15bp,noncalendar_onsets,All,System D >=50,8,63,3,60,4.761904761904762,2,5,40.0,False,True
+severe_15bp,noncalendar_onsets,All,System B >=50,8,61,2,59,3.278688524590164,2,5,40.0,False,True
+severe_15bp,noncalendar_onsets,All,System D elevated and rising,8,29,4,25,13.793103448275861,3,5,60.0,False,True
+severe_15bp,noncalendar_onsets,All,System B elevated and rising,8,49,1,48,2.0408163265306123,1,5,20.0,False,True
+severe_15bp,noncalendar_onsets,All,Internal repo >=40,8,39,0,39,0.0,0,5,0.0,False,True
+severe_15bp,noncalendar_onsets,All,System D and internal repo,8,7,0,7,0.0,0,5,0.0,False,True
+severe_15bp,noncalendar_onsets,All,System B and internal repo,8,6,0,6,0.0,0,5,0.0,False,True
+severe_15bp,noncalendar_onsets,All,Composite D >=20,8,27,1,26,3.7037037037037037,1,5,20.0,False,True
+severe_15bp,noncalendar_onsets,All,Composite B >=20,8,29,0,29,0.0,0,5,0.0,False,True
+severe_15bp,noncalendar_onsets,2019-2022,Baseline,2,150,0,150,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2019-2022,Funding >=25,2,4,0,4,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2019-2022,System D >=50,2,1,0,1,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2019-2022,System B >=50,2,9,0,9,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2019-2022,System D elevated and rising,2,6,0,6,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2019-2022,System B elevated and rising,2,14,0,14,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2019-2022,Internal repo >=40,2,15,0,15,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2019-2022,System D and internal repo,2,1,0,1,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2019-2022,System B and internal repo,2,3,0,3,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2019-2022,Composite D >=20,2,14,0,14,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2019-2022,Composite B >=20,2,16,0,16,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2019-2022,Baseline,4,150,4,146,2.6666666666666665,2,2,100.0,False,True
+severe_15bp,noncalendar_onsets,2019-2022,Funding >=25,4,4,0,4,0.0,0,2,0.0,False,True
+severe_15bp,noncalendar_onsets,2019-2022,System D >=50,4,1,0,1,0.0,0,2,0.0,False,True
+severe_15bp,noncalendar_onsets,2019-2022,System B >=50,4,9,0,9,0.0,0,2,0.0,False,True
+severe_15bp,noncalendar_onsets,2019-2022,System D elevated and rising,4,6,1,5,16.666666666666668,1,2,50.0,False,True
+severe_15bp,noncalendar_onsets,2019-2022,System B elevated and rising,4,14,0,14,0.0,0,2,0.0,False,True
+severe_15bp,noncalendar_onsets,2019-2022,Internal repo >=40,4,15,0,15,0.0,0,2,0.0,False,True
+severe_15bp,noncalendar_onsets,2019-2022,System D and internal repo,4,1,0,1,0.0,0,2,0.0,False,True
+severe_15bp,noncalendar_onsets,2019-2022,System B and internal repo,4,3,0,3,0.0,0,2,0.0,False,True
+severe_15bp,noncalendar_onsets,2019-2022,Composite D >=20,4,14,0,14,0.0,0,2,0.0,False,True
+severe_15bp,noncalendar_onsets,2019-2022,Composite B >=20,4,16,0,16,0.0,0,2,0.0,False,True
+severe_15bp,noncalendar_onsets,2019-2022,Baseline,8,150,10,140,6.666666666666667,3,3,100.0,False,True
+severe_15bp,noncalendar_onsets,2019-2022,Funding >=25,8,4,1,3,25.0,1,3,33.333333333333336,False,True
+severe_15bp,noncalendar_onsets,2019-2022,System D >=50,8,1,0,1,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,2019-2022,System B >=50,8,9,0,9,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,2019-2022,System D elevated and rising,8,6,1,5,16.666666666666668,2,3,66.66666666666667,False,True
+severe_15bp,noncalendar_onsets,2019-2022,System B elevated and rising,8,14,0,14,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,2019-2022,Internal repo >=40,8,15,0,15,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,2019-2022,System D and internal repo,8,1,0,1,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,2019-2022,System B and internal repo,8,3,0,3,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,2019-2022,Composite D >=20,8,14,1,13,7.142857142857143,1,3,33.333333333333336,False,True
+severe_15bp,noncalendar_onsets,2019-2022,Composite B >=20,8,16,0,16,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,Baseline,2,139,0,139,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2023-2026,Funding >=25,2,7,0,7,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2023-2026,System D >=50,2,60,0,60,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2023-2026,System B >=50,2,52,0,52,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2023-2026,System D elevated and rising,2,23,0,23,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2023-2026,System B elevated and rising,2,35,0,35,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2023-2026,Internal repo >=40,2,19,0,19,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2023-2026,System D and internal repo,2,6,0,6,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2023-2026,System B and internal repo,2,3,0,3,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2023-2026,Composite D >=20,2,13,0,13,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2023-2026,Composite B >=20,2,13,0,13,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,2023-2026,Baseline,4,139,2,137,1.4388489208633093,1,1,100.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,Funding >=25,4,7,0,7,0.0,0,1,0.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,System D >=50,4,60,2,58,3.3333333333333335,1,1,100.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,System B >=50,4,52,1,51,1.9230769230769231,1,1,100.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,System D elevated and rising,4,23,2,21,8.695652173913043,1,1,100.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,System B elevated and rising,4,35,1,34,2.857142857142857,1,1,100.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,Internal repo >=40,4,19,0,19,0.0,0,1,0.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,System D and internal repo,4,6,0,6,0.0,0,1,0.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,System B and internal repo,4,3,0,3,0.0,0,1,0.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,Composite D >=20,4,13,0,13,0.0,0,1,0.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,Composite B >=20,4,13,0,13,0.0,0,1,0.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,Baseline,8,139,7,132,5.0359712230215825,2,2,100.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,Funding >=25,8,7,0,7,0.0,0,2,0.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,System D >=50,8,60,3,57,5.0,2,2,100.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,System B >=50,8,52,2,50,3.8461538461538463,2,2,100.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,System D elevated and rising,8,23,3,20,13.043478260869565,1,2,50.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,System B elevated and rising,8,35,1,34,2.857142857142857,1,2,50.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,Internal repo >=40,8,19,0,19,0.0,0,2,0.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,System D and internal repo,8,6,0,6,0.0,0,2,0.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,System B and internal repo,8,3,0,3,0.0,0,2,0.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,Composite D >=20,8,13,0,13,0.0,0,2,0.0,False,True
+severe_15bp,noncalendar_onsets,2023-2026,Composite B >=20,8,13,0,13,0.0,0,2,0.0,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,Baseline,2,85,0,85,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,Funding >=25,2,8,0,8,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,System D >=50,2,18,0,18,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,System B >=50,2,20,0,20,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,System D elevated and rising,2,11,0,11,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,System B elevated and rising,2,15,0,15,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,Internal repo >=40,2,17,0,17,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,System D and internal repo,2,5,0,5,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,System B and internal repo,2,4,0,4,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,Composite D >=20,2,10,0,10,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,Composite B >=20,2,11,0,11,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,Baseline,4,85,3,82,3.5294117647058822,3,3,100.0,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,Funding >=25,4,8,0,8,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,System D >=50,4,18,1,17,5.555555555555555,1,3,33.333333333333336,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,System B >=50,4,20,1,19,5.0,1,3,33.333333333333336,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,System D elevated and rising,4,11,2,9,18.181818181818183,2,3,66.66666666666667,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,System B elevated and rising,4,15,1,14,6.666666666666667,1,3,33.333333333333336,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,Internal repo >=40,4,17,0,17,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,System D and internal repo,4,5,0,5,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,System B and internal repo,4,4,0,4,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,Composite D >=20,4,10,0,10,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,Composite B >=20,4,11,0,11,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,Baseline,8,85,4,81,4.705882352941177,4,4,100.0,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,Funding >=25,8,8,0,8,0.0,0,4,0.0,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,System D >=50,8,18,1,17,5.555555555555555,1,4,25.0,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,System B >=50,8,20,1,19,5.0,1,4,25.0,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,System D elevated and rising,8,11,2,9,18.181818181818183,3,4,75.0,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,System B elevated and rising,8,15,1,14,6.666666666666667,1,4,25.0,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,Internal repo >=40,8,17,0,17,0.0,0,4,0.0,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,System D and internal repo,8,5,0,5,0.0,0,4,0.0,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,System B and internal repo,8,4,0,4,0.0,0,4,0.0,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,Composite D >=20,8,10,0,10,0.0,0,4,0.0,False,True
+severe_15bp,noncalendar_onsets,Calendar origins,Composite B >=20,8,11,0,11,0.0,0,4,0.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,Baseline,2,212,0,212,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,Funding >=25,2,3,0,3,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,System D >=50,2,45,0,45,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,System B >=50,2,41,0,41,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,System D elevated and rising,2,18,0,18,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,System B elevated and rising,2,34,0,34,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,Internal repo >=40,2,22,0,22,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,System D and internal repo,2,2,0,2,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,System B and internal repo,2,2,0,2,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,Composite D >=20,2,17,0,17,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,Composite B >=20,2,18,0,18,0.0,0,0,,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,Baseline,4,212,3,209,1.4150943396226414,3,3,100.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,Funding >=25,4,3,0,3,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,System D >=50,4,45,1,44,2.2222222222222223,1,3,33.333333333333336,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,System B >=50,4,41,0,41,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,System D elevated and rising,4,18,1,17,5.555555555555555,1,3,33.333333333333336,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,System B elevated and rising,4,34,0,34,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,Internal repo >=40,4,22,0,22,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,System D and internal repo,4,2,0,2,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,System B and internal repo,4,2,0,2,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,Composite D >=20,4,17,0,17,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,Composite B >=20,4,18,0,18,0.0,0,3,0.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,Baseline,8,212,13,199,6.132075471698113,5,5,100.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,Funding >=25,8,3,1,2,33.333333333333336,1,5,20.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,System D >=50,8,45,2,43,4.444444444444445,2,5,40.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,System B >=50,8,41,1,40,2.4390243902439024,1,5,20.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,System D elevated and rising,8,18,2,16,11.11111111111111,1,5,20.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,System B elevated and rising,8,34,0,34,0.0,0,5,0.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,Internal repo >=40,8,22,0,22,0.0,0,5,0.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,System D and internal repo,8,2,0,2,0.0,0,5,0.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,System B and internal repo,8,2,0,2,0.0,0,5,0.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,Composite D >=20,8,17,1,16,5.882352941176471,1,5,20.0,False,True
+severe_15bp,noncalendar_onsets,Noncalendar origins,Composite B >=20,8,18,0,18,0.0,0,5,0.0,False,True
+acute_25bp,all_episodes,All,Baseline,2,297,0,297,0.0,0,0,,False,True
+acute_25bp,all_episodes,All,Funding >=25,2,11,0,11,0.0,0,0,,False,True
+acute_25bp,all_episodes,All,System D >=50,2,63,0,63,0.0,0,0,,False,True
+acute_25bp,all_episodes,All,System B >=50,2,61,0,61,0.0,0,0,,False,True
+acute_25bp,all_episodes,All,System D elevated and rising,2,29,0,29,0.0,0,0,,False,True
+acute_25bp,all_episodes,All,System B elevated and rising,2,49,0,49,0.0,0,0,,False,True
+acute_25bp,all_episodes,All,Internal repo >=40,2,39,0,39,0.0,0,0,,False,True
+acute_25bp,all_episodes,All,System D and internal repo,2,7,0,7,0.0,0,0,,False,True
+acute_25bp,all_episodes,All,System B and internal repo,2,6,0,6,0.0,0,0,,False,True
+acute_25bp,all_episodes,All,Composite D >=20,2,27,0,27,0.0,0,0,,False,True
+acute_25bp,all_episodes,All,Composite B >=20,2,29,0,29,0.0,0,0,,False,True
+acute_25bp,all_episodes,All,Baseline,4,297,4,293,1.3468013468013469,2,2,100.0,False,True
+acute_25bp,all_episodes,All,Funding >=25,4,11,0,11,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,All,System D >=50,4,63,0,63,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,All,System B >=50,4,61,0,61,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,All,System D elevated and rising,4,29,1,28,3.4482758620689653,1,2,50.0,False,True
+acute_25bp,all_episodes,All,System B elevated and rising,4,49,0,49,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,All,Internal repo >=40,4,39,0,39,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,All,System D and internal repo,4,7,0,7,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,All,System B and internal repo,4,6,0,6,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,All,Composite D >=20,4,27,0,27,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,All,Composite B >=20,4,29,0,29,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,All,Baseline,8,297,12,285,4.040404040404041,3,3,100.0,False,True
+acute_25bp,all_episodes,All,Funding >=25,8,11,1,10,9.090909090909092,1,3,33.333333333333336,False,True
+acute_25bp,all_episodes,All,System D >=50,8,63,0,63,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,All,System B >=50,8,61,0,61,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,All,System D elevated and rising,8,29,1,28,3.4482758620689653,1,3,33.333333333333336,False,True
+acute_25bp,all_episodes,All,System B elevated and rising,8,49,0,49,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,All,Internal repo >=40,8,39,1,38,2.5641025641025643,1,3,33.333333333333336,False,True
+acute_25bp,all_episodes,All,System D and internal repo,8,7,0,7,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,All,System B and internal repo,8,6,0,6,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,All,Composite D >=20,8,27,2,25,7.407407407407407,2,3,66.66666666666667,False,True
+acute_25bp,all_episodes,All,Composite B >=20,8,29,1,28,3.4482758620689653,1,3,33.333333333333336,False,True
+acute_25bp,all_episodes,2019-2022,Baseline,2,150,0,150,0.0,0,0,,False,True
+acute_25bp,all_episodes,2019-2022,Funding >=25,2,4,0,4,0.0,0,0,,False,True
+acute_25bp,all_episodes,2019-2022,System D >=50,2,1,0,1,0.0,0,0,,False,True
+acute_25bp,all_episodes,2019-2022,System B >=50,2,9,0,9,0.0,0,0,,False,True
+acute_25bp,all_episodes,2019-2022,System D elevated and rising,2,6,0,6,0.0,0,0,,False,True
+acute_25bp,all_episodes,2019-2022,System B elevated and rising,2,14,0,14,0.0,0,0,,False,True
+acute_25bp,all_episodes,2019-2022,Internal repo >=40,2,15,0,15,0.0,0,0,,False,True
+acute_25bp,all_episodes,2019-2022,System D and internal repo,2,1,0,1,0.0,0,0,,False,True
+acute_25bp,all_episodes,2019-2022,System B and internal repo,2,3,0,3,0.0,0,0,,False,True
+acute_25bp,all_episodes,2019-2022,Composite D >=20,2,14,0,14,0.0,0,0,,False,True
+acute_25bp,all_episodes,2019-2022,Composite B >=20,2,16,0,16,0.0,0,0,,False,True
+acute_25bp,all_episodes,2019-2022,Baseline,4,150,4,146,2.6666666666666665,2,2,100.0,False,True
+acute_25bp,all_episodes,2019-2022,Funding >=25,4,4,0,4,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,2019-2022,System D >=50,4,1,0,1,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,2019-2022,System B >=50,4,9,0,9,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,2019-2022,System D elevated and rising,4,6,1,5,16.666666666666668,1,2,50.0,False,True
+acute_25bp,all_episodes,2019-2022,System B elevated and rising,4,14,0,14,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,2019-2022,Internal repo >=40,4,15,0,15,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,2019-2022,System D and internal repo,4,1,0,1,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,2019-2022,System B and internal repo,4,3,0,3,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,2019-2022,Composite D >=20,4,14,0,14,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,2019-2022,Composite B >=20,4,16,0,16,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,2019-2022,Baseline,8,150,12,138,8.0,3,3,100.0,False,True
+acute_25bp,all_episodes,2019-2022,Funding >=25,8,4,1,3,25.0,1,3,33.333333333333336,False,True
+acute_25bp,all_episodes,2019-2022,System D >=50,8,1,0,1,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,2019-2022,System B >=50,8,9,0,9,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,2019-2022,System D elevated and rising,8,6,1,5,16.666666666666668,1,3,33.333333333333336,False,True
+acute_25bp,all_episodes,2019-2022,System B elevated and rising,8,14,0,14,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,2019-2022,Internal repo >=40,8,15,1,14,6.666666666666667,1,3,33.333333333333336,False,True
+acute_25bp,all_episodes,2019-2022,System D and internal repo,8,1,0,1,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,2019-2022,System B and internal repo,8,3,0,3,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,2019-2022,Composite D >=20,8,14,2,12,14.285714285714286,2,3,66.66666666666667,False,True
+acute_25bp,all_episodes,2019-2022,Composite B >=20,8,16,1,15,6.25,1,3,33.333333333333336,False,True
+acute_25bp,all_episodes,2023-2026,Baseline,2,139,0,139,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,Funding >=25,2,7,0,7,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,System D >=50,2,60,0,60,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,System B >=50,2,52,0,52,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,System D elevated and rising,2,23,0,23,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,System B elevated and rising,2,35,0,35,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,Internal repo >=40,2,19,0,19,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,System D and internal repo,2,6,0,6,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,System B and internal repo,2,3,0,3,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,Composite D >=20,2,13,0,13,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,Composite B >=20,2,13,0,13,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,Baseline,4,139,0,139,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,Funding >=25,4,7,0,7,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,System D >=50,4,60,0,60,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,System B >=50,4,52,0,52,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,System D elevated and rising,4,23,0,23,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,System B elevated and rising,4,35,0,35,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,Internal repo >=40,4,19,0,19,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,System D and internal repo,4,6,0,6,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,System B and internal repo,4,3,0,3,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,Composite D >=20,4,13,0,13,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,Composite B >=20,4,13,0,13,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,Baseline,8,139,0,139,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,Funding >=25,8,7,0,7,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,System D >=50,8,60,0,60,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,System B >=50,8,52,0,52,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,System D elevated and rising,8,23,0,23,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,System B elevated and rising,8,35,0,35,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,Internal repo >=40,8,19,0,19,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,System D and internal repo,8,6,0,6,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,System B and internal repo,8,3,0,3,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,Composite D >=20,8,13,0,13,0.0,0,0,,False,True
+acute_25bp,all_episodes,2023-2026,Composite B >=20,8,13,0,13,0.0,0,0,,False,True
+acute_25bp,all_episodes,Calendar origins,Baseline,2,85,0,85,0.0,0,0,,False,True
+acute_25bp,all_episodes,Calendar origins,Funding >=25,2,8,0,8,0.0,0,0,,False,True
+acute_25bp,all_episodes,Calendar origins,System D >=50,2,18,0,18,0.0,0,0,,False,True
+acute_25bp,all_episodes,Calendar origins,System B >=50,2,20,0,20,0.0,0,0,,False,True
+acute_25bp,all_episodes,Calendar origins,System D elevated and rising,2,11,0,11,0.0,0,0,,False,True
+acute_25bp,all_episodes,Calendar origins,System B elevated and rising,2,15,0,15,0.0,0,0,,False,True
+acute_25bp,all_episodes,Calendar origins,Internal repo >=40,2,17,0,17,0.0,0,0,,False,True
+acute_25bp,all_episodes,Calendar origins,System D and internal repo,2,5,0,5,0.0,0,0,,False,True
+acute_25bp,all_episodes,Calendar origins,System B and internal repo,2,4,0,4,0.0,0,0,,False,True
+acute_25bp,all_episodes,Calendar origins,Composite D >=20,2,10,0,10,0.0,0,0,,False,True
+acute_25bp,all_episodes,Calendar origins,Composite B >=20,2,11,0,11,0.0,0,0,,False,True
+acute_25bp,all_episodes,Calendar origins,Baseline,4,85,2,83,2.3529411764705883,2,2,100.0,False,True
+acute_25bp,all_episodes,Calendar origins,Funding >=25,4,8,0,8,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,Calendar origins,System D >=50,4,18,0,18,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,Calendar origins,System B >=50,4,20,0,20,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,Calendar origins,System D elevated and rising,4,11,1,10,9.090909090909092,1,2,50.0,False,True
+acute_25bp,all_episodes,Calendar origins,System B elevated and rising,4,15,0,15,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,Calendar origins,Internal repo >=40,4,17,0,17,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,Calendar origins,System D and internal repo,4,5,0,5,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,Calendar origins,System B and internal repo,4,4,0,4,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,Calendar origins,Composite D >=20,4,10,0,10,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,Calendar origins,Composite B >=20,4,11,0,11,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,Calendar origins,Baseline,8,85,4,81,4.705882352941177,3,3,100.0,False,True
+acute_25bp,all_episodes,Calendar origins,Funding >=25,8,8,0,8,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,Calendar origins,System D >=50,8,18,0,18,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,Calendar origins,System B >=50,8,20,0,20,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,Calendar origins,System D elevated and rising,8,11,1,10,9.090909090909092,1,3,33.333333333333336,False,True
+acute_25bp,all_episodes,Calendar origins,System B elevated and rising,8,15,0,15,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,Calendar origins,Internal repo >=40,8,17,0,17,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,Calendar origins,System D and internal repo,8,5,0,5,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,Calendar origins,System B and internal repo,8,4,0,4,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,Calendar origins,Composite D >=20,8,10,0,10,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,Calendar origins,Composite B >=20,8,11,0,11,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,Noncalendar origins,Baseline,2,212,0,212,0.0,0,0,,False,True
+acute_25bp,all_episodes,Noncalendar origins,Funding >=25,2,3,0,3,0.0,0,0,,False,True
+acute_25bp,all_episodes,Noncalendar origins,System D >=50,2,45,0,45,0.0,0,0,,False,True
+acute_25bp,all_episodes,Noncalendar origins,System B >=50,2,41,0,41,0.0,0,0,,False,True
+acute_25bp,all_episodes,Noncalendar origins,System D elevated and rising,2,18,0,18,0.0,0,0,,False,True
+acute_25bp,all_episodes,Noncalendar origins,System B elevated and rising,2,34,0,34,0.0,0,0,,False,True
+acute_25bp,all_episodes,Noncalendar origins,Internal repo >=40,2,22,0,22,0.0,0,0,,False,True
+acute_25bp,all_episodes,Noncalendar origins,System D and internal repo,2,2,0,2,0.0,0,0,,False,True
+acute_25bp,all_episodes,Noncalendar origins,System B and internal repo,2,2,0,2,0.0,0,0,,False,True
+acute_25bp,all_episodes,Noncalendar origins,Composite D >=20,2,17,0,17,0.0,0,0,,False,True
+acute_25bp,all_episodes,Noncalendar origins,Composite B >=20,2,18,0,18,0.0,0,0,,False,True
+acute_25bp,all_episodes,Noncalendar origins,Baseline,4,212,2,210,0.9433962264150944,2,2,100.0,False,True
+acute_25bp,all_episodes,Noncalendar origins,Funding >=25,4,3,0,3,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,Noncalendar origins,System D >=50,4,45,0,45,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,Noncalendar origins,System B >=50,4,41,0,41,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,Noncalendar origins,System D elevated and rising,4,18,0,18,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,Noncalendar origins,System B elevated and rising,4,34,0,34,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,Noncalendar origins,Internal repo >=40,4,22,0,22,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,Noncalendar origins,System D and internal repo,4,2,0,2,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,Noncalendar origins,System B and internal repo,4,2,0,2,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,Noncalendar origins,Composite D >=20,4,17,0,17,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,Noncalendar origins,Composite B >=20,4,18,0,18,0.0,0,2,0.0,False,True
+acute_25bp,all_episodes,Noncalendar origins,Baseline,8,212,8,204,3.7735849056603774,3,3,100.0,False,True
+acute_25bp,all_episodes,Noncalendar origins,Funding >=25,8,3,1,2,33.333333333333336,1,3,33.333333333333336,False,True
+acute_25bp,all_episodes,Noncalendar origins,System D >=50,8,45,0,45,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,Noncalendar origins,System B >=50,8,41,0,41,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,Noncalendar origins,System D elevated and rising,8,18,0,18,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,Noncalendar origins,System B elevated and rising,8,34,0,34,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,Noncalendar origins,Internal repo >=40,8,22,1,21,4.545454545454546,1,3,33.333333333333336,False,True
+acute_25bp,all_episodes,Noncalendar origins,System D and internal repo,8,2,0,2,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,Noncalendar origins,System B and internal repo,8,2,0,2,0.0,0,3,0.0,False,True
+acute_25bp,all_episodes,Noncalendar origins,Composite D >=20,8,17,2,15,11.764705882352942,2,3,66.66666666666667,False,True
+acute_25bp,all_episodes,Noncalendar origins,Composite B >=20,8,18,1,17,5.555555555555555,1,3,33.333333333333336,False,True
+acute_25bp,noncalendar_onsets,All,Baseline,2,297,0,297,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,All,Funding >=25,2,11,0,11,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,All,System D >=50,2,63,0,63,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,All,System B >=50,2,61,0,61,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,All,System D elevated and rising,2,29,0,29,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,All,System B elevated and rising,2,49,0,49,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,All,Internal repo >=40,2,39,0,39,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,All,System D and internal repo,2,7,0,7,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,All,System B and internal repo,2,6,0,6,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,All,Composite D >=20,2,27,0,27,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,All,Composite B >=20,2,29,0,29,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,All,Baseline,4,297,4,293,1.3468013468013469,2,2,100.0,False,True
+acute_25bp,noncalendar_onsets,All,Funding >=25,4,11,0,11,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,All,System D >=50,4,63,0,63,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,All,System B >=50,4,61,0,61,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,All,System D elevated and rising,4,29,1,28,3.4482758620689653,1,2,50.0,False,True
+acute_25bp,noncalendar_onsets,All,System B elevated and rising,4,49,0,49,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,All,Internal repo >=40,4,39,0,39,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,All,System D and internal repo,4,7,0,7,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,All,System B and internal repo,4,6,0,6,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,All,Composite D >=20,4,27,0,27,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,All,Composite B >=20,4,29,0,29,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,All,Baseline,8,297,10,287,3.367003367003367,2,2,100.0,False,True
+acute_25bp,noncalendar_onsets,All,Funding >=25,8,11,1,10,9.090909090909092,1,2,50.0,False,True
+acute_25bp,noncalendar_onsets,All,System D >=50,8,63,0,63,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,All,System B >=50,8,61,0,61,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,All,System D elevated and rising,8,29,1,28,3.4482758620689653,1,2,50.0,False,True
+acute_25bp,noncalendar_onsets,All,System B elevated and rising,8,49,0,49,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,All,Internal repo >=40,8,39,0,39,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,All,System D and internal repo,8,7,0,7,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,All,System B and internal repo,8,6,0,6,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,All,Composite D >=20,8,27,1,26,3.7037037037037037,1,2,50.0,False,True
+acute_25bp,noncalendar_onsets,All,Composite B >=20,8,29,0,29,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,Baseline,2,150,0,150,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2019-2022,Funding >=25,2,4,0,4,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2019-2022,System D >=50,2,1,0,1,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2019-2022,System B >=50,2,9,0,9,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2019-2022,System D elevated and rising,2,6,0,6,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2019-2022,System B elevated and rising,2,14,0,14,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2019-2022,Internal repo >=40,2,15,0,15,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2019-2022,System D and internal repo,2,1,0,1,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2019-2022,System B and internal repo,2,3,0,3,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2019-2022,Composite D >=20,2,14,0,14,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2019-2022,Composite B >=20,2,16,0,16,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2019-2022,Baseline,4,150,4,146,2.6666666666666665,2,2,100.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,Funding >=25,4,4,0,4,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,System D >=50,4,1,0,1,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,System B >=50,4,9,0,9,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,System D elevated and rising,4,6,1,5,16.666666666666668,1,2,50.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,System B elevated and rising,4,14,0,14,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,Internal repo >=40,4,15,0,15,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,System D and internal repo,4,1,0,1,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,System B and internal repo,4,3,0,3,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,Composite D >=20,4,14,0,14,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,Composite B >=20,4,16,0,16,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,Baseline,8,150,10,140,6.666666666666667,2,2,100.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,Funding >=25,8,4,1,3,25.0,1,2,50.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,System D >=50,8,1,0,1,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,System B >=50,8,9,0,9,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,System D elevated and rising,8,6,1,5,16.666666666666668,1,2,50.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,System B elevated and rising,8,14,0,14,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,Internal repo >=40,8,15,0,15,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,System D and internal repo,8,1,0,1,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,System B and internal repo,8,3,0,3,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,Composite D >=20,8,14,1,13,7.142857142857143,1,2,50.0,False,True
+acute_25bp,noncalendar_onsets,2019-2022,Composite B >=20,8,16,0,16,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,2023-2026,Baseline,2,139,0,139,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,Funding >=25,2,7,0,7,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,System D >=50,2,60,0,60,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,System B >=50,2,52,0,52,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,System D elevated and rising,2,23,0,23,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,System B elevated and rising,2,35,0,35,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,Internal repo >=40,2,19,0,19,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,System D and internal repo,2,6,0,6,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,System B and internal repo,2,3,0,3,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,Composite D >=20,2,13,0,13,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,Composite B >=20,2,13,0,13,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,Baseline,4,139,0,139,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,Funding >=25,4,7,0,7,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,System D >=50,4,60,0,60,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,System B >=50,4,52,0,52,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,System D elevated and rising,4,23,0,23,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,System B elevated and rising,4,35,0,35,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,Internal repo >=40,4,19,0,19,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,System D and internal repo,4,6,0,6,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,System B and internal repo,4,3,0,3,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,Composite D >=20,4,13,0,13,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,Composite B >=20,4,13,0,13,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,Baseline,8,139,0,139,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,Funding >=25,8,7,0,7,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,System D >=50,8,60,0,60,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,System B >=50,8,52,0,52,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,System D elevated and rising,8,23,0,23,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,System B elevated and rising,8,35,0,35,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,Internal repo >=40,8,19,0,19,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,System D and internal repo,8,6,0,6,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,System B and internal repo,8,3,0,3,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,Composite D >=20,8,13,0,13,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,2023-2026,Composite B >=20,8,13,0,13,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,Baseline,2,85,0,85,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,Funding >=25,2,8,0,8,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,System D >=50,2,18,0,18,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,System B >=50,2,20,0,20,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,System D elevated and rising,2,11,0,11,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,System B elevated and rising,2,15,0,15,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,Internal repo >=40,2,17,0,17,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,System D and internal repo,2,5,0,5,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,System B and internal repo,2,4,0,4,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,Composite D >=20,2,10,0,10,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,Composite B >=20,2,11,0,11,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,Baseline,4,85,2,83,2.3529411764705883,2,2,100.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,Funding >=25,4,8,0,8,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,System D >=50,4,18,0,18,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,System B >=50,4,20,0,20,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,System D elevated and rising,4,11,1,10,9.090909090909092,1,2,50.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,System B elevated and rising,4,15,0,15,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,Internal repo >=40,4,17,0,17,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,System D and internal repo,4,5,0,5,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,System B and internal repo,4,4,0,4,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,Composite D >=20,4,10,0,10,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,Composite B >=20,4,11,0,11,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,Baseline,8,85,3,82,3.5294117647058822,2,2,100.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,Funding >=25,8,8,0,8,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,System D >=50,8,18,0,18,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,System B >=50,8,20,0,20,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,System D elevated and rising,8,11,1,10,9.090909090909092,1,2,50.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,System B elevated and rising,8,15,0,15,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,Internal repo >=40,8,17,0,17,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,System D and internal repo,8,5,0,5,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,System B and internal repo,8,4,0,4,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,Composite D >=20,8,10,0,10,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Calendar origins,Composite B >=20,8,11,0,11,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,Baseline,2,212,0,212,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,Funding >=25,2,3,0,3,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,System D >=50,2,45,0,45,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,System B >=50,2,41,0,41,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,System D elevated and rising,2,18,0,18,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,System B elevated and rising,2,34,0,34,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,Internal repo >=40,2,22,0,22,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,System D and internal repo,2,2,0,2,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,System B and internal repo,2,2,0,2,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,Composite D >=20,2,17,0,17,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,Composite B >=20,2,18,0,18,0.0,0,0,,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,Baseline,4,212,2,210,0.9433962264150944,2,2,100.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,Funding >=25,4,3,0,3,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,System D >=50,4,45,0,45,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,System B >=50,4,41,0,41,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,System D elevated and rising,4,18,0,18,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,System B elevated and rising,4,34,0,34,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,Internal repo >=40,4,22,0,22,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,System D and internal repo,4,2,0,2,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,System B and internal repo,4,2,0,2,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,Composite D >=20,4,17,0,17,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,Composite B >=20,4,18,0,18,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,Baseline,8,212,7,205,3.30188679245283,2,2,100.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,Funding >=25,8,3,1,2,33.333333333333336,1,2,50.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,System D >=50,8,45,0,45,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,System B >=50,8,41,0,41,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,System D elevated and rising,8,18,0,18,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,System B elevated and rising,8,34,0,34,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,Internal repo >=40,8,22,0,22,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,System D and internal repo,8,2,0,2,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,System B and internal repo,8,2,0,2,0.0,0,2,0.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,Composite D >=20,8,17,1,16,5.882352941176471,1,2,50.0,False,True
+acute_25bp,noncalendar_onsets,Noncalendar origins,Composite B >=20,8,18,0,18,0.0,0,2,0.0,False,True

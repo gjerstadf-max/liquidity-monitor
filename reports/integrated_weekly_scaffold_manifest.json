@@ -1,0 +1,62 @@
+{
+  "stage": "integrated_weekly_scaffold",
+  "weekly_assessments": 410,
+  "weights": {
+    "funding_conditions": 0.2,
+    "system_liquidity": 0.15,
+    "repo_market_pressure": 0.15,
+    "treasury_intermediation": 0.15,
+    "treasury_market_activity": 0.1,
+    "commercial_paper": 0.08,
+    "bank_funding": 0.1,
+    "global_dollar_funding": 0.07
+  },
+  "source_quality": {
+    "funding_conditions": "Nominal publication-adjusted daily reconstruction",
+    "repo_market_pressure": "Nominal publication-adjusted daily reconstruction",
+    "bank_funding": "Verified prior-day ALFRED weekly vintages",
+    "global_dollar_funding": "Verified prior-day ALFRED weekly vintages",
+    "treasury_market_activity": "Corrected source, nominal publication timing",
+    "commercial_paper": "Latest official history, nominal publication timing",
+    "system_liquidity": "Pending integration",
+    "treasury_intermediation": "Pending integration"
+  },
+  "source_inventory": {
+    "funding_repo_daily_research.csv": {
+      "rows": 1969,
+      "first": "2019-01-11",
+      "last": "2026-11-13",
+      "sha256": "833a39cb64f2b8fa0fdfcfd0e6a1cb72febba768ea907e925c256df90cca59b4"
+    },
+    "bank_funding_weekly_pit_research.csv": {
+      "rows": 410,
+      "first": "2019-01-11",
+      "last": "2026-11-13",
+      "sha256": "fcd3b220ca2c26f78157d743e7a2b271210febb9f372d9813323bac302d4db61"
+    },
+    "global_dollar_funding_weekly_pit_research.csv": {
+      "rows": 410,
+      "first": "2019-01-11",
+      "last": "2026-11-13",
+      "sha256": "36b11820ee3046e4784335a96a0fd19fef55729a9bd6b0025af28018ce62d3c8"
+    },
+    "treasury_market_activity_daily_research.csv": {
+      "rows": 1969,
+      "first": "2019-01-11",
+      "last": "2026-11-13",
+      "sha256": "bc89bd129e7de88b2b3af5cda14639d6ee74f572d7b464865e4bf14a597a972f"
+    },
+    "commercial_paper_daily_research.csv": {
+      "rows": 1969,
+      "first": "2019-01-11",
+      "last": "2026-11-13",
+      "sha256": "cd276bf3b1263854d4a1316d9a87a9fa88f7e3e9881f76a7b0d005a60a3b9107"
+    }
+  },
+  "complete_eight_factor_assessments": 0,
+  "integrated_composite_calculated": false,
+  "out_of_sample_validated": false,
+  "research_only": true,
+  "production_changed": false,
+  "panel_sha256": "d0e136e8fac6c00b18f5d068d30fd5329a5d6eb7d7812bb573a6b5e49609e8a3"
+}

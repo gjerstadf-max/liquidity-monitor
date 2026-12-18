@@ -1,0 +1,29 @@
+{
+  "stage": "seven_factor_integration",
+  "assessments": 410,
+  "columns": 234,
+  "weights": {
+    "funding_conditions_score": 0.2,
+    "system_liquidity_score": 0.15,
+    "repo_market_pressure_score": 0.15,
+    "treasury_intermediation_score": 0.15,
+    "treasury_market_activity_score": 0.1,
+    "commercial_paper_score": 0.08,
+    "bank_funding_score": 0.1,
+    "global_dollar_funding_score": 0.07
+  },
+  "treasury_intermediation_method": "conservative_publication_scenario",
+  "treasury_intermediation_exact_pit_verified": false,
+  "treasury_intermediation_anchor_changes": 13,
+  "treasury_intermediation_severity_changes": 5,
+  "source_checksums": {
+    "reports/integrated_weekly_scaffold.csv": "d0e136e8fac6c00b18f5d068d30fd5329a5d6eb7d7812bb573a6b5e49609e8a3",
+    "reports/treasury_intermediation_calendar_sensitivity.csv": "7e91b6766d855952ce2b9d46ce99c0b44b951af67f311ea740d1537fa65aeed5",
+    "reports/treasury_intermediation_weekly.csv": "ccce41cc54b797a87beaae2c60ec7dd357da841e31d915a87515c7afb9673986"
+  },
+  "panel_sha256": "44b26b703a6b42e74cfc0fcb708b9d6f1f9b8bac59d26d483ab16dcec73e3f76",
+  "complete_seven_factor_assessments": 409,
+  "integrated_composite_calculated": false,
+  "research_only": true,
+  "production_changed": false
+}

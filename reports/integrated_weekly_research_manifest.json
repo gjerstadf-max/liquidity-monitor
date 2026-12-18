@@ -1,0 +1,30 @@
+{
+  "stage": "integrated_eight_factor_research",
+  "assessments": 410,
+  "complete_assessments": 408,
+  "complete_and_candidate_CP_usable": 390,
+  "weights": {
+    "funding_conditions_score": 0.2,
+    "system_liquidity_score": 0.15,
+    "repo_market_pressure_score": 0.15,
+    "treasury_intermediation_score": 0.15,
+    "treasury_market_activity_score": 0.1,
+    "commercial_paper_score": 0.08,
+    "bank_funding_score": 0.1,
+    "global_dollar_funding_score": 0.07
+  },
+  "system_liquidity_model": "D",
+  "alternative_system_liquidity_model": "B",
+  "treasury_intermediation_method": "conservative_publication_scenario",
+  "missing_scores_imputed": false,
+  "weights_renormalized": false,
+  "full_composite_exact_PIT_verified": false,
+  "out_of_sample_validated": false,
+  "production_changed": false,
+  "research_only": true,
+  "source_checksums": {
+    "reports/integrated_weekly_seven_factors.csv": "44b26b703a6b42e74cfc0fcb708b9d6f1f9b8bac59d26d483ab16dcec73e3f76",
+    "reports/system_liquidity_weekly_pit_research.csv": "36446383da0b63800e25dd766e4356ff9c5b1abe7b872648526a583fa53ee848"
+  },
+  "panel_sha256": "aab03e8063fedc728e0c510a66e3127013205c758a55904ad839784845f131f5"
+}
