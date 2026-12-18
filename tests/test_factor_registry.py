@@ -65,10 +65,16 @@ def test_all_registered_factors_build_assessments():
             == factor.display_name
         )
 
-        assert (
-            assessment.verdict
-            in VALID_VERDICTS
-        )
+        allowed_verdicts = VALID_VERDICTS.copy()
+
+        if factor.key == "treasury_market_activity":
+            allowed_verdicts.add("Unavailable")
+
+        assert assessment.verdict in allowed_verdicts
+
+        if assessment.verdict == "Unavailable":
+            assert assessment.confidence == "Low"
+            assert assessment.summary.strip()
 
         assert (
             assessment.confidence

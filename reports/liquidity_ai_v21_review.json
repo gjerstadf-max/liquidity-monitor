@@ -1,0 +1,3528 @@
+[
+  {
+    "assessment_date": "2020-03-27",
+    "verified_input": {
+      "version": "liquidity-interpreter-v2.1-shadow",
+      "mode": "historical_replay",
+      "assessment_date": "2020-03-27",
+      "evidence": {
+        "factor.funding_conditions": {
+          "score": 0.0,
+          "change_4w": -0.626849,
+          "composite_contribution": 0.0,
+          "economic_measurements": {
+            "funding_anchor": "2020-03-26",
+            "funding_spread_bp": -9.0,
+            "funding_zscore": -1.429743,
+            "funding_status": "available"
+          }
+        },
+        "factor.system_liquidity": {
+          "score": 0.0,
+          "change_4w": 0.0,
+          "composite_contribution": 0.0,
+          "economic_measurements": {
+            "pit_anchor": "2020-03-25",
+            "pit_weeks": 52.0,
+            "source_age_days": 2.0,
+            "D_proxy": 2284.382,
+            "D_percentile": 100.0,
+            "D_change_4w": 655.613,
+            "D_change_13w": 628.032,
+            "B_score": 0.0,
+            "cash_available": true,
+            "cash_cash_flow_flag": false,
+            "cash_joint_4w_billions": 0.0,
+            "cash_joint_13w_billions": 0.0
+          }
+        },
+        "factor.repo_market_pressure": {
+          "score": 9.9,
+          "change_4w": -2.7,
+          "composite_contribution": 1.485,
+          "economic_measurements": {
+            "repo_anchor": "2020-03-26",
+            "repo_funding": 0.0,
+            "repo_segmentation": 0.0,
+            "repo_dispersion": 33.0,
+            "repo_convergence": 0.0,
+            "repo_internal_only": 16.5,
+            "sofr_obfr_bp": -7.0,
+            "sofr_tgcr_bp": 0.0,
+            "sofr_bgcr_bp": 0.0,
+            "sofr_iqr_bp": 1.0,
+            "sofr_upper_tail_bp": 22.0,
+            "repo_status": "available",
+            "repo_error": null
+          }
+        },
+        "factor.treasury_intermediation": {
+          "score": 78.938315,
+          "change_4w": 73.241482,
+          "composite_contribution": 11.840747,
+          "economic_measurements": {
+            "selected_anchor": "2020-03-18",
+            "source_age_days": 9,
+            "nominal_official_score": 78.938315,
+            "delayed_official_score": 78.938315,
+            "weekly_regime": "2015-2021",
+            "weekly_cross_regime_window": false,
+            "weekly_official_balance_score": 66.896504,
+            "weekly_official_load_score": 34.897682,
+            "weekly_official_friction_score": 100.0,
+            "weekly_official_positions_billions": 271.846,
+            "weekly_official_transactions_billions": 770.507,
+            "weekly_official_total_fails_billions": 566.148,
+            "exact_pit_verified": false
+          }
+        },
+        "factor.treasury_market_activity": {
+          "score": 5.841907,
+          "change_4w": -9.991876,
+          "composite_contribution": 0.584191,
+          "economic_measurements": {
+            "C_gross_supply_billions": 740.0,
+            "C_supply_z": 0.778921,
+            "C_absorption_pressure": -0.491995,
+            "C_absorption_z": -2.242695,
+            "C_auctions_used": 17,
+            "auction_vintage_verified": false,
+            "announcement_vintage_verified": false
+          }
+        },
+        "factor.commercial_paper": {
+          "score": 64.25,
+          "change_4w": 60.85,
+          "composite_contribution": 5.14,
+          "economic_measurements": {
+            "B_anchor": "2020-03-25",
+            "B_spread_bp": 157.0,
+            "B_spread_change_5obs_bp": 4.0,
+            "B_spread_change_20obs_bp": 139.0,
+            "B_zscore": 1.960467,
+            "B_additional_lag_business_days": 0,
+            "candidate_freshness_usable": true
+          }
+        },
+        "factor.bank_funding": {
+          "score": 53.459007,
+          "change_4w": 53.4325,
+          "composite_contribution": 5.345901,
+          "economic_measurements": {
+            "primary_date": "2020-03-25",
+            "deposit_date": "2020-03-11",
+            "primary_age_days": 2,
+            "deposit_age_days": 16,
+            "primary_credit_bn": 50.768,
+            "primary_credit_ratio_pct": 0.407712,
+            "small_4w_pct": 1.285382,
+            "large_4w_pct": 1.706389,
+            "relative_4w_pp": -0.421007,
+            "primary_only_score": 52.616993,
+            "deposit_only_score": 0.842014
+          }
+        },
+        "factor.global_dollar_funding": {
+          "score": 77.308925,
+          "change_4w": 77.198925,
+          "composite_contribution": 5.411625,
+          "economic_measurements": {
+            "swap_date": "2020-03-25",
+            "fima_date": null,
+            "swap_age_days": 2,
+            "fima_age_days": null,
+            "fima_applicable": false,
+            "swap_bn": 206.051,
+            "fima_bn": 0.0,
+            "swap_change_4w_bn": 206.007,
+            "fima_change_4w_bn": null
+          }
+        },
+        "aggregate": {
+          "composite": 29.807463,
+          "weights": {
+            "funding_conditions": 0.2,
+            "system_liquidity": 0.15,
+            "repo_market_pressure": 0.15,
+            "treasury_intermediation": 0.15,
+            "treasury_market_activity": 0.1,
+            "commercial_paper": 0.08,
+            "bank_funding": 0.1,
+            "global_dollar_funding": 0.07
+          },
+          "liquidity_buffer_billions": 2284.382
+        },
+        "vulnerability": {
+          "system_liquidity_elevated_and_rising": "absent",
+          "system_liquidity_repo_convergence": "absent",
+          "research_only": true,
+          "validated_warning_rule": false
+        },
+        "quality": {
+          "current_scores_complete": true,
+          "current_CP_usable": true,
+          "trajectory_usable": true,
+          "limitations": {
+            "calibrated_forecast": false,
+            "prospective_validation": false,
+            "acute_prediction_supported": false,
+            "peak_spread_prediction_supported": false,
+            "monetary_policy_regime_compared": false,
+            "full_intraday_PIT_verified": false,
+            "similarity_thresholds_calibrated": false
+          },
+          "evidence_limitations": {
+            "missing_optional_fields": [],
+            "policy_regime_comparison_available": false,
+            "all_factor_vintages_verified": false,
+            "historical_context_is_not_forecast": true
+          }
+        },
+        "historical_context": {
+          "status": "no_acceptable_analogues",
+          "candidate_count": 43,
+          "accepted_analogues": 0,
+          "close_analogues": 0,
+          "summary": null
+        }
+      },
+      "interpretation_constraints": [
+        "Distinguish current stress from vulnerability.",
+        "Historical outcomes are not probabilities.",
+        "Do not infer safety from absent historical events.",
+        "Do not infer stress from unavailable analogues.",
+        "Do not claim unsupported causal relationships.",
+        "Retain material differences between analogues.",
+        "Do not forecast acute spread magnitude.",
+        "Distinguish missing data from normal conditions.",
+        "Interpret only the supplied evidence.",
+        "Do not use knowledge of subsequent events.",
+        "Do not assume that a vulnerability diagnostic is a validated early-warning rule.",
+        "A historical comparison is not a forecast."
+      ],
+      "research_only": true,
+      "production_verdict_authority": false
+    },
+    "verified_output": {
+      "assessment_date": "2020-03-27",
+      "interpreter_version": "liquidity-interpreter-v2.1-shadow",
+      "requested_model": "gpt-5.6-terra",
+      "response_model": "gpt-5.6-terra",
+      "response_id": "resp_0b133d15cecd6a86016b2570b4fa7887d0b741e666d41ff1f7",
+      "input_sha256": "474de87a1e23852c4f3bab9f97e07fe8582f416ef1d84f29f165f0f2bcf6d82c",
+      "instructions_sha256": "d70dee039a94bd54137e3e4946d8aff83b715c65d3e8fde79f755bc5bb4bf2f6",
+      "historical_context_status": "no_acceptable_analogues",
+      "usage": {
+        "input_tokens": 3787,
+        "input_tokens_details": {
+          "cache_write_tokens": 3784,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3784
+          }
+        },
+        "output_tokens": 1511,
+        "output_tokens_details": {
+          "reasoning_tokens": 618
+        },
+        "total_tokens": 5298
+      },
+      "interpretation": {
+        "headline": "Broad funding-market pressure remains evident despite orderly overnight funding indicators.",
+        "overall_comment": [
+          "Current conditions show meaningful stress across Treasury intermediation, commercial paper, bank funding and global dollar funding, rather than a purely isolated repo disruption. The repo-pressure score is low at 9.9 and the funding-conditions score is 0.0, but those overnight indicators do not negate the broader evidence of strain.",
+          "Underlying vulnerability is elevated because several non-overnight channels deteriorated sharply over four weeks. Elevated primary-credit and dollar-swap usage indicate substantial support reliance or funding demand, while the available evidence does not establish that these pressures have either propagated further or been fully absorbed."
+        ],
+        "current_market_functioning": {
+          "comment": "Market functioning is under broad pressure across several funding and intermediation channels. Commercial-paper conditions are stressed, Treasury intermediation is highly impaired on the supplied measure, and bank and global dollar funding scores are elevated. This assessment is tempered by orderly funding-conditions and low repo-pressure scores, including zero reported repo funding and segmentation components.",
+          "evidence_refs": [
+            "factor.funding_conditions",
+            "factor.repo_market_pressure",
+            "factor.treasury_intermediation",
+            "factor.commercial_paper",
+            "factor.bank_funding",
+            "factor.global_dollar_funding"
+          ],
+          "status": "broad_pressure"
+        },
+        "underlying_vulnerability": {
+          "comment": "Underlying vulnerability is elevated rather than merely mixed: Treasury intermediation, commercial paper, bank funding, and global dollar funding all rose materially over four weeks. The system-liquidity score remains 0.0, and the supplied research-only liquidity/repo diagnostic is absent; neither observation offsets the observed pressures in other channels or constitutes a validated all-clear signal.",
+          "evidence_refs": [
+            "factor.system_liquidity",
+            "factor.treasury_intermediation",
+            "factor.commercial_paper",
+            "factor.bank_funding",
+            "factor.global_dollar_funding",
+            "vulnerability"
+          ],
+          "status": "elevated"
+        },
+        "stress_transmission": {
+          "comment": "Stress is observable across Treasury-market intermediation, short-term corporate funding, bank funding, and global dollar funding. The evidence supports a cross-market pattern, but it does not identify a causal transmission sequence among these markets.",
+          "evidence_refs": [
+            "factor.treasury_intermediation",
+            "factor.commercial_paper",
+            "factor.bank_funding",
+            "factor.global_dollar_funding"
+          ],
+          "status": "cross_market"
+        },
+        "resilience_and_recovery": {
+          "comment": "Elevated primary-credit use of $50.768 billion and dollar-swap usage of $206.051 billion point to substantial use of support channels. Low current repo pressure and negative funding spread are constructive for overnight conditions, but the evidence does not demonstrate that broader pressure has been fully absorbed or resolved.",
+          "evidence_refs": [
+            "factor.funding_conditions",
+            "factor.repo_market_pressure",
+            "factor.bank_funding",
+            "factor.global_dollar_funding"
+          ],
+          "status": "elevated_facility_usage"
+        },
+        "historical_interpretation": {
+          "comment": "Historical context is limited: retrieval considered 43 candidates but found no acceptable analogues. This does not imply either safety or escalation, and no historical outcome summary is warranted.",
+          "evidence_refs": [
+            "historical_context"
+          ]
+        },
+        "data_quality_comment": {
+          "comment": "Current factor scores and trajectories are complete and usable. Confidence in fine timing is limited because the Treasury-intermediation observation is nine days old and not exact point-in-time verified; Treasury-market-activity auction and announcement vintages are also unverified. Historical vintage verification is incomplete, and no monetary-policy-regime comparison is available.",
+          "evidence_refs": [
+            "quality",
+            "factor.treasury_intermediation",
+            "factor.treasury_market_activity"
+          ]
+        },
+        "what_to_watch": [
+          {
+            "comment": "Whether commercial-paper spreads, currently 157 basis points with a 139-basis-point increase over 20 observations, remain elevated or widen further alongside bank-funding strain.",
+            "evidence_refs": [
+              "factor.commercial_paper",
+              "factor.bank_funding"
+            ]
+          },
+          {
+            "comment": "Whether updated Treasury-intermediation data confirm sustained high official friction, given the current selected observation is nine days old and reports total fails of $566.148 billion.",
+            "evidence_refs": [
+              "factor.treasury_intermediation",
+              "quality"
+            ]
+          },
+          {
+            "comment": "Whether primary-credit and dollar-swap usage remains elevated or increases, especially if repo dispersion or segmentation also re-emerges.",
+            "evidence_refs": [
+              "factor.bank_funding",
+              "factor.global_dollar_funding",
+              "factor.repo_market_pressure"
+            ]
+          }
+        ]
+      },
+      "research_only": true,
+      "production_changed": false,
+      "fallback_used": false,
+      "status": "success"
+    }
+  },
+  {
+    "assessment_date": "2021-06-11",
+    "verified_input": {
+      "version": "liquidity-interpreter-v2.1-shadow",
+      "mode": "historical_replay",
+      "assessment_date": "2021-06-11",
+      "evidence": {
+        "factor.funding_conditions": {
+          "score": 3.211386,
+          "change_4w": 0.849566,
+          "composite_contribution": 0.642277,
+          "economic_measurements": {
+            "funding_anchor": "2021-06-10",
+            "funding_spread_bp": -5.0,
+            "funding_zscore": 0.802846,
+            "funding_status": "available"
+          }
+        },
+        "factor.system_liquidity": {
+          "score": 0.0,
+          "change_4w": 0.0,
+          "composite_contribution": 0.0,
+          "economic_measurements": {
+            "pit_anchor": "2021-06-09",
+            "pit_weeks": 52.0,
+            "source_age_days": 2.0,
+            "D_proxy": 4377.275,
+            "D_percentile": 100.0,
+            "D_change_4w": 220.453,
+            "D_change_13w": 785.165,
+            "B_score": 0.0,
+            "cash_available": true,
+            "cash_cash_flow_flag": false,
+            "cash_joint_4w_billions": 0.0,
+            "cash_joint_13w_billions": 0.0
+          }
+        },
+        "factor.repo_market_pressure": {
+          "score": 6.3,
+          "change_4w": 0.0,
+          "composite_contribution": 0.945,
+          "economic_measurements": {
+            "repo_anchor": "2021-06-10",
+            "repo_funding": 0.0,
+            "repo_segmentation": 0.0,
+            "repo_dispersion": 21.0,
+            "repo_convergence": 0.0,
+            "repo_internal_only": 10.5,
+            "sofr_obfr_bp": -3.0,
+            "sofr_tgcr_bp": 0.0,
+            "sofr_bgcr_bp": 0.0,
+            "sofr_iqr_bp": 0.0,
+            "sofr_upper_tail_bp": 14.0,
+            "repo_status": "available",
+            "repo_error": null
+          }
+        },
+        "factor.treasury_intermediation": {
+          "score": 32.175165,
+          "change_4w": 22.55129,
+          "composite_contribution": 4.826275,
+          "economic_measurements": {
+            "selected_anchor": "2021-06-02",
+            "source_age_days": 9,
+            "nominal_official_score": 32.175165,
+            "delayed_official_score": 32.175165,
+            "weekly_regime": "2015-2021",
+            "weekly_cross_regime_window": false,
+            "weekly_official_balance_score": 44.583783,
+            "weekly_official_load_score": 22.091192,
+            "weekly_official_friction_score": 26.594603,
+            "weekly_official_positions_billions": 168.643,
+            "weekly_official_transactions_billions": 701.855,
+            "weekly_official_total_fails_billions": 197.352,
+            "exact_pit_verified": false
+          }
+        },
+        "factor.treasury_market_activity": {
+          "score": 3.3732,
+          "change_4w": 3.3732,
+          "composite_contribution": 0.33732,
+          "economic_measurements": {
+            "C_gross_supply_billions": 1098.0,
+            "C_supply_z": -0.562045,
+            "C_absorption_pressure": 0.052052,
+            "C_absorption_z": 0.134928,
+            "C_auctions_used": 17,
+            "auction_vintage_verified": false,
+            "announcement_vintage_verified": false
+          }
+        },
+        "factor.commercial_paper": {
+          "score": 2.4,
+          "change_4w": 0.6,
+          "composite_contribution": 0.192,
+          "economic_measurements": {
+            "B_anchor": "2021-06-09",
+            "B_spread_bp": 12.0,
+            "B_spread_change_5obs_bp": 1.0,
+            "B_spread_change_20obs_bp": 2.0,
+            "B_zscore": 0.058879,
+            "B_additional_lag_business_days": 0,
+            "candidate_freshness_usable": true
+          }
+        },
+        "factor.bank_funding": {
+          "score": 0.791963,
+          "change_4w": -0.864047,
+          "composite_contribution": 0.079196,
+          "economic_measurements": {
+            "primary_date": "2021-06-09",
+            "deposit_date": "2021-05-26",
+            "primary_age_days": 2,
+            "deposit_age_days": 16,
+            "primary_credit_bn": 0.502,
+            "primary_credit_ratio_pct": 0.003168,
+            "small_4w_pct": 0.907062,
+            "large_4w_pct": 0.504818,
+            "relative_4w_pp": 0.402244,
+            "primary_only_score": 0.791963,
+            "deposit_only_score": 0.0
+          }
+        },
+        "factor.global_dollar_funding": {
+          "score": 1.29,
+          "change_4w": -0.1785,
+          "composite_contribution": 0.0903,
+          "economic_measurements": {
+            "swap_date": "2021-06-09",
+            "fima_date": "2021-06-09",
+            "swap_age_days": 2,
+            "fima_age_days": 2.0,
+            "fima_applicable": true,
+            "swap_bn": 0.516,
+            "fima_bn": 0.0,
+            "swap_change_4w_bn": -0.071,
+            "fima_change_4w_bn": -0.001
+          }
+        },
+        "aggregate": {
+          "composite": 7.112368,
+          "weights": {
+            "funding_conditions": 0.2,
+            "system_liquidity": 0.15,
+            "repo_market_pressure": 0.15,
+            "treasury_intermediation": 0.15,
+            "treasury_market_activity": 0.1,
+            "commercial_paper": 0.08,
+            "bank_funding": 0.1,
+            "global_dollar_funding": 0.07
+          },
+          "liquidity_buffer_billions": 4377.275
+        },
+        "vulnerability": {
+          "system_liquidity_elevated_and_rising": "absent",
+          "system_liquidity_repo_convergence": "absent",
+          "research_only": true,
+          "validated_warning_rule": false
+        },
+        "quality": {
+          "current_scores_complete": true,
+          "current_CP_usable": true,
+          "trajectory_usable": true,
+          "limitations": {
+            "calibrated_forecast": false,
+            "prospective_validation": false,
+            "acute_prediction_supported": false,
+            "peak_spread_prediction_supported": false,
+            "monetary_policy_regime_compared": false,
+            "full_intraday_PIT_verified": false,
+            "similarity_thresholds_calibrated": false
+          },
+          "evidence_limitations": {
+            "missing_optional_fields": [],
+            "policy_regime_comparison_available": false,
+            "all_factor_vintages_verified": false,
+            "historical_context_is_not_forecast": true
+          }
+        },
+        "historical_context": {
+          "status": "moderate_historical_context",
+          "candidate_count": 101,
+          "accepted_analogues": 5,
+          "close_analogues": 2,
+          "summary": {
+            "5": {
+              "historical_windows": 5,
+              "persistent_pressure_count": 0,
+              "acute_pressure_count": 0,
+              "minimum_peak_spread_bp": -2.0,
+              "median_peak_spread_bp": 1.0,
+              "maximum_peak_spread_bp": 5.0
+            },
+            "10": {
+              "historical_windows": 5,
+              "persistent_pressure_count": 0,
+              "acute_pressure_count": 0,
+              "minimum_peak_spread_bp": -2.0,
+              "median_peak_spread_bp": 2.0,
+              "maximum_peak_spread_bp": 6.0
+            },
+            "20": {
+              "historical_windows": 5,
+              "persistent_pressure_count": 0,
+              "acute_pressure_count": 0,
+              "minimum_peak_spread_bp": -2.0,
+              "median_peak_spread_bp": 8.0,
+              "maximum_peak_spread_bp": 22.0
+            },
+            "60": {
+              "historical_windows": 5,
+              "persistent_pressure_count": 1,
+              "acute_pressure_count": 3,
+              "minimum_peak_spread_bp": -2.0,
+              "median_peak_spread_bp": 29.0,
+              "maximum_peak_spread_bp": 295.0
+            }
+          }
+        },
+        "analogue.2020-02-14": {
+          "analogue_date": "2020-02-14",
+          "distance": 0.058157,
+          "similarity": "close",
+          "level_distance": 0.059543,
+          "trajectory_distance": 0.054923,
+          "factor_scores": {
+            "funding_conditions": 0.0,
+            "system_liquidity": 0.81207,
+            "repo_market_pressure": 17.1,
+            "treasury_intermediation": 19.854612,
+            "treasury_market_activity": 3.164349,
+            "commercial_paper": 4.0,
+            "bank_funding": 0.257595,
+            "global_dollar_funding": 0.1375
+          },
+          "factor_level_gaps": {
+            "funding_conditions": -3.211386,
+            "system_liquidity": 0.81207,
+            "repo_market_pressure": 10.8,
+            "treasury_intermediation": -12.320552,
+            "treasury_market_activity": -0.20885,
+            "commercial_paper": 1.6,
+            "bank_funding": -0.534368,
+            "global_dollar_funding": -1.1525
+          },
+          "factor_trajectory_gaps": {
+            "funding_conditions": -9.182899,
+            "system_liquidity": 0.81207,
+            "repo_market_pressure": -6.75,
+            "treasury_intermediation": -10.415707,
+            "treasury_market_activity": -0.20885,
+            "commercial_paper": -1.0,
+            "bank_funding": 1.103022,
+            "global_dollar_funding": 0.1685
+          },
+          "largest_level_difference": {
+            "factor": "treasury_intermediation",
+            "absolute_gap": 12.320552
+          },
+          "largest_trajectory_difference": {
+            "factor": "treasury_intermediation",
+            "absolute_gap": 10.415707
+          },
+          "calendar_context": {
+            "query": "other",
+            "analogue": "other"
+          },
+          "liquidity_buffer_billions": 1675.875,
+          "feature_start": "2020-01-17",
+          "outcome_end": "2020-05-12",
+          "subsequent_outcomes": {
+            "5": {
+              "peak_spread_bp": 1.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "10": {
+              "peak_spread_bp": 2.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "20": {
+              "peak_spread_bp": 14.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "60": {
+              "peak_spread_bp": 29.0,
+              "persistent_10bp": false,
+              "acute_25bp": true
+            }
+          }
+        },
+        "analogue.2021-02-12": {
+          "analogue_date": "2021-02-12",
+          "distance": 0.066422,
+          "similarity": "close",
+          "level_distance": 0.082008,
+          "trajectory_distance": 0.030055,
+          "factor_scores": {
+            "funding_conditions": 0.0,
+            "system_liquidity": 0.0,
+            "repo_market_pressure": 14.4,
+            "treasury_intermediation": 27.746249,
+            "treasury_market_activity": 0.0,
+            "commercial_paper": 3.0,
+            "bank_funding": 2.690944,
+            "global_dollar_funding": 21.9575
+          },
+          "factor_level_gaps": {
+            "funding_conditions": -3.211386,
+            "system_liquidity": 0.0,
+            "repo_market_pressure": 8.1,
+            "treasury_intermediation": -4.428916,
+            "treasury_market_activity": -3.3732,
+            "commercial_paper": 0.6,
+            "bank_funding": 1.898982,
+            "global_dollar_funding": 20.6675
+          },
+          "factor_trajectory_gaps": {
+            "funding_conditions": -0.849566,
+            "system_liquidity": 0.0,
+            "repo_market_pressure": -5.85,
+            "treasury_intermediation": 1.92937,
+            "treasury_market_activity": -3.3732,
+            "commercial_paper": 0.4,
+            "bank_funding": 1.028186,
+            "global_dollar_funding": -4.58275
+          },
+          "largest_level_difference": {
+            "factor": "global_dollar_funding",
+            "absolute_gap": 20.6675
+          },
+          "largest_trajectory_difference": {
+            "factor": "repo_market_pressure",
+            "absolute_gap": 5.85
+          },
+          "calendar_context": {
+            "query": "other",
+            "analogue": "other"
+          },
+          "liquidity_buffer_billions": 3258.919,
+          "feature_start": "2021-01-15",
+          "outcome_end": "2021-05-11",
+          "subsequent_outcomes": {
+            "5": {
+              "peak_spread_bp": -2.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "10": {
+              "peak_spread_bp": -2.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "20": {
+              "peak_spread_bp": -2.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "60": {
+              "peak_spread_bp": -2.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            }
+          }
+        },
+        "analogue.2019-08-09": {
+          "analogue_date": "2019-08-09",
+          "distance": 0.103356,
+          "similarity": "moderate",
+          "level_distance": 0.094661,
+          "trajectory_distance": 0.123647,
+          "factor_scores": {
+            "funding_conditions": 0.0,
+            "system_liquidity": 16.5,
+            "repo_market_pressure": 19.8,
+            "treasury_intermediation": 17.36348,
+            "treasury_market_activity": 8.352808,
+            "commercial_paper": 4.8,
+            "bank_funding": 0.006325,
+            "global_dollar_funding": 0.075
+          },
+          "factor_level_gaps": {
+            "funding_conditions": -3.211386,
+            "system_liquidity": 16.5,
+            "repo_market_pressure": 13.5,
+            "treasury_intermediation": -14.811685,
+            "treasury_market_activity": 4.979609,
+            "commercial_paper": 2.4,
+            "bank_funding": -0.785637,
+            "global_dollar_funding": -1.215
+          },
+          "factor_trajectory_gaps": {
+            "funding_conditions": -9.182899,
+            "system_liquidity": -32.100288,
+            "repo_market_pressure": -0.9,
+            "treasury_intermediation": -9.876668,
+            "treasury_market_activity": 3.128534,
+            "commercial_paper": 0.4,
+            "bank_funding": -0.036477,
+            "global_dollar_funding": 0.146
+          },
+          "largest_level_difference": {
+            "factor": "system_liquidity",
+            "absolute_gap": 16.5
+          },
+          "largest_trajectory_difference": {
+            "factor": "system_liquidity",
+            "absolute_gap": 32.100288
+          },
+          "calendar_context": {
+            "query": "other",
+            "analogue": "other"
+          },
+          "liquidity_buffer_billions": 1542.866,
+          "feature_start": "2019-07-12",
+          "outcome_end": "2019-11-05",
+          "subsequent_outcomes": {
+            "5": {
+              "peak_spread_bp": 5.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "10": {
+              "peak_spread_bp": 5.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "20": {
+              "peak_spread_bp": 8.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "60": {
+              "peak_spread_bp": 295.0,
+              "persistent_10bp": true,
+              "acute_25bp": true
+            }
+          }
+        },
+        "analogue.2019-03-08": {
+          "analogue_date": "2019-03-08",
+          "distance": 0.124037,
+          "similarity": "moderate",
+          "level_distance": 0.124668,
+          "trajectory_distance": 0.122565,
+          "factor_scores": {
+            "funding_conditions": 0.0,
+            "system_liquidity": 19.300389,
+            "repo_market_pressure": 16.65,
+            "treasury_intermediation": 48.632918,
+            "treasury_market_activity": 25.0,
+            "commercial_paper": 6.0,
+            "bank_funding": 0.0,
+            "global_dollar_funding": 0.1625
+          },
+          "factor_level_gaps": {
+            "funding_conditions": -3.211386,
+            "system_liquidity": 19.300389,
+            "repo_market_pressure": 10.35,
+            "treasury_intermediation": 16.457753,
+            "treasury_market_activity": 21.6268,
+            "commercial_paper": 3.6,
+            "bank_funding": -0.791963,
+            "global_dollar_funding": -1.1275
+          },
+          "factor_trajectory_gaps": {
+            "funding_conditions": -0.849566,
+            "system_liquidity": -24.806298,
+            "repo_market_pressure": -4.5,
+            "treasury_intermediation": 23.604692,
+            "treasury_market_activity": -2.618497,
+            "commercial_paper": -0.8,
+            "bank_funding": 0.85969,
+            "global_dollar_funding": 0.176
+          },
+          "largest_level_difference": {
+            "factor": "treasury_market_activity",
+            "absolute_gap": 21.6268
+          },
+          "largest_trajectory_difference": {
+            "factor": "system_liquidity",
+            "absolute_gap": 24.806298
+          },
+          "calendar_context": {
+            "query": "other",
+            "analogue": "other"
+          },
+          "liquidity_buffer_billions": 1723.729,
+          "feature_start": "2019-02-08",
+          "outcome_end": "2019-06-04",
+          "subsequent_outcomes": {
+            "5": {
+              "peak_spread_bp": 2.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "10": {
+              "peak_spread_bp": 6.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "20": {
+              "peak_spread_bp": 22.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "60": {
+              "peak_spread_bp": 31.0,
+              "persistent_10bp": false,
+              "acute_25bp": true
+            }
+          }
+        },
+        "analogue.2020-10-16": {
+          "analogue_date": "2020-10-16",
+          "distance": 0.143602,
+          "similarity": "moderate",
+          "level_distance": 0.14737,
+          "trajectory_distance": 0.134809,
+          "factor_scores": {
+            "funding_conditions": 13.235313,
+            "system_liquidity": 1.64766,
+            "repo_market_pressure": 26.1,
+            "treasury_intermediation": 2.494181,
+            "treasury_market_activity": 0.783236,
+            "commercial_paper": 2.2,
+            "bank_funding": 4.760606,
+            "global_dollar_funding": 19.695
+          },
+          "factor_level_gaps": {
+            "funding_conditions": 10.023927,
+            "system_liquidity": 1.64766,
+            "repo_market_pressure": 19.8,
+            "treasury_intermediation": -29.680983,
+            "treasury_market_activity": -2.589964,
+            "commercial_paper": -0.2,
+            "bank_funding": 3.968643,
+            "global_dollar_funding": 18.405
+          },
+          "factor_trajectory_gaps": {
+            "funding_conditions": 3.16844,
+            "system_liquidity": -2.514015,
+            "repo_market_pressure": 0.0,
+            "treasury_intermediation": -22.139132,
+            "treasury_market_activity": -3.931537,
+            "commercial_paper": -0.4,
+            "bank_funding": -0.113053,
+            "global_dollar_funding": -30.52445
+          },
+          "largest_level_difference": {
+            "factor": "treasury_intermediation",
+            "absolute_gap": 29.680983
+          },
+          "largest_trajectory_difference": {
+            "factor": "global_dollar_funding",
+            "absolute_gap": 30.52445
+          },
+          "calendar_context": {
+            "query": "other",
+            "analogue": "other"
+          },
+          "liquidity_buffer_billions": 2861.929,
+          "feature_start": "2020-09-18",
+          "outcome_end": "2021-01-14",
+          "subsequent_outcomes": {
+            "5": {
+              "peak_spread_bp": 0.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "10": {
+              "peak_spread_bp": 0.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "20": {
+              "peak_spread_bp": 2.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "60": {
+              "peak_spread_bp": 2.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            }
+          }
+        }
+      },
+      "interpretation_constraints": [
+        "Distinguish current stress from vulnerability.",
+        "Historical outcomes are not probabilities.",
+        "Do not infer safety from absent historical events.",
+        "Do not infer stress from unavailable analogues.",
+        "Do not claim unsupported causal relationships.",
+        "Retain material differences between analogues.",
+        "Do not forecast acute spread magnitude.",
+        "Distinguish missing data from normal conditions.",
+        "Interpret only the supplied evidence.",
+        "Do not use knowledge of subsequent events.",
+        "Do not assume that a vulnerability diagnostic is a validated early-warning rule.",
+        "A historical comparison is not a forecast."
+      ],
+      "research_only": true,
+      "production_verdict_authority": false
+    },
+    "verified_output": {
+      "assessment_date": "2021-06-11",
+      "interpreter_version": "liquidity-interpreter-v2.1-shadow",
+      "requested_model": "gpt-5.6-terra",
+      "response_model": "gpt-5.6-terra",
+      "response_id": "resp_0cfa43223e00edd2016b2570d315c087d09d114c99345b1458",
+      "input_sha256": "09dd585b45b946fad51f470c58faf6fcbe73f925a716b8b45dc598f2eeb1cbff",
+      "instructions_sha256": "d70dee039a94bd54137e3e4946d8aff83b715c65d3e8fde79f755bc5bb4bf2f6",
+      "historical_context_status": "moderate_historical_context",
+      "usage": {
+        "input_tokens": 7845,
+        "input_tokens_details": {
+          "cache_write_tokens": 7842,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7842
+          }
+        },
+        "output_tokens": 1211,
+        "output_tokens_details": {
+          "reasoning_tokens": 173
+        },
+        "total_tokens": 9056
+      },
+      "interpretation": {
+        "headline": "Orderly dollar funding conditions; rising Treasury intermediation signal warrants routine monitoring, not a broader liquidity warning.",
+        "overall_comment": [
+          "Current functioning appears orderly. Funding spread was -5 bp on June 10, commercial-paper spread was 12 bp with only a 2 bp increase over 20 observations, and bank and global-dollar-funding scores were low and declining over four weeks. Repo pressure was elevated on the supplied score (6.3), but the reported SOFR differentials were not dislocated and there is no cross-market confirmation of current funding stress.",
+          "The principal developing feature is Treasury intermediation: its score rose 22.6 points over four weeks to 32.2, while Treasury market activity rose to 3.4. That warrants monitoring alongside repo conditions, but the evidence does not establish impaired Treasury-market functioning, stress transmission, or a material emerging system-wide dollar-liquidity vulnerability."
+        ],
+        "current_market_functioning": {
+          "comment": "Orderly overall. Negative funding spread, contained commercial-paper movements, low primary-credit usage, and small/declining swap and FIMA balances do not indicate broad dollar-funding dysfunction. The repo-pressure score and Treasury-intermediation score identify areas for surveillance, rather than establishing current market-wide impairment.",
+          "evidence_refs": [
+            "factor.funding_conditions",
+            "factor.repo_market_pressure",
+            "factor.treasury_intermediation",
+            "factor.commercial_paper",
+            "factor.bank_funding",
+            "factor.global_dollar_funding"
+          ],
+          "status": "orderly"
+        },
+        "underlying_vulnerability": {
+          "comment": "Limited evidence of material emerging vulnerability. Treasury intermediation increased sharply over four weeks, and repo dispersion measures contribute to a 6.3 repo-pressure score. However, the supplied system-liquidity vulnerability diagnostics are absent, system liquidity has a zero score, and other major funding channels remain low or are easing. The elevated and rising liquidity buffer should not by itself be read as proof of reserve adequacy.",
+          "evidence_refs": [
+            "factor.treasury_intermediation",
+            "factor.repo_market_pressure",
+            "factor.system_liquidity",
+            "factor.funding_conditions",
+            "factor.bank_funding",
+            "factor.global_dollar_funding",
+            "vulnerability"
+          ],
+          "status": "limited_evidence"
+        },
+        "stress_transmission": {
+          "comment": "Not evident in the supplied evidence. Treasury intermediation and repo indicators are not corroborated by broad funding-spread widening, commercial-paper stress, elevated bank-funding strain, or higher global-dollar-funding facility balances.",
+          "evidence_refs": [
+            "factor.treasury_intermediation",
+            "factor.repo_market_pressure",
+            "factor.funding_conditions",
+            "factor.commercial_paper",
+            "factor.bank_funding",
+            "factor.global_dollar_funding"
+          ],
+          "status": "not_evident"
+        },
+        "resilience_and_recovery": {
+          "comment": "Evidence does not demonstrate market absorption capacity or a recovery from a documented stress episode. Low and declining bank- and global-dollar-funding indicators are constructive, but they are insufficient to establish that the Treasury-intermediation development has been absorbed.",
+          "evidence_refs": [
+            "factor.treasury_intermediation",
+            "factor.bank_funding",
+            "factor.global_dollar_funding"
+          ],
+          "status": "insufficient_evidence"
+        },
+        "historical_interpretation": {
+          "comment": "Five accepted analogues provide moderate context, not a forecast. Across those windows, no persistent pressure occurred through 20 horizons; at 60 horizons, one window had persistent pressure and three had acute pressure. The comparison retains important differences: current Treasury intermediation is above the two close analogues, while current global-dollar-funding conditions are far below the February 2021 close analogue; liquidity-buffer levels also differ. Historical outcomes therefore do not resolve the current interpretation.",
+          "evidence_refs": [
+            "historical_context",
+            "analogue.2020-02-14",
+            "analogue.2021-02-12",
+            "analogue.2019-08-09",
+            "analogue.2019-03-08",
+            "analogue.2020-10-16"
+          ]
+        },
+        "data_quality_comment": {
+          "comment": "Current factor scores, commercial-paper evidence, and trajectories are usable. Confidence in fine point-in-time comparison is limited because all factor vintages are not verified, Treasury intermediation is based on a nine-day-old selected anchor, and auction and announcement vintages are unverified. Historical context is explicitly non-forecasting; policy-regime comparisons and full intraday point-in-time verification are unavailable.",
+          "evidence_refs": [
+            "quality",
+            "factor.treasury_intermediation",
+            "factor.treasury_market_activity",
+            "historical_context"
+          ]
+        },
+        "what_to_watch": [
+          {
+            "comment": "A material reassessment would be warranted if Treasury intermediation deterioration is accompanied by worsening repo funding or segmentation measures and widening funding spreads, rather than remaining an isolated score movement.",
+            "evidence_refs": [
+              "factor.treasury_intermediation",
+              "factor.repo_market_pressure",
+              "factor.funding_conditions"
+            ]
+          },
+          {
+            "comment": "Reassess if commercial-paper, bank-funding, or global-dollar-funding indicators rise concurrently, which would provide evidence of cross-market transmission absent currently.",
+            "evidence_refs": [
+              "factor.commercial_paper",
+              "factor.bank_funding",
+              "factor.global_dollar_funding"
+            ]
+          }
+        ]
+      },
+      "research_only": true,
+      "production_changed": false,
+      "fallback_used": false,
+      "status": "success"
+    }
+  },
+  {
+    "assessment_date": "2023-03-17",
+    "verified_input": {
+      "version": "liquidity-interpreter-v2.1-shadow",
+      "mode": "historical_replay",
+      "assessment_date": "2023-03-17",
+      "evidence": {
+        "factor.funding_conditions": {
+          "score": 12.725963,
+          "change_4w": null,
+          "composite_contribution": 2.545193,
+          "economic_measurements": {
+            "funding_anchor": "2023-03-16",
+            "funding_spread_bp": -1.0,
+            "funding_zscore": 2.545193,
+            "funding_status": "available"
+          }
+        },
+        "factor.system_liquidity": {
+          "score": 4.022322,
+          "change_4w": null,
+          "composite_contribution": 0.603348,
+          "economic_measurements": {
+            "pit_anchor": "2023-03-15",
+            "pit_weeks": 52.0,
+            "source_age_days": 2.0,
+            "D_proxy": 5307.305,
+            "D_percentile": 46.153846,
+            "D_change_4w": 254.269,
+            "D_change_13w": -74.193,
+            "B_score": 0.19464,
+            "cash_available": true,
+            "cash_cash_flow_flag": false,
+            "cash_joint_4w_billions": 0.0,
+            "cash_joint_13w_billions": 0.0
+          }
+        },
+        "factor.repo_market_pressure": {
+          "score": 18.45,
+          "change_4w": null,
+          "composite_contribution": 2.7675,
+          "economic_measurements": {
+            "repo_anchor": "2023-03-16",
+            "repo_funding": 0.0,
+            "repo_segmentation": 30.0,
+            "repo_dispersion": 31.5,
+            "repo_convergence": 0.0,
+            "repo_internal_only": 30.75,
+            "sofr_obfr_bp": 0.0,
+            "sofr_tgcr_bp": 2.0,
+            "sofr_bgcr_bp": 2.0,
+            "sofr_iqr_bp": 7.0,
+            "sofr_upper_tail_bp": 12.0,
+            "repo_status": "available",
+            "repo_error": null
+          }
+        },
+        "factor.treasury_intermediation": {
+          "score": 12.281874,
+          "change_4w": null,
+          "composite_contribution": 1.842281,
+          "economic_measurements": {
+            "selected_anchor": "2023-03-08",
+            "source_age_days": 9,
+            "nominal_official_score": 12.281874,
+            "delayed_official_score": 12.281874,
+            "weekly_regime": "2022-Jun2024",
+            "weekly_cross_regime_window": false,
+            "weekly_official_balance_score": 2.962606,
+            "weekly_official_load_score": 34.764534,
+            "weekly_official_friction_score": 5.107657,
+            "weekly_official_positions_billions": 215.306,
+            "weekly_official_transactions_billions": 600.896,
+            "weekly_official_total_fails_billions": 297.751,
+            "exact_pit_verified": false
+          }
+        },
+        "factor.treasury_market_activity": {
+          "score": 27.823603,
+          "change_4w": null,
+          "composite_contribution": 2.78236,
+          "economic_measurements": {
+            "C_gross_supply_billions": 1144.0,
+            "C_supply_z": 1.404391,
+            "C_absorption_pressure": 0.394431,
+            "C_absorption_z": 0.927453,
+            "C_auctions_used": 17,
+            "auction_vintage_verified": false,
+            "announcement_vintage_verified": false
+          }
+        },
+        "factor.commercial_paper": {
+          "score": 8.0,
+          "change_4w": null,
+          "composite_contribution": 0.64,
+          "economic_measurements": {
+            "B_anchor": "2023-03-15",
+            "B_spread_bp": 40.0,
+            "B_spread_change_5obs_bp": 3.0,
+            "B_spread_change_20obs_bp": 9.0,
+            "B_zscore": 0.054163,
+            "B_additional_lag_business_days": 0,
+            "candidate_freshness_usable": true
+          }
+        },
+        "factor.bank_funding": {
+          "score": 98.42783,
+          "change_4w": null,
+          "composite_contribution": 9.842783,
+          "economic_measurements": {
+            "primary_date": "2023-03-15",
+            "deposit_date": "2023-03-01",
+            "primary_age_days": 2,
+            "deposit_age_days": 16,
+            "primary_credit_bn": 152.853,
+            "primary_credit_ratio_pct": 0.939548,
+            "small_4w_pct": -0.410992,
+            "large_4w_pct": -0.934097,
+            "relative_4w_pp": 0.523106,
+            "primary_only_score": 96.372872,
+            "deposit_only_score": 2.054958
+          }
+        },
+        "factor.global_dollar_funding": {
+          "score": 1.18,
+          "change_4w": null,
+          "composite_contribution": 0.0826,
+          "economic_measurements": {
+            "swap_date": "2023-03-15",
+            "fima_date": "2023-03-15",
+            "swap_age_days": 2,
+            "fima_age_days": 2.0,
+            "fima_applicable": true,
+            "swap_bn": 0.472,
+            "fima_bn": 0.0,
+            "swap_change_4w_bn": 0.081,
+            "fima_change_4w_bn": 0.0
+          }
+        },
+        "aggregate": {
+          "composite": 21.106065,
+          "weights": {
+            "funding_conditions": 0.2,
+            "system_liquidity": 0.15,
+            "repo_market_pressure": 0.15,
+            "treasury_intermediation": 0.15,
+            "treasury_market_activity": 0.1,
+            "commercial_paper": 0.08,
+            "bank_funding": 0.1,
+            "global_dollar_funding": 0.07
+          },
+          "liquidity_buffer_billions": 5307.305
+        },
+        "vulnerability": {
+          "system_liquidity_elevated_and_rising": "not_evaluable",
+          "system_liquidity_repo_convergence": "absent",
+          "research_only": true,
+          "validated_warning_rule": false
+        },
+        "quality": {
+          "current_scores_complete": true,
+          "current_CP_usable": true,
+          "trajectory_usable": false,
+          "limitations": {
+            "calibrated_forecast": false,
+            "prospective_validation": false,
+            "acute_prediction_supported": false,
+            "peak_spread_prediction_supported": false,
+            "monetary_policy_regime_compared": false,
+            "full_intraday_PIT_verified": false,
+            "similarity_thresholds_calibrated": false
+          },
+          "evidence_limitations": {
+            "missing_optional_fields": [],
+            "policy_regime_comparison_available": false,
+            "all_factor_vintages_verified": false,
+            "historical_context_is_not_forecast": true
+          }
+        },
+        "historical_context": {
+          "status": "query_quality_insufficient",
+          "candidate_count": 0,
+          "accepted_analogues": 0,
+          "close_analogues": 0,
+          "summary": null
+        }
+      },
+      "interpretation_constraints": [
+        "Distinguish current stress from vulnerability.",
+        "Historical outcomes are not probabilities.",
+        "Do not infer safety from absent historical events.",
+        "Do not infer stress from unavailable analogues.",
+        "Do not claim unsupported causal relationships.",
+        "Retain material differences between analogues.",
+        "Do not forecast acute spread magnitude.",
+        "Distinguish missing data from normal conditions.",
+        "Interpret only the supplied evidence.",
+        "Do not use knowledge of subsequent events.",
+        "Do not assume that a vulnerability diagnostic is a validated early-warning rule.",
+        "A historical comparison is not a forecast."
+      ],
+      "research_only": true,
+      "production_verdict_authority": false
+    },
+    "verified_output": {
+      "assessment_date": "2023-03-17",
+      "interpreter_version": "liquidity-interpreter-v2.1-shadow",
+      "requested_model": "gpt-5.6-terra",
+      "response_model": "gpt-5.6-terra",
+      "response_id": "resp_0a8248c7338e9576016b2570e9bedc87d08d07d5577e0d351f",
+      "input_sha256": "6da54165e4a8aa28caf6375f165e33717f0433a9860af33ecabda9ff42b0c3b2",
+      "instructions_sha256": "d70dee039a94bd54137e3e4946d8aff83b715c65d3e8fde79f755bc5bb4bf2f6",
+      "historical_context_status": "query_quality_insufficient",
+      "usage": {
+        "input_tokens": 3777,
+        "input_tokens_details": {
+          "cache_write_tokens": 1943,
+          "cached_tokens": 1831,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1943
+          }
+        },
+        "output_tokens": 1043,
+        "output_tokens_details": {
+          "reasoning_tokens": 178
+        },
+        "total_tokens": 4820
+      },
+      "interpretation": {
+        "headline": "Localized bank-funding pressure is evident, without clear evidence of broad U.S. dollar market dysfunction.",
+        "overall_comment": [
+          "Current conditions show a concentrated funding signal: bank-funding score is 98.4, driven predominantly by $152.9 billion of primary credit, while Funding Conditions and Repo Market Pressure are also elevated at 12.7 and 18.5. This warrants close attention, but available evidence does not establish system-wide dysfunction.",
+          "The pressure has not clearly transmitted into commercial paper or global dollar funding: the CP spread is 40 bp with a 3 bp rise over five observations, and swap and FIMA usage remain small. Treasury supply and intermediation readings add monitoring context, but do not alone demonstrate impaired market absorption or broad stress."
+        ],
+        "current_market_functioning": {
+          "comment": "Market functioning appears subject to localized pressure rather than broad disruption. Elevated funding and repo readings coincide with very high primary-credit usage, but overnight repo funding measures show SOFR\u2013OBFR at 0 bp and SOFR\u2013TGCR/BGCR at 2 bp; commercial paper and global dollar-funding evidence does not show a corresponding broad impairment.",
+          "evidence_refs": [
+            "factor.funding_conditions",
+            "factor.repo_market_pressure",
+            "factor.bank_funding",
+            "factor.commercial_paper",
+            "factor.global_dollar_funding"
+          ],
+          "status": "localized_pressure"
+        },
+        "underlying_vulnerability": {
+          "comment": "Underlying vulnerability is elevated principally because the bank-funding signal is acute and concentrated in primary-credit usage. Repo segmentation and dispersion are also elevated. However, trajectory data are unavailable, the system-liquidity research diagnostic is not evaluable, and the liquidity-buffer level alone cannot establish reserve adequacy.",
+          "evidence_refs": [
+            "factor.bank_funding",
+            "factor.repo_market_pressure",
+            "factor.system_liquidity",
+            "vulnerability",
+            "quality"
+          ],
+          "status": "elevated"
+        },
+        "stress_transmission": {
+          "comment": "Transmission is evident within bank funding and associated funding/repo indicators, but cross-market transmission is not established. Commercial-paper changes are modest in the supplied evidence, global dollar-funding facility usage is limited, and the Treasury indicators do not independently demonstrate market dysfunction.",
+          "evidence_refs": [
+            "factor.bank_funding",
+            "factor.funding_conditions",
+            "factor.repo_market_pressure",
+            "factor.commercial_paper",
+            "factor.global_dollar_funding",
+            "factor.treasury_intermediation",
+            "factor.treasury_market_activity"
+          ],
+          "status": "localized"
+        },
+        "resilience_and_recovery": {
+          "comment": "Elevated primary-credit usage indicates reliance on a liquidity backstop, but the evidence does not demonstrate either successful absorption of the pressure or a recovery. Contained CP and global dollar-funding readings are constructive context, not proof that broader resilience has been tested.",
+          "evidence_refs": [
+            "factor.bank_funding",
+            "factor.commercial_paper",
+            "factor.global_dollar_funding"
+          ],
+          "status": "elevated_facility_usage"
+        },
+        "historical_interpretation": {
+          "comment": "Historical interpretation is unavailable: retrieval status is query_quality_insufficient, meaning the full feature window did not meet quality requirements. No analogue-based outcome summary can be drawn from this assessment.",
+          "evidence_refs": [
+            "historical_context",
+            "quality"
+          ]
+        },
+        "data_quality_comment": {
+          "comment": "Current factor scores are complete and current CP evidence is usable, but trajectory analysis is unavailable. Treasury intermediation is nine days old and not exactly point-in-time verified; auction and announcement vintages are also unverified. These limitations constrain persistence and cross-market interpretation, while not negating the current bank-funding signal.",
+          "evidence_refs": [
+            "quality",
+            "factor.treasury_intermediation",
+            "factor.treasury_market_activity",
+            "factor.commercial_paper"
+          ]
+        },
+        "what_to_watch": [
+          {
+            "comment": "Whether elevated primary-credit usage persists or expands, particularly alongside further deterioration in the bank-funding signal rather than a contained facility episode.",
+            "evidence_refs": [
+              "factor.bank_funding"
+            ]
+          },
+          {
+            "comment": "Whether repo segmentation and dispersion broaden into material overnight funding dislocations or are accompanied by widening funding conditions.",
+            "evidence_refs": [
+              "factor.repo_market_pressure",
+              "factor.funding_conditions"
+            ]
+          },
+          {
+            "comment": "Whether pressure spreads into commercial paper or global dollar funding, which would materially strengthen the case for cross-market transmission.",
+            "evidence_refs": [
+              "factor.commercial_paper",
+              "factor.global_dollar_funding"
+            ]
+          }
+        ]
+      },
+      "research_only": true,
+      "production_changed": false,
+      "fallback_used": false,
+      "status": "success"
+    }
+  },
+  {
+    "assessment_date": "2023-07-07",
+    "verified_input": {
+      "version": "liquidity-interpreter-v2.1-shadow",
+      "mode": "historical_replay",
+      "assessment_date": "2023-07-07",
+      "evidence": {
+        "factor.funding_conditions": {
+          "score": 1.39184,
+          "change_4w": 1.39184,
+          "composite_contribution": 0.278368,
+          "economic_measurements": {
+            "funding_anchor": "2023-07-06",
+            "funding_spread_bp": -2.0,
+            "funding_zscore": 0.34796,
+            "funding_status": "available"
+          }
+        },
+        "factor.system_liquidity": {
+          "score": 95.064826,
+          "change_4w": 95.064826,
+          "composite_contribution": 14.259724,
+          "economic_measurements": {
+            "pit_anchor": "2023-07-05",
+            "pit_weeks": 52.0,
+            "source_age_days": 2.0,
+            "D_proxy": 4982.05,
+            "D_percentile": 1.923077,
+            "D_change_4w": -529.257,
+            "D_change_13w": -553.019,
+            "B_score": 92.596154,
+            "cash_available": true,
+            "cash_cash_flow_flag": true,
+            "cash_joint_4w_billions": 234.762,
+            "cash_joint_13w_billions": 177.069
+          }
+        },
+        "factor.repo_market_pressure": {
+          "score": 19.8,
+          "change_4w": 2.7,
+          "composite_contribution": 2.97,
+          "economic_measurements": {
+            "repo_anchor": "2023-07-06",
+            "repo_funding": 0.0,
+            "repo_segmentation": 30.0,
+            "repo_dispersion": 36.0,
+            "repo_convergence": 0.0,
+            "repo_internal_only": 33.0,
+            "sofr_obfr_bp": -1.0,
+            "sofr_tgcr_bp": 2.0,
+            "sofr_bgcr_bp": 2.0,
+            "sofr_iqr_bp": 8.0,
+            "sofr_upper_tail_bp": 12.0,
+            "repo_status": "available",
+            "repo_error": null
+          }
+        },
+        "factor.treasury_intermediation": {
+          "score": 0.627975,
+          "change_4w": -5.654369,
+          "composite_contribution": 0.094196,
+          "economic_measurements": {
+            "selected_anchor": "2023-06-28",
+            "source_age_days": 9,
+            "nominal_official_score": 0.627975,
+            "delayed_official_score": 0.627975,
+            "weekly_regime": "2022-Jun2024",
+            "weekly_cross_regime_window": false,
+            "weekly_official_balance_score": 2.511902,
+            "weekly_official_load_score": 0.0,
+            "weekly_official_friction_score": 0.0,
+            "weekly_official_positions_billions": 258.369,
+            "weekly_official_transactions_billions": 583.772,
+            "weekly_official_total_fails_billions": 291.448,
+            "exact_pit_verified": false
+          }
+        },
+        "factor.treasury_market_activity": {
+          "score": 20.610648,
+          "change_4w": 1.688725,
+          "composite_contribution": 2.061065,
+          "economic_measurements": {
+            "C_gross_supply_billions": 1399.0,
+            "C_supply_z": 2.297704,
+            "C_absorption_pressure": -0.539884,
+            "C_absorption_z": -1.389072,
+            "C_auctions_used": 21,
+            "auction_vintage_verified": false,
+            "announcement_vintage_verified": false
+          }
+        },
+        "factor.commercial_paper": {
+          "score": 6.4,
+          "change_4w": -0.8,
+          "composite_contribution": 0.512,
+          "economic_measurements": {
+            "B_anchor": "2023-07-05",
+            "B_spread_bp": 32.0,
+            "B_spread_change_5obs_bp": 5.0,
+            "B_spread_change_20obs_bp": 6.0,
+            "B_zscore": -0.435554,
+            "B_additional_lag_business_days": 0,
+            "candidate_freshness_usable": true
+          }
+        },
+        "factor.bank_funding": {
+          "score": 5.22214,
+          "change_4w": -0.089596,
+          "composite_contribution": 0.522214,
+          "economic_measurements": {
+            "primary_date": "2023-07-05",
+            "deposit_date": "2023-06-21",
+            "primary_age_days": 2,
+            "deposit_age_days": 16,
+            "primary_credit_bn": 3.356,
+            "primary_credit_ratio_pct": 0.020889,
+            "small_4w_pct": 0.535556,
+            "large_4w_pct": -0.340056,
+            "relative_4w_pp": 0.875612,
+            "primary_only_score": 5.22214,
+            "deposit_only_score": 0.0
+          }
+        },
+        "factor.global_dollar_funding": {
+          "score": 0.5475,
+          "change_4w": -0.31,
+          "composite_contribution": 0.038325,
+          "economic_measurements": {
+            "swap_date": "2023-07-05",
+            "fima_date": "2023-07-05",
+            "swap_age_days": 2,
+            "fima_age_days": 2.0,
+            "fima_applicable": true,
+            "swap_bn": 0.219,
+            "fima_bn": 0.0,
+            "swap_change_4w_bn": -0.124,
+            "fima_change_4w_bn": 0.0
+          }
+        },
+        "aggregate": {
+          "composite": 20.735892,
+          "weights": {
+            "funding_conditions": 0.2,
+            "system_liquidity": 0.15,
+            "repo_market_pressure": 0.15,
+            "treasury_intermediation": 0.15,
+            "treasury_market_activity": 0.1,
+            "commercial_paper": 0.08,
+            "bank_funding": 0.1,
+            "global_dollar_funding": 0.07
+          },
+          "liquidity_buffer_billions": 4982.05
+        },
+        "vulnerability": {
+          "system_liquidity_elevated_and_rising": "present",
+          "system_liquidity_repo_convergence": "absent",
+          "research_only": true,
+          "validated_warning_rule": false
+        },
+        "quality": {
+          "current_scores_complete": true,
+          "current_CP_usable": true,
+          "trajectory_usable": true,
+          "limitations": {
+            "calibrated_forecast": false,
+            "prospective_validation": false,
+            "acute_prediction_supported": false,
+            "peak_spread_prediction_supported": false,
+            "monetary_policy_regime_compared": false,
+            "full_intraday_PIT_verified": false,
+            "similarity_thresholds_calibrated": false
+          },
+          "evidence_limitations": {
+            "missing_optional_fields": [],
+            "policy_regime_comparison_available": false,
+            "all_factor_vintages_verified": false,
+            "historical_context_is_not_forecast": true
+          }
+        },
+        "historical_context": {
+          "status": "limited_historical_context",
+          "candidate_count": 186,
+          "accepted_analogues": 1,
+          "close_analogues": 1,
+          "summary": null
+        },
+        "analogue.2023-01-06": {
+          "analogue_date": "2023-01-06",
+          "distance": 0.095436,
+          "similarity": "close",
+          "level_distance": 0.078198,
+          "trajectory_distance": 0.135656,
+          "factor_scores": {
+            "funding_conditions": 4.288928,
+            "system_liquidity": 74.541587,
+            "repo_market_pressure": 26.85,
+            "treasury_intermediation": 2.14414,
+            "treasury_market_activity": 20.405708,
+            "commercial_paper": 9.0,
+            "bank_funding": 5.974616,
+            "global_dollar_funding": 1.03
+          },
+          "factor_level_gaps": {
+            "funding_conditions": 2.897088,
+            "system_liquidity": -20.523239,
+            "repo_market_pressure": 7.05,
+            "treasury_intermediation": 1.516164,
+            "treasury_market_activity": -0.20494,
+            "commercial_paper": 2.6,
+            "bank_funding": 0.752475,
+            "global_dollar_funding": 0.4825
+          },
+          "factor_trajectory_gaps": {
+            "funding_conditions": 0.178566,
+            "system_liquidity": -34.784076,
+            "repo_market_pressure": 0.0,
+            "treasury_intermediation": 7.186219,
+            "treasury_market_activity": 10.245295,
+            "commercial_paper": 2.6,
+            "bank_funding": -9.907616,
+            "global_dollar_funding": 0.8425
+          },
+          "largest_level_difference": {
+            "factor": "system_liquidity",
+            "absolute_gap": 20.523239
+          },
+          "largest_trajectory_difference": {
+            "factor": "system_liquidity",
+            "absolute_gap": 34.784076
+          },
+          "calendar_context": {
+            "query": "other",
+            "analogue": "other"
+          },
+          "liquidity_buffer_billions": 5059.686,
+          "feature_start": "2022-12-09",
+          "outcome_end": "2023-04-04",
+          "subsequent_outcomes": {
+            "5": {
+              "peak_spread_bp": -2.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "10": {
+              "peak_spread_bp": -2.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "20": {
+              "peak_spread_bp": -2.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "60": {
+              "peak_spread_bp": 4.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            }
+          }
+        }
+      },
+      "interpretation_constraints": [
+        "Distinguish current stress from vulnerability.",
+        "Historical outcomes are not probabilities.",
+        "Do not infer safety from absent historical events.",
+        "Do not infer stress from unavailable analogues.",
+        "Do not claim unsupported causal relationships.",
+        "Retain material differences between analogues.",
+        "Do not forecast acute spread magnitude.",
+        "Distinguish missing data from normal conditions.",
+        "Interpret only the supplied evidence.",
+        "Do not use knowledge of subsequent events.",
+        "Do not assume that a vulnerability diagnostic is a validated early-warning rule.",
+        "A historical comparison is not a forecast."
+      ],
+      "research_only": true,
+      "production_verdict_authority": false
+    },
+    "verified_output": {
+      "assessment_date": "2023-07-07",
+      "interpreter_version": "liquidity-interpreter-v2.1-shadow",
+      "requested_model": "gpt-5.6-terra",
+      "response_model": "gpt-5.6-terra",
+      "response_id": "resp_004d1dd1bb54b829016b2570fdd5ec87d1bcd545b89ec250bd",
+      "input_sha256": "74a1f1ed83d3e9fcecdfb1b856a75277eb2cf80e7231ad4d38c35c6f5da40a5f",
+      "instructions_sha256": "d70dee039a94bd54137e3e4946d8aff83b715c65d3e8fde79f755bc5bb4bf2f6",
+      "historical_context_status": "limited_historical_context",
+      "usage": {
+        "input_tokens": 4553,
+        "input_tokens_details": {
+          "cache_write_tokens": 4550,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4550
+          }
+        },
+        "output_tokens": 1067,
+        "output_tokens_details": {
+          "reasoning_tokens": 157
+        },
+        "total_tokens": 5620
+      },
+      "interpretation": {
+        "headline": "Orderly dollar funding conditions, with a rising system-liquidity vulnerability warranting targeted monitoring rather than a broad stress warning.",
+        "overall_comment": [
+          "Current market functioning appears orderly. Funding spread measures are contained, repo pressure is limited despite some segmentation and dispersion, and commercial-paper, bank-funding, and global-dollar-funding indicators do not show cross-market strain.",
+          "The principal vulnerability is the elevated and rising system-liquidity factor, alongside a lower liquidity-buffer proxy over four and thirteen weeks. This is a research-only diagnostic without repo convergence and has not translated into observable funding-market dysfunction; Treasury supply activity likewise has not been accompanied by evidence of impaired absorption."
+        ],
+        "current_market_functioning": {
+          "comment": "Orderly. The funding spread was -2 bp, SOFR-OBFR was -1 bp, and SOFR-TGCR/BGCR were each 2 bp. Repo segmentation and dispersion are present in the factor construction, but the overall repo-pressure score remains 19.8 and there is no supplied evidence of broader transmission into CP, bank, or offshore dollar funding.",
+          "evidence_refs": [
+            "factor.funding_conditions",
+            "factor.repo_market_pressure",
+            "factor.commercial_paper",
+            "factor.bank_funding",
+            "factor.global_dollar_funding"
+          ],
+          "status": "orderly"
+        },
+        "underlying_vulnerability": {
+          "comment": "Increasing, but concentrated in system liquidity rather than confirmed across funding markets. The system-liquidity score is 95.06, its four-week change is also 95.06, and the liquidity-buffer proxy declined by $529.257 billion over four weeks and $553.019 billion over thirteen weeks. The supplied elevated-and-rising diagnostic is explicitly research-only and is not a validated warning rule; repo convergence is absent.",
+          "evidence_refs": [
+            "factor.system_liquidity",
+            "vulnerability",
+            "factor.repo_market_pressure"
+          ],
+          "status": "increasing"
+        },
+        "stress_transmission": {
+          "comment": "Not evident. Contained overnight funding spreads and low scores in CP, bank funding, and global dollar funding provide no supplied indication that the system-liquidity vulnerability has propagated across key dollar funding channels.",
+          "evidence_refs": [
+            "factor.funding_conditions",
+            "factor.repo_market_pressure",
+            "factor.commercial_paper",
+            "factor.bank_funding",
+            "factor.global_dollar_funding"
+          ],
+          "status": "not_evident"
+        },
+        "resilience_and_recovery": {
+          "comment": "Insufficient evidence to characterize demonstrated absorption capacity or recovery. Treasury-market activity shows gross supply of $1,399 billion across 21 auctions, but the supplied absorption-pressure measure is negative and no market dysfunction is identified. Low facility-related bank and FIMA usage is supportive context, not evidence that a future pressure episode would be absorbed.",
+          "evidence_refs": [
+            "factor.treasury_market_activity",
+            "factor.bank_funding",
+            "factor.global_dollar_funding"
+          ],
+          "status": "insufficient_evidence"
+        },
+        "historical_interpretation": {
+          "comment": "Historical context is limited to one accepted close analogue, so no collective outcome inference is warranted. The 2023-01-06 analogue had no supplied persistent 10 bp or acute 25 bp spread event over its reported horizons, but it differed most materially in system-liquidity level and trajectory; its outcome is contextual rather than predictive.",
+          "evidence_refs": [
+            "historical_context",
+            "analogue.2023-01-06"
+          ]
+        },
+        "data_quality_comment": {
+          "comment": "Current factor scores and trajectories are complete and usable. However, not all factor vintages are verified: Treasury intermediation is based on a nine-day-old selected anchor without exact point-in-time verification, and Treasury auction and announcement vintages are unverified. Historical retrieval also lacks full point-in-time verification and formal policy-regime comparison.",
+          "evidence_refs": [
+            "quality",
+            "factor.treasury_intermediation",
+            "factor.treasury_market_activity",
+            "historical_context"
+          ]
+        },
+        "what_to_watch": [
+          {
+            "comment": "A material reassessment would be warranted if the elevated system-liquidity condition becomes coupled with repo convergence or worsening overnight funding spreads, rather than remaining an isolated liquidity diagnostic.",
+            "evidence_refs": [
+              "factor.system_liquidity",
+              "vulnerability",
+              "factor.repo_market_pressure",
+              "factor.funding_conditions"
+            ]
+          },
+          {
+            "comment": "Monitor for transmission into CP, bank funding, or global dollar-funding indicators; such corroboration would be more consequential than further movement in the system-liquidity score alone.",
+            "evidence_refs": [
+              "factor.commercial_paper",
+              "factor.bank_funding",
+              "factor.global_dollar_funding",
+              "factor.system_liquidity"
+            ]
+          }
+        ]
+      },
+      "research_only": true,
+      "production_changed": false,
+      "fallback_used": false,
+      "status": "success"
+    }
+  },
+  {
+    "assessment_date": "2025-10-31",
+    "verified_input": {
+      "version": "liquidity-interpreter-v2.1-shadow",
+      "mode": "historical_replay",
+      "assessment_date": "2025-10-31",
+      "evidence": {
+        "factor.funding_conditions": {
+          "score": 100.0,
+          "change_4w": 20.0,
+          "composite_contribution": 20.0,
+          "economic_measurements": {
+            "funding_anchor": "2025-10-30",
+            "funding_spread_bp": 17.0,
+            "funding_zscore": 1.924943,
+            "funding_status": "available"
+          }
+        },
+        "factor.system_liquidity": {
+          "score": 73.910437,
+          "change_4w": -5.056328,
+          "composite_contribution": 11.086566,
+          "economic_measurements": {
+            "pit_anchor": "2025-10-29",
+            "pit_weeks": 52.0,
+            "source_age_days": 2.0,
+            "D_proxy": 2867.525,
+            "D_percentile": 1.923077,
+            "D_change_4w": -108.748,
+            "D_change_13w": -635.37,
+            "B_score": 85.424107,
+            "cash_available": true,
+            "cash_cash_flow_flag": true,
+            "cash_joint_4w_billions": 118.073,
+            "cash_joint_13w_billions": 499.393
+          }
+        },
+        "factor.repo_market_pressure": {
+          "score": 69.8,
+          "change_4w": 20.7,
+          "composite_contribution": 10.47,
+          "economic_measurements": {
+            "repo_anchor": "2025-10-30",
+            "repo_funding": 69.5,
+            "repo_segmentation": 80.0,
+            "repo_dispersion": 45.0,
+            "repo_convergence": 4.5,
+            "repo_internal_only": 62.5,
+            "sofr_obfr_bp": 17.0,
+            "sofr_tgcr_bp": 5.0,
+            "sofr_bgcr_bp": 5.0,
+            "sofr_iqr_bp": 10.0,
+            "sofr_upper_tail_bp": 23.0,
+            "repo_status": "available",
+            "repo_error": null
+          }
+        },
+        "factor.treasury_intermediation": {
+          "score": 1.848596,
+          "change_4w": -31.190557,
+          "composite_contribution": 0.277289,
+          "economic_measurements": {
+            "selected_anchor": "2025-10-22",
+            "source_age_days": 9,
+            "nominal_official_score": 1.848596,
+            "delayed_official_score": 1.848596,
+            "weekly_regime": "Jul2024-current",
+            "weekly_cross_regime_window": false,
+            "weekly_official_balance_score": 3.917421,
+            "weekly_official_load_score": 3.476965,
+            "weekly_official_friction_score": 0.0,
+            "weekly_official_positions_billions": 382.11,
+            "weekly_official_transactions_billions": 686.239,
+            "weekly_official_total_fails_billions": 179.303,
+            "exact_pit_verified": false
+          }
+        },
+        "factor.treasury_market_activity": {
+          "score": 17.338545,
+          "change_4w": 3.461961,
+          "composite_contribution": 1.733855,
+          "economic_measurements": {
+            "C_gross_supply_billions": 2157.0,
+            "C_supply_z": 1.878835,
+            "C_absorption_pressure": -0.037248,
+            "C_absorption_z": 0.081204,
+            "C_auctions_used": 25,
+            "auction_vintage_verified": false,
+            "announcement_vintage_verified": false
+          }
+        },
+        "factor.commercial_paper": {
+          "score": 3.8,
+          "change_4w": 0.6,
+          "composite_contribution": 0.304,
+          "economic_measurements": {
+            "B_anchor": "2025-10-28",
+            "B_spread_bp": 19.0,
+            "B_spread_change_5obs_bp": -2.0,
+            "B_spread_change_20obs_bp": -3.0,
+            "B_zscore": -0.50395,
+            "B_additional_lag_business_days": 1,
+            "candidate_freshness_usable": true
+          }
+        },
+        "factor.bank_funding": {
+          "score": 12.272475,
+          "change_4w": 0.83894,
+          "composite_contribution": 1.227248,
+          "economic_measurements": {
+            "primary_date": "2025-10-29",
+            "deposit_date": "2025-10-15",
+            "primary_age_days": 2,
+            "deposit_age_days": 16,
+            "primary_credit_bn": 7.894,
+            "primary_credit_ratio_pct": 0.046095,
+            "small_4w_pct": 0.443382,
+            "large_4w_pct": 0.817745,
+            "relative_4w_pp": -0.374363,
+            "primary_only_score": 11.523749,
+            "deposit_only_score": 0.748727
+          }
+        },
+        "factor.global_dollar_funding": {
+          "score": 0.065,
+          "change_4w": -0.035,
+          "composite_contribution": 0.00455,
+          "economic_measurements": {
+            "swap_date": "2025-10-29",
+            "fima_date": "2025-10-29",
+            "swap_age_days": 2,
+            "fima_age_days": 2.0,
+            "fima_applicable": true,
+            "swap_bn": 0.026,
+            "fima_bn": 0.0,
+            "swap_change_4w_bn": -0.014,
+            "fima_change_4w_bn": 0.0
+          }
+        },
+        "aggregate": {
+          "composite": 45.103507,
+          "weights": {
+            "funding_conditions": 0.2,
+            "system_liquidity": 0.15,
+            "repo_market_pressure": 0.15,
+            "treasury_intermediation": 0.15,
+            "treasury_market_activity": 0.1,
+            "commercial_paper": 0.08,
+            "bank_funding": 0.1,
+            "global_dollar_funding": 0.07
+          },
+          "liquidity_buffer_billions": 2867.525
+        },
+        "vulnerability": {
+          "system_liquidity_elevated_and_rising": "absent",
+          "system_liquidity_repo_convergence": "present",
+          "research_only": true,
+          "validated_warning_rule": false
+        },
+        "quality": {
+          "current_scores_complete": true,
+          "current_CP_usable": true,
+          "trajectory_usable": true,
+          "limitations": {
+            "calibrated_forecast": false,
+            "prospective_validation": false,
+            "acute_prediction_supported": false,
+            "peak_spread_prediction_supported": false,
+            "monetary_policy_regime_compared": false,
+            "full_intraday_PIT_verified": false,
+            "similarity_thresholds_calibrated": false
+          },
+          "evidence_limitations": {
+            "missing_optional_fields": [],
+            "policy_regime_comparison_available": false,
+            "all_factor_vintages_verified": false,
+            "historical_context_is_not_forecast": true
+          }
+        },
+        "historical_context": {
+          "status": "limited_historical_context",
+          "candidate_count": 270,
+          "accepted_analogues": 1,
+          "close_analogues": 0,
+          "summary": null
+        },
+        "analogue.2019-03-01": {
+          "analogue_date": "2019-03-01",
+          "distance": 0.142813,
+          "similarity": "moderate",
+          "level_distance": 0.140522,
+          "trajectory_distance": 0.148157,
+          "factor_scores": {
+            "funding_conditions": 100.0,
+            "system_liquidity": 38.439545,
+            "repo_market_pressure": 58.9,
+            "treasury_intermediation": 4.542114,
+            "treasury_market_activity": 23.852321,
+            "commercial_paper": 5.4,
+            "bank_funding": 0.006561,
+            "global_dollar_funding": 0.22
+          },
+          "factor_level_gaps": {
+            "funding_conditions": 0.0,
+            "system_liquidity": -35.470892,
+            "repo_market_pressure": -10.9,
+            "treasury_intermediation": 2.693518,
+            "treasury_market_activity": 6.513776,
+            "commercial_paper": 1.6,
+            "bank_funding": -12.265914,
+            "global_dollar_funding": 0.155
+          },
+          "factor_trajectory_gaps": {
+            "funding_conditions": -20.0,
+            "system_liquidity": -13.439291,
+            "repo_market_pressure": -22.5,
+            "treasury_intermediation": 22.745899,
+            "treasury_market_activity": 12.278361,
+            "commercial_paper": 0.2,
+            "bank_funding": -1.002378,
+            "global_dollar_funding": 0.0625
+          },
+          "largest_level_difference": {
+            "factor": "system_liquidity",
+            "absolute_gap": 35.470892
+          },
+          "largest_trajectory_difference": {
+            "factor": "treasury_intermediation",
+            "absolute_gap": 22.745899
+          },
+          "calendar_context": {
+            "query": "month_end",
+            "analogue": "month_start"
+          },
+          "liquidity_buffer_billions": 1642.665,
+          "feature_start": "2019-02-01",
+          "outcome_end": "2019-05-28",
+          "subsequent_outcomes": {
+            "5": {
+              "peak_spread_bp": -2.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "10": {
+              "peak_spread_bp": 2.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "20": {
+              "peak_spread_bp": 6.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "60": {
+              "peak_spread_bp": 31.0,
+              "persistent_10bp": false,
+              "acute_25bp": true
+            }
+          }
+        }
+      },
+      "interpretation_constraints": [
+        "Distinguish current stress from vulnerability.",
+        "Historical outcomes are not probabilities.",
+        "Do not infer safety from absent historical events.",
+        "Do not infer stress from unavailable analogues.",
+        "Do not claim unsupported causal relationships.",
+        "Retain material differences between analogues.",
+        "Do not forecast acute spread magnitude.",
+        "Distinguish missing data from normal conditions.",
+        "Interpret only the supplied evidence.",
+        "Do not use knowledge of subsequent events.",
+        "Do not assume that a vulnerability diagnostic is a validated early-warning rule.",
+        "A historical comparison is not a forecast."
+      ],
+      "research_only": true,
+      "production_verdict_authority": false
+    },
+    "verified_output": {
+      "assessment_date": "2025-10-31",
+      "interpreter_version": "liquidity-interpreter-v2.1-shadow",
+      "requested_model": "gpt-5.6-terra",
+      "response_model": "gpt-5.6-terra",
+      "response_id": "resp_0086dd690fef8537016b257110b63487d096a7dc7ea0eff413",
+      "input_sha256": "beff9f0e971a164b0a8817ca64e512c42c9a1f37fb86b2059b100bfbcfc639f3",
+      "instructions_sha256": "d70dee039a94bd54137e3e4946d8aff83b715c65d3e8fde79f755bc5bb4bf2f6",
+      "historical_context_status": "limited_historical_context",
+      "usage": {
+        "input_tokens": 4550,
+        "input_tokens_details": {
+          "cache_write_tokens": 4547,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4547
+          }
+        },
+        "output_tokens": 1276,
+        "output_tokens_details": {
+          "reasoning_tokens": 321
+        },
+        "total_tokens": 5826
+      },
+      "interpretation": {
+        "headline": "Localized overnight funding pressure is elevated, but broad dollar-liquidity dysfunction is not evidenced.",
+        "overall_comment": [
+          "Funding Conditions and Repo Market Pressure have both risen materially over four weeks, with the funding spread at 17 bp and repo segmentation at 80. This supports a localized-pressure reading in overnight funding rather than an inference of system-wide impairment.",
+          "Cross-market corroboration is limited: commercial-paper conditions remain subdued, bank-funding and global-dollar-funding scores are low, and Treasury intermediation is low despite substantial gross Treasury supply. The principal vulnerability is an adverse funding/repo configuration alongside a declining system-liquidity measure, not demonstrated stress transmission."
+        ],
+        "current_market_functioning": {
+          "comment": "Market functioning appears subject to localized overnight funding pressure. Funding Conditions scored 100 and Repo Market Pressure 69.8, both up 20.0 score points or more over four weeks; the supplied funding spread was 17 bp and SOFR\u2013OBFR was 17 bp. Low Treasury intermediation and commercial-paper scores, however, do not support a broad market-dysfunction classification.",
+          "evidence_refs": [
+            "factor.funding_conditions",
+            "factor.repo_market_pressure",
+            "factor.treasury_intermediation",
+            "factor.commercial_paper"
+          ],
+          "status": "localized_pressure"
+        },
+        "underlying_vulnerability": {
+          "comment": "Underlying vulnerability is increasing, but evidence is concentrated in funding and repo measures that should not be treated as fully independent confirmation. System Liquidity remains elevated at 73.9 despite falling 5.1 points over four weeks, while its liquidity proxy declined by $108.748 billion over four weeks and $635.370 billion over 13 weeks. The supplied system-liquidity/repo-convergence diagnostic is present, but it is explicitly research-only and not a validated warning rule.",
+          "evidence_refs": [
+            "factor.system_liquidity",
+            "factor.funding_conditions",
+            "factor.repo_market_pressure",
+            "vulnerability"
+          ],
+          "status": "increasing"
+        },
+        "stress_transmission": {
+          "comment": "Stress transmission beyond overnight funding is not evident in the supplied data. Commercial-paper spreads declined over both the last 5 and 20 observations, bank-funding conditions remain low, and swap and FIMA usage are minimal. These observations limit evidence of cross-market propagation but do not establish that the overnight pressure has been absorbed.",
+          "evidence_refs": [
+            "factor.commercial_paper",
+            "factor.bank_funding",
+            "factor.global_dollar_funding",
+            "factor.repo_market_pressure"
+          ],
+          "status": "not_evident"
+        },
+        "resilience_and_recovery": {
+          "comment": "Evidence is mixed rather than demonstrative of recovery or absorption. Low scores in Treasury intermediation, commercial paper, bank funding, and global dollar funding indicate no supplied sign of broad support dependence, but Funding Conditions and Repo Market Pressure have worsened materially over four weeks.",
+          "evidence_refs": [
+            "factor.funding_conditions",
+            "factor.repo_market_pressure",
+            "factor.treasury_intermediation",
+            "factor.commercial_paper",
+            "factor.bank_funding",
+            "factor.global_dollar_funding"
+          ],
+          "status": "mixed"
+        },
+        "historical_interpretation": {
+          "comment": "Historical context is limited to one moderately similar accepted analogue, so no collective outcome inference is warranted. The analogue differs materially in system-liquidity level and trajectory, Treasury-intermediation trajectory, and calendar setting (query month-end versus analogue month-start); it is contextual only, not a forecast.",
+          "evidence_refs": [
+            "historical_context",
+            "analogue.2019-03-01"
+          ]
+        },
+        "data_quality_comment": {
+          "comment": "Current factor scores are complete and trajectories are usable. Confidence in point-in-time reconstruction is nevertheless constrained because all factor vintages are not verified, Treasury intermediation is based on a nine-day-old selected anchor without exact PIT verification, and Treasury auction and announcement vintages are unverified. Historical retrieval also lacks policy-regime comparison and calibrated similarity thresholds.",
+          "evidence_refs": [
+            "quality",
+            "factor.treasury_intermediation",
+            "factor.treasury_market_activity",
+            "historical_context"
+          ]
+        },
+        "what_to_watch": [
+          {
+            "comment": "A sustained further widening in the supplied funding spread or repo dislocations\u2014especially if accompanied by deterioration in commercial-paper, bank-funding, or global-dollar-funding measures\u2014would shift the assessment from localized pressure toward cross-market stress.",
+            "evidence_refs": [
+              "factor.funding_conditions",
+              "factor.repo_market_pressure",
+              "factor.commercial_paper",
+              "factor.bank_funding",
+              "factor.global_dollar_funding"
+            ]
+          },
+          {
+            "comment": "Further material declines in the system-liquidity proxy alongside continuing elevated funding and repo scores would strengthen the underlying-vulnerability assessment; the current evidence does not by itself establish reserve inadequacy.",
+            "evidence_refs": [
+              "factor.system_liquidity",
+              "factor.funding_conditions",
+              "factor.repo_market_pressure"
+            ]
+          }
+        ]
+      },
+      "research_only": true,
+      "production_changed": false,
+      "fallback_used": false,
+      "status": "success"
+    }
+  },
+  {
+    "assessment_date": "2026-01-02",
+    "verified_input": {
+      "version": "liquidity-interpreter-v2.1-shadow",
+      "mode": "historical_replay",
+      "assessment_date": "2026-01-02",
+      "evidence": {
+        "factor.funding_conditions": {
+          "score": 100.0,
+          "change_4w": 75.0,
+          "composite_contribution": 20.0,
+          "economic_measurements": {
+            "funding_anchor": "2025-12-31",
+            "funding_spread_bp": 23.0,
+            "funding_zscore": 1.892412,
+            "funding_status": "available"
+          }
+        },
+        "factor.system_liquidity": {
+          "score": 27.791915,
+          "change_4w": -32.625414,
+          "composite_contribution": 4.168787,
+          "economic_measurements": {
+            "pit_anchor": "2025-12-24",
+            "pit_weeks": 52.0,
+            "source_age_days": 9.0,
+            "D_proxy": 2960.384,
+            "D_percentile": 17.307692,
+            "D_change_4w": 61.581,
+            "D_change_13w": -71.006,
+            "B_score": 23.727357,
+            "cash_available": true,
+            "cash_cash_flow_flag": false,
+            "cash_joint_4w_billions": 0.0,
+            "cash_joint_13w_billions": 32.264
+          }
+        },
+        "factor.repo_market_pressure": {
+          "score": 81.2,
+          "change_4w": 36.95,
+          "composite_contribution": 12.18,
+          "economic_measurements": {
+            "repo_anchor": "2025-12-31",
+            "repo_funding": 84.0,
+            "repo_segmentation": 80.0,
+            "repo_dispersion": 59.0,
+            "repo_convergence": 5.9,
+            "repo_internal_only": 69.5,
+            "sofr_obfr_bp": 22.0,
+            "sofr_tgcr_bp": 5.0,
+            "sofr_bgcr_bp": 5.0,
+            "sofr_iqr_bp": 14.0,
+            "sofr_upper_tail_bp": 13.0,
+            "repo_status": "available",
+            "repo_error": null
+          }
+        },
+        "factor.treasury_intermediation": {
+          "score": 61.314753,
+          "change_4w": 51.757286,
+          "composite_contribution": 9.197213,
+          "economic_measurements": {
+            "selected_anchor": "2025-12-17",
+            "source_age_days": 16,
+            "nominal_official_score": 1.467609,
+            "delayed_official_score": 61.314753,
+            "weekly_regime": "Jul2024-current",
+            "weekly_cross_regime_window": false,
+            "weekly_official_balance_score": 8.867146,
+            "weekly_official_load_score": 32.845009,
+            "weekly_official_friction_score": 100.0,
+            "weekly_official_positions_billions": 455.392,
+            "weekly_official_transactions_billions": 706.018,
+            "weekly_official_total_fails_billions": 573.746,
+            "exact_pit_verified": false
+          }
+        },
+        "factor.treasury_market_activity": {
+          "score": 11.150323,
+          "change_4w": -2.647936,
+          "composite_contribution": 1.115032,
+          "economic_measurements": {
+            "C_gross_supply_billions": 1933.025,
+            "C_supply_z": 0.042916,
+            "C_absorption_pressure": 0.100675,
+            "C_absorption_z": 0.435713,
+            "C_auctions_used": 25,
+            "auction_vintage_verified": false,
+            "announcement_vintage_verified": false
+          }
+        },
+        "factor.commercial_paper": {
+          "score": 3.4,
+          "change_4w": -1.2,
+          "composite_contribution": 0.272,
+          "economic_measurements": {
+            "B_anchor": "2025-12-30",
+            "B_spread_bp": 17.0,
+            "B_spread_change_5obs_bp": -7.0,
+            "B_spread_change_20obs_bp": -7.0,
+            "B_zscore": -0.846918,
+            "B_additional_lag_business_days": 0,
+            "candidate_freshness_usable": true
+          }
+        },
+        "factor.bank_funding": {
+          "score": 15.655844,
+          "change_4w": 4.161264,
+          "composite_contribution": 1.565584,
+          "economic_measurements": {
+            "primary_date": "2025-12-24",
+            "deposit_date": "2025-12-17",
+            "primary_age_days": 9,
+            "deposit_age_days": 16,
+            "primary_credit_bn": 9.874,
+            "primary_credit_ratio_pct": 0.057559,
+            "small_4w_pct": 0.201415,
+            "large_4w_pct": 0.834469,
+            "relative_4w_pp": -0.633054,
+            "primary_only_score": 14.389735,
+            "deposit_only_score": 1.266108
+          }
+        },
+        "factor.global_dollar_funding": {
+          "score": 1.2025,
+          "change_4w": 1.13,
+          "composite_contribution": 0.084175,
+          "economic_measurements": {
+            "swap_date": "2025-12-24",
+            "fima_date": "2025-12-24",
+            "swap_age_days": 9,
+            "fima_age_days": 9.0,
+            "fima_applicable": true,
+            "swap_bn": 0.481,
+            "fima_bn": 0.0,
+            "swap_change_4w_bn": 0.435,
+            "fima_change_4w_bn": 0.0
+          }
+        },
+        "aggregate": {
+          "composite": 48.582792,
+          "weights": {
+            "funding_conditions": 0.2,
+            "system_liquidity": 0.15,
+            "repo_market_pressure": 0.15,
+            "treasury_intermediation": 0.15,
+            "treasury_market_activity": 0.1,
+            "commercial_paper": 0.08,
+            "bank_funding": 0.1,
+            "global_dollar_funding": 0.07
+          },
+          "liquidity_buffer_billions": 2960.384
+        },
+        "vulnerability": {
+          "system_liquidity_elevated_and_rising": "absent",
+          "system_liquidity_repo_convergence": "absent",
+          "research_only": true,
+          "validated_warning_rule": false
+        },
+        "quality": {
+          "current_scores_complete": true,
+          "current_CP_usable": true,
+          "trajectory_usable": true,
+          "limitations": {
+            "calibrated_forecast": false,
+            "prospective_validation": false,
+            "acute_prediction_supported": false,
+            "peak_spread_prediction_supported": false,
+            "monetary_policy_regime_compared": false,
+            "full_intraday_PIT_verified": false,
+            "similarity_thresholds_calibrated": false
+          },
+          "evidence_limitations": {
+            "missing_optional_fields": [],
+            "policy_regime_comparison_available": false,
+            "all_factor_vintages_verified": false,
+            "historical_context_is_not_forecast": true
+          }
+        },
+        "historical_context": {
+          "status": "no_acceptable_analogues",
+          "candidate_count": 279,
+          "accepted_analogues": 0,
+          "close_analogues": 0,
+          "summary": null
+        }
+      },
+      "interpretation_constraints": [
+        "Distinguish current stress from vulnerability.",
+        "Historical outcomes are not probabilities.",
+        "Do not infer safety from absent historical events.",
+        "Do not infer stress from unavailable analogues.",
+        "Do not claim unsupported causal relationships.",
+        "Retain material differences between analogues.",
+        "Do not forecast acute spread magnitude.",
+        "Distinguish missing data from normal conditions.",
+        "Interpret only the supplied evidence.",
+        "Do not use knowledge of subsequent events.",
+        "Do not assume that a vulnerability diagnostic is a validated early-warning rule.",
+        "A historical comparison is not a forecast."
+      ],
+      "research_only": true,
+      "production_verdict_authority": false
+    },
+    "verified_output": {
+      "assessment_date": "2026-01-02",
+      "interpreter_version": "liquidity-interpreter-v2.1-shadow",
+      "requested_model": "gpt-5.6-terra",
+      "response_model": "gpt-5.6-terra",
+      "response_id": "resp_0b3cb6ed21d2772d016b257128542087d0b26be7c8c0155578",
+      "input_sha256": "43e24bd42eeb633121afc8ce0d6a28101fe1175dc5afddae969b0ac182000e88",
+      "instructions_sha256": "d70dee039a94bd54137e3e4946d8aff83b715c65d3e8fde79f755bc5bb4bf2f6",
+      "historical_context_status": "no_acceptable_analogues",
+      "usage": {
+        "input_tokens": 3802,
+        "input_tokens_details": {
+          "cache_write_tokens": 1968,
+          "cached_tokens": 1831,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1968
+          }
+        },
+        "output_tokens": 1366,
+        "output_tokens_details": {
+          "reasoning_tokens": 461
+        },
+        "total_tokens": 5168
+      },
+      "interpretation": {
+        "headline": "Localized year-end funding and repo pressure is evident, without confirmation of broad dollar-liquidity dysfunction.",
+        "overall_comment": [
+          "Funding Conditions reached 100.0 and Repo Market Pressure 81.2, following four-week increases of 75.0 and 36.95 points, respectively. The supplied measures show a 23 bp funding spread, a 22 bp SOFR\u2013OBFR gap and 14 bp SOFR dispersion, consistent with meaningful localized pressure in overnight funding conditions.",
+          "This has not clearly transmitted to broader private funding or offshore dollar channels: Commercial Paper is low at 3.4, Bank Funding at 15.7, and Global Dollar Funding at 1.2. Treasury intermediation warrants attention, but its 61.3 score relies on data through December 17 and is not exactly point-in-time verified; it should not by itself establish broad market dysfunction."
+        ],
+        "current_market_functioning": {
+          "comment": "Market functioning appears under localized pressure rather than broadly impaired. Elevated Funding Conditions and Repo Market Pressure identify strain in closely related overnight-funding channels, while low commercial-paper, bank-funding and global-dollar-funding scores provide no supplied evidence of broad funding-market disruption.",
+          "evidence_refs": [
+            "factor.funding_conditions",
+            "factor.repo_market_pressure",
+            "factor.commercial_paper",
+            "factor.bank_funding",
+            "factor.global_dollar_funding"
+          ],
+          "status": "localized_pressure"
+        },
+        "underlying_vulnerability": {
+          "comment": "Underlying vulnerability is increasing, driven by sharp four-week score increases in Funding Conditions, Repo Market Pressure and Treasury Intermediation. This is not yet corroborated by the supplied system-liquidity diagnostic: system liquidity is not classified as elevated and rising, and the research-only liquidity/repo convergence diagnostic is absent.",
+          "evidence_refs": [
+            "factor.funding_conditions",
+            "factor.repo_market_pressure",
+            "factor.treasury_intermediation",
+            "factor.system_liquidity",
+            "vulnerability"
+          ],
+          "status": "increasing"
+        },
+        "stress_transmission": {
+          "comment": "Observed pressure is localized to funding/repo conditions. There is no supplied confirmation that it has extended into commercial paper, bank funding, or global dollar-funding channels. Treasury intermediation friction is a relevant potential transmission channel, but the available Treasury evidence is delayed and lacks exact point-in-time verification.",
+          "evidence_refs": [
+            "factor.funding_conditions",
+            "factor.repo_market_pressure",
+            "factor.treasury_intermediation",
+            "factor.commercial_paper",
+            "factor.bank_funding",
+            "factor.global_dollar_funding",
+            "quality"
+          ],
+          "status": "localized"
+        },
+        "resilience_and_recovery": {
+          "comment": "The evidence does not establish either broad market absorption or recovery. Low scores in commercial paper, bank funding and global dollar funding are reassuring on current transmission, but they do not demonstrate that the elevated overnight-funding and repo pressure has been absorbed.",
+          "evidence_refs": [
+            "factor.repo_market_pressure",
+            "factor.funding_conditions",
+            "factor.commercial_paper",
+            "factor.bank_funding",
+            "factor.global_dollar_funding"
+          ],
+          "status": "insufficient_evidence"
+        },
+        "historical_interpretation": {
+          "comment": "Historical context is limited for this assessment: retrieval considered 279 candidates but found no acceptable analogue. This does not itself indicate either safety or stress, and no collective historical outcome summary is available.",
+          "evidence_refs": [
+            "historical_context"
+          ]
+        },
+        "data_quality_comment": {
+          "comment": "Current factor scores are complete and trajectories are usable. However, Treasury intermediation uses a December 17 anchor with a 16-day source age and no exact point-in-time verification; Treasury market activity vintages are also unverified. Historical factor vintages are not fully verified, and the framework does not provide calibrated or prospectively validated forecasting of acute stress.",
+          "evidence_refs": [
+            "quality",
+            "factor.treasury_intermediation",
+            "factor.treasury_market_activity"
+          ]
+        },
+        "what_to_watch": [
+          {
+            "comment": "A material worsening would be indicated if the elevated funding and repo conditions persist or are joined by deterioration in commercial-paper, bank-funding, or global-dollar-funding evidence, converting currently localized pressure into cross-market transmission.",
+            "evidence_refs": [
+              "factor.funding_conditions",
+              "factor.repo_market_pressure",
+              "factor.commercial_paper",
+              "factor.bank_funding",
+              "factor.global_dollar_funding"
+            ]
+          },
+          {
+            "comment": "Updated, point-in-time-verified Treasury intermediation data are important to determine whether the currently elevated and delayed Treasury friction reading is sustained and economically connected to overnight funding pressure.",
+            "evidence_refs": [
+              "factor.treasury_intermediation",
+              "quality"
+            ]
+          }
+        ]
+      },
+      "research_only": true,
+      "production_changed": false,
+      "fallback_used": false,
+      "status": "success"
+    }
+  },
+  {
+    "assessment_date": "2019-08-30",
+    "verified_input": {
+      "version": "liquidity-interpreter-v2.1-shadow",
+      "mode": "historical_replay",
+      "assessment_date": "2019-08-30",
+      "evidence": {
+        "factor.funding_conditions": {
+          "score": 0.0,
+          "change_4w": -41.666667,
+          "composite_contribution": 0.0,
+          "economic_measurements": {
+            "funding_anchor": "2019-08-29",
+            "funding_spread_bp": 0.0,
+            "funding_zscore": -0.527505,
+            "funding_status": "available"
+          }
+        },
+        "factor.system_liquidity": {
+          "score": 43.799198,
+          "change_4w": 24.831249,
+          "composite_contribution": 6.56988,
+          "economic_measurements": {
+            "pit_anchor": "2019-08-28",
+            "pit_weeks": 52.0,
+            "source_age_days": 2.0,
+            "D_proxy": 1502.935,
+            "D_percentile": 7.692308,
+            "D_change_4w": -38.955,
+            "D_change_13w": -44.002,
+            "B_score": 0.87073,
+            "cash_available": true,
+            "cash_cash_flow_flag": false,
+            "cash_joint_4w_billions": 0.0,
+            "cash_joint_13w_billions": 0.0
+          }
+        },
+        "factor.repo_market_pressure": {
+          "score": 19.8,
+          "change_4w": -3.6,
+          "composite_contribution": 2.97,
+          "economic_measurements": {
+            "repo_anchor": "2019-08-29",
+            "repo_funding": 9.0,
+            "repo_segmentation": 15.0,
+            "repo_dispersion": 36.0,
+            "repo_convergence": 0.9,
+            "repo_internal_only": 25.5,
+            "sofr_obfr_bp": 2.0,
+            "sofr_tgcr_bp": 1.0,
+            "sofr_bgcr_bp": 1.0,
+            "sofr_iqr_bp": 8.0,
+            "sofr_upper_tail_bp": 14.0,
+            "repo_status": "available",
+            "repo_error": null
+          }
+        },
+        "factor.treasury_intermediation": {
+          "score": 21.424729,
+          "change_4w": 15.391381,
+          "composite_contribution": 3.213709,
+          "economic_measurements": {
+            "selected_anchor": "2019-08-21",
+            "source_age_days": 9,
+            "nominal_official_score": 21.424729,
+            "delayed_official_score": 21.424729,
+            "weekly_regime": "2015-2021",
+            "weekly_cross_regime_window": false,
+            "weekly_official_balance_score": 24.036434,
+            "weekly_official_load_score": 9.516754,
+            "weekly_official_friction_score": 24.169514,
+            "weekly_official_positions_billions": 224.522,
+            "weekly_official_transactions_billions": 529.31,
+            "weekly_official_total_fails_billions": 241.832,
+            "exact_pit_verified": false
+          }
+        },
+        "factor.treasury_market_activity": {
+          "score": 48.451713,
+          "change_4w": 48.451713,
+          "composite_contribution": 4.845171,
+          "economic_measurements": {
+            "C_gross_supply_billions": 714.0,
+            "C_supply_z": 0.893895,
+            "C_absorption_pressure": 0.517623,
+            "C_absorption_z": 1.361767,
+            "C_auctions_used": 17,
+            "auction_vintage_verified": false,
+            "announcement_vintage_verified": false
+          }
+        },
+        "factor.commercial_paper": {
+          "score": 4.2,
+          "change_4w": -0.2,
+          "composite_contribution": 0.336,
+          "economic_measurements": {
+            "B_anchor": "2019-08-28",
+            "B_spread_bp": 21.0,
+            "B_spread_change_5obs_bp": -1.0,
+            "B_spread_change_20obs_bp": -3.0,
+            "B_zscore": -0.769647,
+            "B_additional_lag_business_days": 0,
+            "candidate_freshness_usable": true
+          }
+        },
+        "factor.bank_funding": {
+          "score": 0.010564,
+          "change_4w": -0.09989,
+          "composite_contribution": 0.001056,
+          "economic_measurements": {
+            "primary_date": "2019-08-28",
+            "deposit_date": "2019-08-14",
+            "primary_age_days": 2,
+            "deposit_age_days": 16,
+            "primary_credit_bn": 0.005,
+            "primary_credit_ratio_pct": 4.2e-05,
+            "small_4w_pct": 0.20525,
+            "large_4w_pct": -0.255101,
+            "relative_4w_pp": 0.46035,
+            "primary_only_score": 0.010564,
+            "deposit_only_score": 0.0
+          }
+        },
+        "factor.global_dollar_funding": {
+          "score": 0.1725,
+          "change_4w": 0.145,
+          "composite_contribution": 0.012075,
+          "economic_measurements": {
+            "swap_date": "2019-08-28",
+            "fima_date": null,
+            "swap_age_days": 2,
+            "fima_age_days": null,
+            "fima_applicable": false,
+            "swap_bn": 0.069,
+            "fima_bn": 0.0,
+            "swap_change_4w_bn": 0.058,
+            "fima_change_4w_bn": null
+          }
+        },
+        "aggregate": {
+          "composite": 17.947892,
+          "weights": {
+            "funding_conditions": 0.2,
+            "system_liquidity": 0.15,
+            "repo_market_pressure": 0.15,
+            "treasury_intermediation": 0.15,
+            "treasury_market_activity": 0.1,
+            "commercial_paper": 0.08,
+            "bank_funding": 0.1,
+            "global_dollar_funding": 0.07
+          },
+          "liquidity_buffer_billions": 1502.935
+        },
+        "vulnerability": {
+          "system_liquidity_elevated_and_rising": "present",
+          "system_liquidity_repo_convergence": "absent",
+          "research_only": true,
+          "validated_warning_rule": false
+        },
+        "quality": {
+          "current_scores_complete": true,
+          "current_CP_usable": true,
+          "trajectory_usable": true,
+          "limitations": {
+            "calibrated_forecast": false,
+            "prospective_validation": false,
+            "acute_prediction_supported": false,
+            "peak_spread_prediction_supported": false,
+            "monetary_policy_regime_compared": false,
+            "full_intraday_PIT_verified": false,
+            "similarity_thresholds_calibrated": false
+          },
+          "evidence_limitations": {
+            "missing_optional_fields": [],
+            "policy_regime_comparison_available": false,
+            "all_factor_vintages_verified": false,
+            "historical_context_is_not_forecast": true
+          }
+        },
+        "historical_context": {
+          "status": "insufficient_history",
+          "candidate_count": 13,
+          "accepted_analogues": 0,
+          "close_analogues": 0,
+          "summary": null
+        }
+      },
+      "interpretation_constraints": [
+        "Distinguish current stress from vulnerability.",
+        "Historical outcomes are not probabilities.",
+        "Do not infer safety from absent historical events.",
+        "Do not infer stress from unavailable analogues.",
+        "Do not claim unsupported causal relationships.",
+        "Retain material differences between analogues.",
+        "Do not forecast acute spread magnitude.",
+        "Distinguish missing data from normal conditions.",
+        "Interpret only the supplied evidence.",
+        "Do not use knowledge of subsequent events.",
+        "Do not assume that a vulnerability diagnostic is a validated early-warning rule.",
+        "A historical comparison is not a forecast."
+      ],
+      "research_only": true,
+      "production_verdict_authority": false
+    },
+    "verified_output": {
+      "assessment_date": "2019-08-30",
+      "interpreter_version": "liquidity-interpreter-v2.1-shadow",
+      "requested_model": "gpt-5.6-terra",
+      "response_model": "gpt-5.6-terra",
+      "response_id": "resp_07341989daace8ca016b257141c38087d0b4b88d298a93c2a6",
+      "input_sha256": "4e2fb01ede9197160671c0252fb854589f643c0a60f37482876d5d353ee00be6",
+      "instructions_sha256": "d70dee039a94bd54137e3e4946d8aff83b715c65d3e8fde79f755bc5bb4bf2f6",
+      "historical_context_status": "insufficient_history",
+      "usage": {
+        "input_tokens": 3789,
+        "input_tokens_details": {
+          "cache_write_tokens": 1955,
+          "cached_tokens": 1831,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1955
+          }
+        },
+        "output_tokens": 1322,
+        "output_tokens_details": {
+          "reasoning_tokens": 435
+        },
+        "total_tokens": 5111
+      },
+      "interpretation": {
+        "headline": "Orderly dollar funding conditions, with a contained but rising system-liquidity vulnerability to monitor.",
+        "overall_comment": [
+          "Current market functioning appears orderly. Funding Conditions scored 0.0, Commercial Paper 4.2, Bank Funding 0.01, and Global Dollar Funding 0.17; repo pressure was moderate rather than broadly disruptive at 19.8. The 17.95 composite therefore does not, on the supplied evidence, indicate current cross-market funding stress.",
+          "The main developing concern is system liquidity: its score rose 24.8 points over four weeks to 43.8 while the supplied D proxy declined by $39.0 billion over four weeks and $44.0 billion over 13 weeks. That signal is not yet corroborated by repo convergence, bank funding, commercial paper, or global-dollar-funding strain, and the supplied vulnerability diagnostic is explicitly research-only rather than a validated warning rule."
+        ],
+        "current_market_functioning": {
+          "comment": "Orderly conditions are supported by low funding, commercial-paper, bank-funding, and global-dollar-funding factor scores. Repo dispersion is present, but the Repo Market Pressure score declined 3.6 points over four weeks to 19.8 and the supplied repo-convergence diagnostic is absent; this does not establish broad funding dysfunction.",
+          "evidence_refs": [
+            "factor.funding_conditions",
+            "factor.repo_market_pressure",
+            "factor.commercial_paper",
+            "factor.bank_funding",
+            "factor.global_dollar_funding",
+            "aggregate",
+            "vulnerability"
+          ],
+          "status": "orderly"
+        },
+        "underlying_vulnerability": {
+          "comment": "Underlying vulnerability is increasing, but remains concentrated in system liquidity rather than confirmed across funding markets. The System Liquidity score increased to 43.8, alongside declines in the D proxy; the low supplied D percentile is contextual information and does not by itself establish reserve inadequacy. Treasury Market Activity was also elevated at 48.5, but the evidence does not show impaired Treasury absorption.",
+          "evidence_refs": [
+            "factor.system_liquidity",
+            "factor.treasury_market_activity",
+            "vulnerability"
+          ],
+          "status": "increasing"
+        },
+        "stress_transmission": {
+          "comment": "Stress transmission is not evident. The system-liquidity deterioration has not been accompanied by elevated funding-conditions, commercial-paper, bank-funding, or global-dollar-funding scores, and the supplied repo-convergence signal is absent.",
+          "evidence_refs": [
+            "factor.system_liquidity",
+            "factor.funding_conditions",
+            "factor.repo_market_pressure",
+            "factor.commercial_paper",
+            "factor.bank_funding",
+            "factor.global_dollar_funding",
+            "vulnerability"
+          ],
+          "status": "not_evident"
+        },
+        "resilience_and_recovery": {
+          "comment": "There is insufficient evidence to judge demonstrated absorption capacity or recovery. Low current funding-market scores are consistent with orderly conditions, but no supplied evidence directly demonstrates how markets would absorb a further liquidity contraction.",
+          "evidence_refs": [
+            "factor.funding_conditions",
+            "factor.system_liquidity",
+            "factor.repo_market_pressure",
+            "aggregate"
+          ],
+          "status": "insufficient_evidence"
+        },
+        "historical_interpretation": {
+          "comment": "Historical context is limited: retrieval status is insufficient_history, with 13 candidates but no accepted analogues. This prevents a collective historical-outcome interpretation and is not evidence either for or against current stress.",
+          "evidence_refs": [
+            "historical_context",
+            "quality"
+          ]
+        },
+        "data_quality_comment": {
+          "comment": "Current factor scores are complete and trajectories are usable. Confidence in point-in-time detail is nevertheless constrained because not all factor vintages are verified, Treasury intermediation uses a nine-day-old selected anchor without exact PIT verification, and Treasury auction and announcement vintages are unverified. Historical context is not a calibrated forecast.",
+          "evidence_refs": [
+            "quality",
+            "factor.treasury_intermediation",
+            "factor.treasury_market_activity",
+            "historical_context"
+          ]
+        },
+        "what_to_watch": [
+          {
+            "comment": "A further material deterioration in the system-liquidity signal accompanied by renewed repo pressure or the emergence of repo convergence would materially strengthen the vulnerability assessment.",
+            "evidence_refs": [
+              "factor.system_liquidity",
+              "factor.repo_market_pressure",
+              "vulnerability"
+            ]
+          },
+          {
+            "comment": "A concurrent rise in funding-conditions, commercial-paper, bank-funding, or global-dollar-funding stress would indicate that the currently contained liquidity signal is transmitting more broadly.",
+            "evidence_refs": [
+              "factor.funding_conditions",
+              "factor.commercial_paper",
+              "factor.bank_funding",
+              "factor.global_dollar_funding"
+            ]
+          }
+        ]
+      },
+      "research_only": true,
+      "production_changed": false,
+      "fallback_used": false,
+      "status": "success"
+    }
+  },
+  {
+    "assessment_date": "2026-11-13",
+    "verified_input": {
+      "version": "liquidity-interpreter-v2.1-shadow",
+      "mode": "historical_replay",
+      "assessment_date": "2026-11-13",
+      "evidence": {
+        "factor.funding_conditions": {
+          "score": 16.666667,
+          "change_4w": 8.333333,
+          "composite_contribution": 3.333333,
+          "economic_measurements": {
+            "funding_anchor": "2026-11-12",
+            "funding_spread_bp": 2.0,
+            "funding_zscore": 0.197894,
+            "funding_status": "available"
+          }
+        },
+        "factor.system_liquidity": {
+          "score": 9.387943,
+          "change_4w": 6.977323,
+          "composite_contribution": 1.408191,
+          "economic_measurements": {
+            "pit_anchor": "2026-11-11",
+            "pit_weeks": 52.0,
+            "source_age_days": 2.0,
+            "D_proxy": 2960.755,
+            "D_percentile": 42.307692,
+            "D_change_4w": -61.586,
+            "D_change_13w": 15.971,
+            "B_score": 13.768175,
+            "cash_available": true,
+            "cash_cash_flow_flag": false,
+            "cash_joint_4w_billions": 30.997,
+            "cash_joint_13w_billions": 0.0
+          }
+        },
+        "factor.repo_market_pressure": {
+          "score": 28.8,
+          "change_4w": 8.1,
+          "composite_contribution": 4.32,
+          "economic_measurements": {
+            "repo_anchor": "2026-11-12",
+            "repo_funding": 9.0,
+            "repo_segmentation": 45.0,
+            "repo_dispersion": 36.0,
+            "repo_convergence": 0.9,
+            "repo_internal_only": 40.5,
+            "sofr_obfr_bp": 2.0,
+            "sofr_tgcr_bp": 3.0,
+            "sofr_bgcr_bp": 3.0,
+            "sofr_iqr_bp": 8.0,
+            "sofr_upper_tail_bp": 8.0,
+            "repo_status": "available",
+            "repo_error": null
+          }
+        },
+        "factor.treasury_intermediation": {
+          "score": 3.475782,
+          "change_4w": -1.651264,
+          "composite_contribution": 0.521367,
+          "economic_measurements": {
+            "selected_anchor": "2026-11-04",
+            "source_age_days": 9,
+            "nominal_official_score": 3.475782,
+            "delayed_official_score": 3.475782,
+            "weekly_regime": "Jul2024-current",
+            "weekly_cross_regime_window": false,
+            "weekly_official_balance_score": 6.104189,
+            "weekly_official_load_score": 7.798941,
+            "weekly_official_friction_score": 0.0,
+            "weekly_official_positions_billions": 467.271,
+            "weekly_official_transactions_billions": 1041.844,
+            "weekly_official_total_fails_billions": 192.122,
+            "exact_pit_verified": false
+          }
+        },
+        "factor.treasury_market_activity": {
+          "score": 22.183281,
+          "change_4w": -27.643399,
+          "composite_contribution": 2.218328,
+          "economic_measurements": {
+            "C_gross_supply_billions": 2357.0,
+            "C_supply_z": 2.216017,
+            "C_absorption_pressure": 0.111876,
+            "C_absorption_z": 0.416635,
+            "C_auctions_used": 25,
+            "auction_vintage_verified": false,
+            "announcement_vintage_verified": false
+          }
+        },
+        "factor.commercial_paper": {
+          "score": 3.2,
+          "change_4w": -1.0,
+          "composite_contribution": 0.256,
+          "economic_measurements": {
+            "B_anchor": "2026-11-10",
+            "B_spread_bp": 16.0,
+            "B_spread_change_5obs_bp": -2.0,
+            "B_spread_change_20obs_bp": -4.0,
+            "B_zscore": -1.419469,
+            "B_additional_lag_business_days": 0,
+            "candidate_freshness_usable": true
+          }
+        },
+        "factor.bank_funding": {
+          "score": 13.013954,
+          "change_4w": -3.189576,
+          "composite_contribution": 1.301395,
+          "economic_measurements": {
+            "primary_date": "2026-11-11",
+            "deposit_date": "2026-10-28",
+            "primary_age_days": 2,
+            "deposit_age_days": 16,
+            "primary_credit_bn": 9.268,
+            "primary_credit_ratio_pct": 0.050945,
+            "small_4w_pct": 0.472636,
+            "large_4w_pct": 0.611549,
+            "relative_4w_pp": -0.138913,
+            "primary_only_score": 12.736129,
+            "deposit_only_score": 0.277825
+          }
+        },
+        "factor.global_dollar_funding": {
+          "score": 0.4275,
+          "change_4w": -0.085,
+          "composite_contribution": 0.029925,
+          "economic_measurements": {
+            "swap_date": "2026-11-11",
+            "fima_date": "2026-11-11",
+            "swap_age_days": 2,
+            "fima_age_days": 2.0,
+            "fima_applicable": true,
+            "swap_bn": 0.171,
+            "fima_bn": 0.0,
+            "swap_change_4w_bn": -0.034,
+            "fima_change_4w_bn": 0.0
+          }
+        },
+        "aggregate": {
+          "composite": 13.388541,
+          "weights": {
+            "funding_conditions": 0.2,
+            "system_liquidity": 0.15,
+            "repo_market_pressure": 0.15,
+            "treasury_intermediation": 0.15,
+            "treasury_market_activity": 0.1,
+            "commercial_paper": 0.08,
+            "bank_funding": 0.1,
+            "global_dollar_funding": 0.07
+          },
+          "liquidity_buffer_billions": 2960.755
+        },
+        "vulnerability": {
+          "system_liquidity_elevated_and_rising": "absent",
+          "system_liquidity_repo_convergence": "absent",
+          "research_only": true,
+          "validated_warning_rule": false
+        },
+        "quality": {
+          "current_scores_complete": true,
+          "current_CP_usable": true,
+          "trajectory_usable": true,
+          "limitations": {
+            "calibrated_forecast": false,
+            "prospective_validation": false,
+            "acute_prediction_supported": false,
+            "peak_spread_prediction_supported": false,
+            "monetary_policy_regime_compared": false,
+            "full_intraday_PIT_verified": false,
+            "similarity_thresholds_calibrated": false
+          },
+          "evidence_limitations": {
+            "missing_optional_fields": [],
+            "policy_regime_comparison_available": false,
+            "all_factor_vintages_verified": false,
+            "historical_context_is_not_forecast": true
+          }
+        },
+        "historical_context": {
+          "status": "close_historical_context",
+          "candidate_count": 322,
+          "accepted_analogues": 5,
+          "close_analogues": 5,
+          "summary": {
+            "5": {
+              "historical_windows": 5,
+              "persistent_pressure_count": 0,
+              "acute_pressure_count": 0,
+              "minimum_peak_spread_bp": -4.0,
+              "median_peak_spread_bp": 1.0,
+              "maximum_peak_spread_bp": 4.0
+            },
+            "10": {
+              "historical_windows": 5,
+              "persistent_pressure_count": 0,
+              "acute_pressure_count": 0,
+              "minimum_peak_spread_bp": -4.0,
+              "median_peak_spread_bp": 4.0,
+              "maximum_peak_spread_bp": 7.0
+            },
+            "20": {
+              "historical_windows": 5,
+              "persistent_pressure_count": 0,
+              "acute_pressure_count": 0,
+              "minimum_peak_spread_bp": -4.0,
+              "median_peak_spread_bp": 5.0,
+              "maximum_peak_spread_bp": 9.0
+            },
+            "60": {
+              "historical_windows": 5,
+              "persistent_pressure_count": 0,
+              "acute_pressure_count": 0,
+              "minimum_peak_spread_bp": -1.0,
+              "median_peak_spread_bp": 5.0,
+              "maximum_peak_spread_bp": 9.0
+            }
+          }
+        },
+        "analogue.2026-02-20": {
+          "analogue_date": "2026-02-20",
+          "distance": 0.065919,
+          "similarity": "close",
+          "level_distance": 0.059069,
+          "trajectory_distance": 0.081903,
+          "factor_scores": {
+            "funding_conditions": 25.0,
+            "system_liquidity": 19.499039,
+            "repo_market_pressure": 32.4,
+            "treasury_intermediation": 4.522644,
+            "treasury_market_activity": 13.822233,
+            "commercial_paper": 4.0,
+            "bank_funding": 8.242245,
+            "global_dollar_funding": 0.147
+          },
+          "factor_level_gaps": {
+            "funding_conditions": 8.333333,
+            "system_liquidity": 10.111096,
+            "repo_market_pressure": 3.6,
+            "treasury_intermediation": 1.046862,
+            "treasury_market_activity": -8.361049,
+            "commercial_paper": 0.8,
+            "bank_funding": -4.771709,
+            "global_dollar_funding": -0.2805
+          },
+          "factor_trajectory_gaps": {
+            "funding_conditions": 16.666667,
+            "system_liquidity": -13.999669,
+            "repo_market_pressure": 0.9,
+            "treasury_intermediation": 3.200636,
+            "treasury_market_activity": 4.063582,
+            "commercial_paper": 0.6,
+            "bank_funding": 5.912181,
+            "global_dollar_funding": 0.0345
+          },
+          "largest_level_difference": {
+            "factor": "system_liquidity",
+            "absolute_gap": 10.111096
+          },
+          "largest_trajectory_difference": {
+            "factor": "funding_conditions",
+            "absolute_gap": 16.666667
+          },
+          "calendar_context": {
+            "query": "other",
+            "analogue": "other"
+          },
+          "liquidity_buffer_billions": 2950.66,
+          "feature_start": "2026-01-23",
+          "outcome_end": "2026-05-18",
+          "subsequent_outcomes": {
+            "5": {
+              "peak_spread_bp": 3.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "10": {
+              "peak_spread_bp": 7.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "20": {
+              "peak_spread_bp": 7.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "60": {
+              "peak_spread_bp": 8.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            }
+          }
+        },
+        "analogue.2022-09-02": {
+          "analogue_date": "2022-09-02",
+          "distance": 0.066725,
+          "similarity": "close",
+          "level_distance": 0.069601,
+          "trajectory_distance": 0.060012,
+          "factor_scores": {
+            "funding_conditions": 2.966056,
+            "system_liquidity": 1.269231,
+            "repo_market_pressure": 20.7,
+            "treasury_intermediation": 8.203593,
+            "treasury_market_activity": 25.317327,
+            "commercial_paper": 7.4,
+            "bank_funding": 8.712295,
+            "global_dollar_funding": 0.4275
+          },
+          "factor_level_gaps": {
+            "funding_conditions": -13.700611,
+            "system_liquidity": -8.118712,
+            "repo_market_pressure": -8.1,
+            "treasury_intermediation": 4.727811,
+            "treasury_market_activity": 3.134045,
+            "commercial_paper": 4.2,
+            "bank_funding": -4.30166,
+            "global_dollar_funding": 0.0
+          },
+          "factor_trajectory_gaps": {
+            "funding_conditions": -8.138191,
+            "system_liquidity": -8.246554,
+            "repo_market_pressure": -3.6,
+            "treasury_intermediation": -4.36127,
+            "treasury_market_activity": 8.277274,
+            "commercial_paper": 2.0,
+            "bank_funding": 7.027625,
+            "global_dollar_funding": -0.02
+          },
+          "largest_level_difference": {
+            "factor": "funding_conditions",
+            "absolute_gap": 13.700611
+          },
+          "largest_trajectory_difference": {
+            "factor": "treasury_market_activity",
+            "absolute_gap": 8.277274
+          },
+          "calendar_context": {
+            "query": "other",
+            "analogue": "month_start"
+          },
+          "liquidity_buffer_billions": 5499.679,
+          "feature_start": "2022-08-05",
+          "outcome_end": "2022-12-01",
+          "subsequent_outcomes": {
+            "5": {
+              "peak_spread_bp": -4.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "10": {
+              "peak_spread_bp": -4.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "20": {
+              "peak_spread_bp": -4.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "60": {
+              "peak_spread_bp": -1.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            }
+          }
+        },
+        "analogue.2026-06-18": {
+          "analogue_date": "2026-06-18",
+          "distance": 0.089164,
+          "similarity": "close",
+          "level_distance": 0.074888,
+          "trajectory_distance": 0.122476,
+          "factor_scores": {
+            "funding_conditions": 1.230095,
+            "system_liquidity": 1.77933,
+            "repo_market_pressure": 18.45,
+            "treasury_intermediation": 8.528773,
+            "treasury_market_activity": 22.168386,
+            "commercial_paper": 5.6,
+            "bank_funding": 9.281306,
+            "global_dollar_funding": 0.071
+          },
+          "factor_level_gaps": {
+            "funding_conditions": -15.436571,
+            "system_liquidity": -7.608613,
+            "repo_market_pressure": -10.35,
+            "treasury_intermediation": 5.05299,
+            "treasury_market_activity": -0.014895,
+            "commercial_paper": 2.4,
+            "bank_funding": -3.732649,
+            "global_dollar_funding": -0.3565
+          },
+          "factor_trajectory_gaps": {
+            "funding_conditions": -7.103238,
+            "system_liquidity": -5.197993,
+            "repo_market_pressure": 4.95,
+            "treasury_intermediation": -10.831653,
+            "treasury_market_activity": 31.070968,
+            "commercial_paper": -1.4,
+            "bank_funding": 3.654536,
+            "global_dollar_funding": 0.116
+          },
+          "largest_level_difference": {
+            "factor": "funding_conditions",
+            "absolute_gap": 15.436571
+          },
+          "largest_trajectory_difference": {
+            "factor": "treasury_market_activity",
+            "absolute_gap": 31.070968
+          },
+          "calendar_context": {
+            "query": "other",
+            "analogue": "other"
+          },
+          "liquidity_buffer_billions": 3081.11,
+          "feature_start": "2026-05-22",
+          "outcome_end": "2026-09-15",
+          "subsequent_outcomes": {
+            "5": {
+              "peak_spread_bp": 1.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "10": {
+              "peak_spread_bp": 5.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "20": {
+              "peak_spread_bp": 5.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "60": {
+              "peak_spread_bp": 5.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            }
+          }
+        },
+        "analogue.2023-06-02": {
+          "analogue_date": "2023-06-02",
+          "distance": 0.09051,
+          "similarity": "close",
+          "level_distance": 0.071173,
+          "trajectory_distance": 0.135628,
+          "factor_scores": {
+            "funding_conditions": 7.186573,
+            "system_liquidity": 0.0,
+            "repo_market_pressure": 34.65,
+            "treasury_intermediation": 4.112918,
+            "treasury_market_activity": 10.465919,
+            "commercial_paper": 6.2,
+            "bank_funding": 6.230376,
+            "global_dollar_funding": 0.98
+          },
+          "factor_level_gaps": {
+            "funding_conditions": -9.480093,
+            "system_liquidity": -9.387943,
+            "repo_market_pressure": 5.85,
+            "treasury_intermediation": 0.637136,
+            "treasury_market_activity": -11.717363,
+            "commercial_paper": 3.0,
+            "bank_funding": -6.783578,
+            "global_dollar_funding": 0.5525
+          },
+          "factor_trajectory_gaps": {
+            "funding_conditions": -1.77401,
+            "system_liquidity": -20.077193,
+            "repo_market_pressure": 2.25,
+            "treasury_intermediation": -3.831502,
+            "treasury_market_activity": 32.2569,
+            "commercial_paper": 2.0,
+            "bank_funding": 1.046436,
+            "global_dollar_funding": 0.04
+          },
+          "largest_level_difference": {
+            "factor": "treasury_market_activity",
+            "absolute_gap": 11.717363
+          },
+          "largest_trajectory_difference": {
+            "factor": "treasury_market_activity",
+            "absolute_gap": 32.2569
+          },
+          "calendar_context": {
+            "query": "other",
+            "analogue": "month_start"
+          },
+          "liquidity_buffer_billions": 5564.306,
+          "feature_start": "2023-05-05",
+          "outcome_end": "2023-08-29",
+          "subsequent_outcomes": {
+            "5": {
+              "peak_spread_bp": -1.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "10": {
+              "peak_spread_bp": -1.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "20": {
+              "peak_spread_bp": 1.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "60": {
+              "peak_spread_bp": 1.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            }
+          }
+        },
+        "analogue.2019-11-08": {
+          "analogue_date": "2019-11-08",
+          "distance": 0.091418,
+          "similarity": "close",
+          "level_distance": 0.074372,
+          "trajectory_distance": 0.131191,
+          "factor_scores": {
+            "funding_conditions": 8.333333,
+            "system_liquidity": 7.960925,
+            "repo_market_pressure": 27.9,
+            "treasury_intermediation": 2.315857,
+            "treasury_market_activity": 8.263896,
+            "commercial_paper": 5.6,
+            "bank_funding": 0.004154,
+            "global_dollar_funding": 0.115
+          },
+          "factor_level_gaps": {
+            "funding_conditions": -8.333333,
+            "system_liquidity": -1.427018,
+            "repo_market_pressure": -0.9,
+            "treasury_intermediation": -1.159926,
+            "treasury_market_activity": -13.919386,
+            "commercial_paper": 2.4,
+            "bank_funding": -13.0098,
+            "global_dollar_funding": -0.3125
+          },
+          "factor_trajectory_gaps": {
+            "funding_conditions": -25.0,
+            "system_liquidity": -20.452296,
+            "repo_market_pressure": -14.85,
+            "treasury_intermediation": -5.726919,
+            "treasury_market_activity": 8.416902,
+            "commercial_paper": 1.6,
+            "bank_funding": 2.616521,
+            "global_dollar_funding": 0.1025
+          },
+          "largest_level_difference": {
+            "factor": "treasury_market_activity",
+            "absolute_gap": 13.919386
+          },
+          "largest_trajectory_difference": {
+            "factor": "funding_conditions",
+            "absolute_gap": 25.0
+          },
+          "calendar_context": {
+            "query": "other",
+            "analogue": "other"
+          },
+          "liquidity_buffer_billions": 1525.589,
+          "feature_start": "2019-10-11",
+          "outcome_end": "2020-02-07",
+          "subsequent_outcomes": {
+            "5": {
+              "peak_spread_bp": 4.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "10": {
+              "peak_spread_bp": 4.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "20": {
+              "peak_spread_bp": 9.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            },
+            "60": {
+              "peak_spread_bp": 9.0,
+              "persistent_10bp": false,
+              "acute_25bp": false
+            }
+          }
+        }
+      },
+      "interpretation_constraints": [
+        "Distinguish current stress from vulnerability.",
+        "Historical outcomes are not probabilities.",
+        "Do not infer safety from absent historical events.",
+        "Do not infer stress from unavailable analogues.",
+        "Do not claim unsupported causal relationships.",
+        "Retain material differences between analogues.",
+        "Do not forecast acute spread magnitude.",
+        "Distinguish missing data from normal conditions.",
+        "Interpret only the supplied evidence.",
+        "Do not use knowledge of subsequent events.",
+        "Do not assume that a vulnerability diagnostic is a validated early-warning rule.",
+        "A historical comparison is not a forecast."
+      ],
+      "research_only": true,
+      "production_verdict_authority": false
+    },
+    "verified_output": {
+      "assessment_date": "2026-11-13",
+      "interpreter_version": "liquidity-interpreter-v2.1-shadow",
+      "requested_model": "gpt-5.6-terra",
+      "response_model": "gpt-5.6-terra",
+      "response_id": "resp_0317865e995e67b7016b257159b4bc87d2ba3c08ba02c9706a",
+      "input_sha256": "d25c7bef19ab7219ac2222112e259e6edd9583849ed108473c4d8a53584e5281",
+      "instructions_sha256": "d70dee039a94bd54137e3e4946d8aff83b715c65d3e8fde79f755bc5bb4bf2f6",
+      "historical_context_status": "close_historical_context",
+      "usage": {
+        "input_tokens": 7848,
+        "input_tokens_details": {
+          "cache_write_tokens": 7845,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7845
+          }
+        },
+        "output_tokens": 1276,
+        "output_tokens_details": {
+          "reasoning_tokens": 254
+        },
+        "total_tokens": 9124
+      },
+      "interpretation": {
+        "headline": "Dollar funding markets appear orderly, with modest localized overnight-repo monitoring needs rather than evidence of broad liquidity stress.",
+        "overall_comment": [
+          "Current market functioning is orderly. Funding spreads remain narrow at 2 bp, commercial-paper spreads have declined over both the latest five and 20 observations, and global dollar-funding facility use is minimal. Repo pressure has increased over four weeks, but the supplied overnight rate gaps remain only 2\u20133 bp and there is no evidence here of stress extending into credit, bank, or offshore dollar-funding channels.",
+          "Underlying vulnerability is not materially established. The liquidity buffer proxy declined by $61.6 billion over four weeks, while funding-conditions and repo-pressure scores rose; however, the supplied research diagnostic is absent and is not a validated warning rule. Five close historical analogues had no subsequent persistent or acute-pressure flags, but their differing factor paths, liquidity buffers, and unaligned policy regimes make that contextual rather than predictive."
+        ],
+        "current_market_functioning": {
+          "comment": "Orderly conditions are indicated by a 2 bp funding spread, 2\u20133 bp SOFR gaps to the cited overnight benchmarks, easing commercial-paper spreads, and very low swap and FIMA balances. The higher repo-pressure score and 4-week increase warrant monitoring but do not, on the supplied evidence, demonstrate market dysfunction.",
+          "evidence_refs": [
+            "factor.funding_conditions",
+            "factor.repo_market_pressure",
+            "factor.commercial_paper",
+            "factor.global_dollar_funding"
+          ],
+          "status": "orderly"
+        },
+        "underlying_vulnerability": {
+          "comment": "Evidence of a material emerging vulnerability is limited. The system-liquidity proxy fell $61.6 billion over four weeks and both funding-conditions and repo-pressure scores increased, but the buffer proxy is at its supplied 42.3rd percentile, Treasury intermediation is low and easing, and the research-only joint vulnerability diagnostics are absent. The repo and funding measures should not be treated as independent confirmation.",
+          "evidence_refs": [
+            "factor.system_liquidity",
+            "factor.funding_conditions",
+            "factor.repo_market_pressure",
+            "factor.treasury_intermediation",
+            "vulnerability"
+          ],
+          "status": "limited_evidence"
+        },
+        "stress_transmission": {
+          "comment": "No cross-market transmission is evident: commercial-paper conditions have improved, bank-funding and global-dollar-funding scores are low and declining, and the supplied evidence does not show a widening of stress beyond the overnight funding complex.",
+          "evidence_refs": [
+            "factor.commercial_paper",
+            "factor.bank_funding",
+            "factor.global_dollar_funding",
+            "factor.repo_market_pressure"
+          ],
+          "status": "not_evident"
+        },
+        "resilience_and_recovery": {
+          "comment": "The evidence is mixed rather than a demonstrated test of absorption capacity. Easing commercial-paper, bank-funding, Treasury-activity, and global-dollar-funding scores contrast with higher four-week funding-conditions and repo-pressure scores. Low facility balances provide no indication of elevated support dependence, but do not by themselves establish resilience.",
+          "evidence_refs": [
+            "factor.commercial_paper",
+            "factor.bank_funding",
+            "factor.global_dollar_funding",
+            "factor.treasury_market_activity",
+            "factor.funding_conditions",
+            "factor.repo_market_pressure"
+          ],
+          "status": "mixed"
+        },
+        "historical_interpretation": {
+          "comment": "Five close analogues are available. None recorded persistent 10 bp or acute 25 bp pressure in the supplied 5-, 10-, 20-, or 60-horizon outcomes; peak spreads ranged from -4 to 9 bp across the analogue set. This is contextual only: the current liquidity buffer differs materially from several analogues, and factor-level and trajectory gaps\u2014particularly in funding conditions, system liquidity, and Treasury-market activity\u2014remain relevant. Monetary-policy regimes were not formally matched.",
+          "evidence_refs": [
+            "historical_context",
+            "analogue.2026-02-20",
+            "analogue.2022-09-02",
+            "analogue.2026-06-18",
+            "analogue.2023-06-02",
+            "analogue.2019-11-08"
+          ]
+        },
+        "data_quality_comment": {
+          "comment": "Current factor scores and trajectories are complete and usable. Confidence in precise point-in-time comparison is constrained by incomplete vintage verification: Treasury-intermediation data are nine days old and not exact-PIT verified, Treasury auction and announcement vintages are unverified, and full intraday PIT verification is unavailable. Historical context is not a calibrated forecast, and policy-regime comparisons and prospective validation are unavailable.",
+          "evidence_refs": [
+            "quality",
+            "factor.treasury_intermediation",
+            "factor.treasury_market_activity",
+            "historical_context"
+          ]
+        },
+        "what_to_watch": [
+          {
+            "comment": "A material reassessment would be warranted if widening funding spreads coincided with a further rise in repo segmentation or dispersion and was accompanied by deterioration in commercial paper, bank funding, or global dollar-funding measures. That combination would provide evidence of transmission beyond currently localized overnight-market monitoring signals.",
+            "evidence_refs": [
+              "factor.funding_conditions",
+              "factor.repo_market_pressure",
+              "factor.commercial_paper",
+              "factor.bank_funding",
+              "factor.global_dollar_funding"
+            ]
+          }
+        ]
+      },
+      "research_only": true,
+      "production_changed": false,
+      "fallback_used": false,
+      "status": "success"
+    }
+  }
+]

@@ -105,7 +105,21 @@ def test_api_factor_serialization_includes_all_factors():
         "Watch",
         "Elevated",
         "Stressed",
+        "Unavailable",
     }
+
+    source = next(
+        factor.assessment
+        for factor in assessment.factors
+        if factor.key == "treasury_market_activity"
+    )
+
+    assert treasury["verdict"] == source.verdict
+    assert treasury["confidence"] == source.confidence
+    assert treasury["summary"] == source.summary
+
+    if treasury["verdict"] == "Unavailable":
+        assert treasury["confidence"] == "Low"
 
     assert treasury["confidence"] in {
         "Low",
