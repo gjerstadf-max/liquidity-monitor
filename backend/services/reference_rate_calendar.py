@@ -9,9 +9,9 @@ from backend.services.freshness import is_fed_business_day
 ET = ZoneInfo("America/New_York")
 
 CALENDAR_START = date(2018, 4, 2)
-CALENDAR_END = date(2026, 12, 11)
+CALENDAR_END = date(2026, 12, 18)
 
-CALENDAR_VERSION = "nyfed-reference-rates-2018-2026-v1"
+CALENDAR_VERSION = "nyfed-reference-rates-2018-2026-v2"
 
 # Additional repo closures relative to the Fed calendar.
 # Reconciled against the official NY Fed historical series.
