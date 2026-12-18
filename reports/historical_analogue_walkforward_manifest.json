@@ -1,0 +1,28 @@
+{
+  "research_only": true,
+  "production_changed": false,
+  "independent_prospective_validation": false,
+  "similarity_parameters_optimized": false,
+  "level_weight": 0.7,
+  "trajectory_weight": 0.3,
+  "provisional_distance_limits": [
+    0.1,
+    0.15,
+    0.2
+  ],
+  "minimum_analogues_for_summary": 3,
+  "chronological_embargo": true,
+  "nonoverlapping_analogue_windows": true,
+  "full_intraday_PIT_verified": false,
+  "evaluation_queries_overlap": true,
+  "source_checksums": {
+    "reports/integrated_weekly_research_panel.csv": "aab03e8063fedc728e0c510a66e3127013205c758a55904ad839784845f131f5",
+    "reports/funding_repo_daily_research.csv": "833a39cb64f2b8fa0fdfcfd0e6a1cb72febba768ea907e925c256df90cca59b4"
+  },
+  "report_checksums": {
+    "reports/historical_analogue_walkforward_queries.csv": "81f49721b9717ff7f0d223d1c0eb29b3c34603947203f60199e320b6371c4d2f",
+    "reports/historical_analogue_walkforward_matches.csv": "c1ef46e7610aca3352dc68d2eeb55793efaab8c080a8e3fe66228908154a17aa",
+    "reports/historical_analogue_walkforward_evaluation.csv": "03d9e00ec35fac00958cc04407369cbaff5259f22f3bf33a04863ad9568ed07c",
+    "reports/historical_analogue_walkforward_comparison.csv": "7f1baf08cb7de6bb5ed019f2d78f894204e49e1baaa8373cf6ca42e7c4f6ddc9"
+  }
+}

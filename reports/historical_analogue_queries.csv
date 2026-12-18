@@ -1,0 +1,13 @@
+query_date,status,candidate_count,selected_count
+2019-08-30,insufficient_history,13,0
+2020-03-13,limited_nonoverlapping_history,41,2
+2020-03-27,limited_nonoverlapping_history,43,2
+2021-06-11,complete_retrieval,101,5
+2022-10-07,complete_retrieval,151,5
+2023-03-17,query_quality_insufficient,0,0
+2023-07-07,complete_retrieval,186,5
+2024-09-27,complete_retrieval,239,5
+2025-08-15,complete_retrieval,261,5
+2025-10-31,complete_retrieval,270,5
+2026-01-02,complete_retrieval,279,5
+2026-11-13,complete_retrieval,322,5

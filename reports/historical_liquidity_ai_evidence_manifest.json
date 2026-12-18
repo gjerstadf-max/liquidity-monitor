@@ -1,0 +1,13 @@
+{
+  "assessments": 410,
+  "research_only": true,
+  "AI_called": false,
+  "production_changed": false,
+  "missing_optional_fields": [],
+  "source_checksums": {
+    "reports/historical_analogue_context.jsonl": "09f9b0a7eb91ff2dece22a51df23b78399c5c37e6e661ff680daf3ef8c96efe5",
+    "reports/integrated_weekly_research_panel.csv": "aab03e8063fedc728e0c510a66e3127013205c758a55904ad839784845f131f5",
+    "reports/funding_repo_daily_research.csv": "833a39cb64f2b8fa0fdfcfd0e6a1cb72febba768ea907e925c256df90cca59b4"
+  },
+  "evidence_sha256": "564074cef702f322bbcd340ef8a8a81d2b6c1180cd5f99c8e00ca32b31064f5c"
+}

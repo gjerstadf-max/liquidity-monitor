@@ -1,0 +1,23 @@
+{
+  "research_only": true,
+  "assessments": 410,
+  "close_limit": 0.1,
+  "acceptance_limit": 0.15,
+  "minimum_matches_for_summary": 3,
+  "status_counts": {
+    "close_historical_context": 121,
+    "moderate_historical_context": 91,
+    "query_quality_insufficient": 74,
+    "limited_historical_context": 56,
+    "insufficient_history": 36,
+    "no_acceptable_analogues": 32
+  },
+  "source_checksums": {
+    "reports/integrated_weekly_research_panel.csv": "aab03e8063fedc728e0c510a66e3127013205c758a55904ad839784845f131f5",
+    "reports/historical_analogue_walkforward_queries.csv": "81f49721b9717ff7f0d223d1c0eb29b3c34603947203f60199e320b6371c4d2f",
+    "reports/historical_analogue_walkforward_matches.csv": "c1ef46e7610aca3352dc68d2eeb55793efaab8c080a8e3fe66228908154a17aa"
+  },
+  "context_sha256": "09f9b0a7eb91ff2dece22a51df23b78399c5c37e6e661ff680daf3ef8c96efe5",
+  "production_changed": false,
+  "AI_called": false
+}
