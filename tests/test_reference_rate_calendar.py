@@ -160,11 +160,19 @@ def test_missing_observation_fails_closed():
 
 
 def test_calendar_does_not_extrapolate():
+    from datetime import timedelta
+    from backend.services.reference_rate_calendar import (
+        CALENDAR_END,
+        is_reference_rate_business_day,
+    )
 
-    with pytest.raises(ValueError):
-        is_reference_rate_business_day(
-            "sofr", date(2027, 1, 4)
-        )
+    outside_calendar = CALENDAR_END + timedelta(days=1)
+
+    for symbol in ("sofr", "effr", "obfr", "tgcr", "bgcr"):
+        with pytest.raises(ValueError):
+            is_reference_rate_business_day(
+                symbol, outside_calendar
+            )
 
 
 def test_naive_timestamp_rejected():
