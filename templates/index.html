@@ -164,6 +164,90 @@
 </section>
 <!-- PRESSURE_V2_SHADOW_PANEL_END -->
 
+<!-- INTEGRATED_SHADOW_PANEL_BEGIN -->
+<section id="pressure-integrated-shadow"
+         class="pressure-v2"
+         aria-labelledby="integrated-title">
+
+  <div class="pressure-v2-head">
+    <div>
+      <p class="pressure-v2-kicker">
+        Publication-aligned research model
+      </p>
+      <h2 id="integrated-title">
+        Integrated Liquidity Monitor
+      </h2>
+    </div>
+    <span id="integrated-badge"
+          class="pressure-v2-badge">Loading</span>
+  </div>
+
+  <p id="integrated-date"
+     class="pressure-v2-note"
+     role="status">Loading assessment...</p>
+
+  <div class="pressure-v2-metrics">
+    <div>
+      <div class="pressure-v2-label">Pressure score</div>
+      <div class="pressure-v2-big">
+        <span id="integrated-score">—</span>
+        <small> / 100</small>
+      </div>
+    </div>
+    <div>
+      <div class="pressure-v2-label">Liquidity buffer</div>
+      <div class="pressure-v2-value"
+           id="integrated-buffer">—</div>
+    </div>
+    <div>
+      <div class="pressure-v2-label">Data coverage</div>
+      <div class="pressure-v2-value"
+           id="integrated-coverage">—</div>
+    </div>
+  </div>
+
+  <h3 id="integrated-headline"></h3>
+  <div id="integrated-comment"></div>
+
+  <h3>Financial pressure factors</h3>
+
+  <div class="pressure-v2-scroll">
+    <table>
+      <thead>
+        <tr>
+          <th>Factor</th>
+          <th>Weight</th>
+          <th>Score</th>
+          <th>Contribution</th>
+          <th>Observation</th>
+        </tr>
+      </thead>
+      <tbody id="integrated-factors"></tbody>
+    </table>
+  </div>
+
+  <h3>Economic assessment</h3>
+  <div id="integrated-dimensions"></div>
+
+  <h3>What to watch</h3>
+  <ul id="integrated-watch"></ul>
+
+  <details>
+    <summary>Historical context and data quality</summary>
+    <p id="integrated-history"></p>
+    <p id="integrated-quality"></p>
+  </details>
+
+  <p class="pressure-v2-footnote">
+    Experimental shadow assessment.
+    Not a calibrated forecast.
+    Updated automatically on business days.
+  </p>
+
+</section>
+<!-- INTEGRATED_SHADOW_PANEL_END -->
+
+
 
 
 
@@ -1631,6 +1715,7 @@
 
     <script src="/static/js/pressure_v1.js?v=1" defer></script>
   <script src="/static/js/pressure_v2.js?v=1" defer></script>
+  <script src="/static/js/pressure_integrated.js?v=1" defer></script>
 </body>
 
 </html>
