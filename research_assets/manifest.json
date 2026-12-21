@@ -1,0 +1,22 @@
+{
+  "research_assets/weekly_bridge.json": {
+    "sha256": "8e4bc4600b5ac6b44343b4ba23e23b3fbdc80b22990d563e8a3a7830e8b8a262",
+    "bytes": 54958
+  },
+  "research_assets/treasury_auction_baseline.json": {
+    "sha256": "df096a683f1102cc518eb3ee547004b82f1dd553576a42d42a9bdaccdd0332f0",
+    "bytes": 2949443
+  },
+  "reports/funding_repo_daily_research.csv": {
+    "sha256": "833a39cb64f2b8fa0fdfcfd0e6a1cb72febba768ea907e925c256df90cca59b4",
+    "bytes": 475422
+  },
+  "reports/integrated_weekly_research_panel.csv": {
+    "sha256": "aab03e8063fedc728e0c510a66e3127013205c758a55904ad839784845f131f5",
+    "bytes": 1171823
+  },
+  "reports/historical_liquidity_ai_replay_inputs.jsonl": {
+    "sha256": "4231758143b86f551a0c7c44326a2c3be0aa79163beaae4dc6773b52bffeda3a",
+    "bytes": 4118124
+  }
+}

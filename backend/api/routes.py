@@ -436,3 +436,16 @@ def get_liquidity_pressure_v2():
     """Research candidate: reserves + ON RRP, unweighted TGA diagnostic."""
     from backend.scoring.model_v2 import get_v2_shadow_payload
     return get_v2_shadow_payload()
+
+
+
+@router.get("/pressure/integrated")
+def integrated_pressure_shadow():
+
+    from backend.database.connection import engine
+
+    from backend.services.shadow_assessment_store import (
+        latest_published_assessment,
+    )
+
+    return latest_published_assessment(engine)

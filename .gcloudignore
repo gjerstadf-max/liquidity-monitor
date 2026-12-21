@@ -5,7 +5,21 @@
 
 # Local data and research
 data/
-reports/
+
+# Include only validated historical model inputs.
+!reports/
+reports/*
+!reports/funding_repo_daily_research.csv
+!reports/integrated_weekly_research_panel.csv
+!reports/historical_liquidity_ai_replay_inputs.jsonl
+
+# Operational model assets.
+!research_assets/
+research_assets/*
+!research_assets/weekly_bridge.json
+!research_assets/treasury_auction_baseline.json
+!research_assets/manifest.json
+
 tests/
 .pytest_cache/
 __pycache__/
