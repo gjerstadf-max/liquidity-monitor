@@ -73,6 +73,42 @@ def dealer_available_date(observation_date):
     )
 
 
+# Prospective operational freshness policy.
+DEALER_FRESHNESS_POLICY_START = date(2026, 12, 28)
+
+
+def expected_dealer_observation(assessment):
+
+    candidate = assessment - timedelta(
+        days=(assessment.weekday() - 2) % 7
+    )
+
+    for _ in range(5):
+
+        if dealer_available_date(candidate) <= assessment:
+            return candidate
+
+        candidate -= timedelta(days=7)
+
+    raise RuntimeError("Expected dealer observation unavailable")
+
+
+def dealer_publication_freshness(observation, assessment):
+
+    expected = expected_dealer_observation(assessment)
+    age = (assessment - observation).days
+
+    return {
+        "freshness_policy": "publication_calendar_v1",
+        "expected_observation_date": expected.isoformat(),
+        "source_age_days": age,
+        "operational_freshness_usable": (
+            observation == expected
+            and 0 <= age <= 16
+        ),
+    }
+
+
 def load_observations(session, symbols):
 
     data = {symbol: {} for symbol in symbols}
@@ -161,6 +197,19 @@ def calculate_dealer_shadow(data, assessment):
     nominal = calculate_treasury_intermediation(
         data, assessment
     )
+
+    if assessment >= DEALER_FRESHNESS_POLICY_START:
+
+        observation = date.fromisoformat(
+            str(selected["observation_date"])
+        )
+
+        selected = {
+            **selected,
+            **dealer_publication_freshness(
+                observation, assessment
+            ),
+        }
 
     return {
         **selected,

@@ -529,7 +529,20 @@ def refresh_market_data(
         )
 
         try:
-            result = refresher()
+
+            if provider_name == "FRED Market Data":
+
+                from backend.services.fred_retry import (
+                    refresh_fred_with_retry,
+                )
+
+                result = refresh_fred_with_retry(
+                    refresher
+                )
+
+            else:
+
+                result = refresher()
 
         except Exception as exc:
             try:
