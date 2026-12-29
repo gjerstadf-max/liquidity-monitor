@@ -465,6 +465,12 @@ def _system_publication_date(
     if observation_date == date(2025, 1, 8):
         return date(2025, 1, 10)
 
+    # Exceptional H.4.1 Christmas publication postponement.
+    # Official Federal Reserve December 2026 release calendar:
+    # https://www.federalreserve.gov/newsevents/2026-December.htm
+    if observation_date == date(2026, 12, 23):
+        return date(2026, 12, 28)
+
     return _next_fed_business_day(
         normal_publication_date
     )
